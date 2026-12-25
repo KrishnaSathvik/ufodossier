@@ -13,7 +13,7 @@ export function FilterDropdown({ label, value, options, onChange }: FilterDropdo
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="appearance-none bg-bg-elev border border-rule text-sm text-ink pl-3 pr-8 py-1.5 font-sans cursor-pointer hover:border-ink-faint transition-colors focus:outline-none focus:border-accent"
+        className="appearance-none bg-bg-elev border border-rule text-sm text-ink pl-3 pr-8 py-1.5 font-sans cursor-pointer hover:border-ink-faint transition-colors focus:outline-none focus:border-focus"
         aria-label={label}
       >
         <option value="">{label}</option>

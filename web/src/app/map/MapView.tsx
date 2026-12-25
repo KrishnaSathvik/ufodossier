@@ -1,12 +1,46 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import maplibregl from "maplibre-gl";
+import maplibregl, { type StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { MapPanel } from "@/components/MapPanel";
 
-// OpenFreeMap liberty — richer roads/labels than positron/dark, no API key.
-const MAP_STYLE = "https://tiles.openfreemap.org/styles/liberty";
+// OpenFreeMap, no API key. Dark is recolored below to match the site.
+const LIGHT_STYLE = "https://tiles.openfreemap.org/styles/liberty";
+const DARK_STYLE = "https://tiles.openfreemap.org/styles/dark";
+
+// The stock dark style is near black with dim labels, so lift the land and the names.
+const DARK_PAINT: [RegExp, Record<string, string>][] = [
+  [/^(background|landcover_ice_shelf|landcover_glacier)$/, { "background-color": "#26241e", "fill-color": "#26241e" }],
+  [/^(landcover_wood|landuse_park|landuse_residential)$/, { "fill-color": "#2b2a23" }],
+  [/^water$/, { "fill-color": "#11171b" }],
+  [/^waterway$/, { "line-color": "#11171b" }],
+  [/^highway_(path|minor|major_inner|major_subtle|motorway_inner|motorway_subtle)$/, { "line-color": "#3d3a32" }],
+  [/^boundary_state$/, { "line-color": "#56524a" }],
+  [/^boundary_country/, { "line-color": "#7d796e" }],
+  [/^water_name$/, { "text-color": "#7f95a3", "text-halo-color": "#11171b" }],
+  [/^highway_name/, { "text-color": "#a8a59c", "text-halo-color": "#14130f" }],
+  [/^place_/, { "text-color": "#cbc7bc", "text-halo-color": "#14130f" }],
+];
+
+function lightenDarkStyle(_previous: StyleSpecification | undefined, style: StyleSpecification): StyleSpecification {
+  return {
+    ...style,
+    layers: style.layers.map((layer) => {
+      const colors = DARK_PAINT.find(([id]) => id.test(layer.id))?.[1];
+      if (!colors) return layer;
+      const used = Object.entries(colors).filter(([key]) => key.startsWith(`${layer.type === "symbol" ? "text" : layer.type}-`));
+      return { ...layer, paint: { ...layer.paint, ...Object.fromEntries(used) } } as typeof layer;
+    }),
+  };
+}
+
+const isDark = () => document.documentElement.classList.contains("dark");
+
+function applyMapTheme(map: maplibregl.Map, dark: boolean) {
+  // diff: false reloads the style in full, which fires style.load and puts the cases back on.
+  map.setStyle(dark ? DARK_STYLE : LIGHT_STYLE, { diff: false, transformStyle: dark ? lightenDarkStyle : undefined });
+}
 
 // Most cases are in the lower 48 states, so the map opens there.
 const START_BOUNDS: [[number, number], [number, number]] = [[-124.8, 24.4], [-66.9, 49.4]];
@@ -163,7 +197,6 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
 
     const map = new maplibregl.Map({
       container: mapContainer.current,
-      style: MAP_STYLE,
       bounds: START_BOUNDS,
       fitBoundsOptions: { padding: { top: 72, bottom: 16, left: 12, right: 12 } },
       maxZoom: 14,
@@ -182,11 +215,21 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
     });
     resizeObserver.observe(mapContainer.current);
 
-    map.on("load", () => {
+    // Runs for the first style and again after each light/dark switch
+    map.on("style.load", () => {
       map.resize();
-      addSourceAndLayers(map, incidentsRef.current);
+      if (!map.getSource("incidents")) addSourceAndLayers(map, incidentsRef.current);
       sourceReady.current = true;
     });
+
+    let dark = isDark();
+    applyMapTheme(map, dark);
+    const themeObserver = new MutationObserver(() => {
+      if (isDark() === dark) return;
+      dark = !dark;
+      applyMapTheme(map, dark);
+    });
+    themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
 
     // Unified click: check dots first (with touch-friendly bbox), then clusters
     const isTouchDevice = "ontouchstart" in window;
@@ -241,6 +284,7 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
 
     return () => {
       resizeObserver.disconnect();
+      themeObserver.disconnect();
       map.remove();
       mapRef.current = null;
       sourceReady.current = false;

@@ -16,14 +16,12 @@ export function MapLegend({ plottedCount, unplottedCount }: Props) {
   return (
     <div className="absolute top-3 left-3 right-3 z-10 flex flex-wrap items-center gap-2 pointer-events-none md:left-12 md:right-auto md:max-w-[calc(100%-8rem)]">
       <div
-        className="flex flex-wrap items-center gap-1.5 border border-[#2a2925]/35 px-2 py-1.5 shadow-sm"
-        style={{ backgroundColor: "rgba(232, 230, 224, 0.94)" }}
+        className="flex flex-wrap items-center gap-1.5 border border-[#2a2925]/35 bg-[#e8e6e0]/95 dark:border-[#4a473e] dark:bg-[#1c1b16]/95 px-2 py-1.5 shadow-sm"
       >
         {PILLS.map((pill) => (
           <span
             key={pill.label}
-            className="inline-flex items-center gap-1.5 border border-[#2a2925]/25 px-2 py-0.5 text-[11px] text-[#1a1916]"
-            style={{ backgroundColor: "rgba(255, 255, 255, 0.55)" }}
+            className="inline-flex items-center gap-1.5 border border-[#2a2925]/25 bg-white/55 dark:border-[#4a473e] dark:bg-white/5 px-2 py-0.5 text-[11px] text-ink"
           >
             <span
               className="w-2 h-2 rounded-full shrink-0"
@@ -32,7 +30,7 @@ export function MapLegend({ plottedCount, unplottedCount }: Props) {
             {pill.label}
           </span>
         ))}
-        <span className="text-[11px] text-[#3a3935] px-1">
+        <span className="text-[11px] text-[#3a3935] dark:text-ink-dim px-1">
           {plottedCount.toLocaleString()} plotted
           {unplottedCount > 0 && (
             <span className="hidden sm:inline"> · {unplottedCount.toLocaleString()} unmapped</span>

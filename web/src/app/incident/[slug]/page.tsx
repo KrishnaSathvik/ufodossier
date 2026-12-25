@@ -228,7 +228,7 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
             <span className="mx-2 text-ink-faint">&middot;</span>
             <span className={`font-mono text-xs uppercase ${
               incident.resolution_status === "unresolved" ? "text-critical" :
-              incident.resolution_status === "identified" ? "text-ink-dim" :
+              incident.resolution_status === "identified" ? "text-identified" :
               "text-ink-faint"
             }`}>
               {incident.resolution_status?.replace("_", " ")}

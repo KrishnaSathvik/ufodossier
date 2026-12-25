@@ -273,7 +273,7 @@ export function AskForm() {
       >
         <div>
           <label htmlFor="archive-question" className="sr-only">Your message</label>
-          <div className="flex items-end gap-2 rounded-lg border border-rule bg-bg p-2 focus-within:border-accent">
+          <div className="flex items-end gap-2 rounded-lg border border-rule bg-bg p-2 focus-within:border-focus">
             <textarea
               ref={field}
               id="archive-question"

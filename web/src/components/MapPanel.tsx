@@ -72,7 +72,8 @@ export function MapPanel({ incident, onClose }: MapPanelProps) {
             <span className="text-xs font-mono uppercase text-ink-faint">{incident.branch}</span>
           )}
           <span className={`text-xs font-mono uppercase ${
-            incident.resolution_status === "unresolved" ? "text-critical" : "text-ink-faint"
+            incident.resolution_status === "unresolved" ? "text-critical" :
+            incident.resolution_status === "identified" ? "text-identified" : "text-ink-faint"
           }`}>
             {incident.resolution_status?.replace("_", " ")}
           </span>

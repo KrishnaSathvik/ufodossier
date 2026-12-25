@@ -37,7 +37,7 @@ export function IncidentRow({ incident }: { incident: any }) {
         {status && (
           <span className={`incident-status text-xs font-mono uppercase ${
             status === "unresolved" ? "text-critical" :
-            status === "identified" ? "text-ink-dim" :
+            status === "identified" ? "text-identified" :
             "text-ink-faint"
           }`}>
             {status.replace("_", " ")}

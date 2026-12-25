@@ -12,12 +12,18 @@ module.exports = {
         "ink-dim": "var(--ink-dim)",
         "ink-faint": "var(--ink-faint)",
         rule: "var(--rule)",
-        accent: {
-          DEFAULT: "var(--accent)",
-          dim: "var(--accent-dim)",
-        },
+        accent: "var(--accent)",
         critical: "var(--critical)",
+        identified: "var(--identified)",
       },
+      // Orange words need a deeper shade than orange bars on the light background.
+      textColor: {
+        accent: {
+          DEFAULT: "var(--accent-text)",
+          dim: "var(--accent-text-hover)",
+        },
+      },
+      borderColor: { focus: "var(--accent-text)" },
       fontFamily: {
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],

@@ -78,7 +78,7 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
             placeholder="Search incidents by title, location, branch, agency..."
             value={query}
             onChange={(e) => { setQuery(e.target.value); setPage(1); keepPlace({ q: e.target.value, page: 1 }); }}
-            className="w-full px-4 py-2.5 bg-bg-elev border border-rule text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:border-accent transition-colors"
+            className="w-full px-4 py-2.5 bg-bg-elev border border-rule text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:border-focus transition-colors"
           />
         </div>
       )}

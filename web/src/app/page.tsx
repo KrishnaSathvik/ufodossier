@@ -164,7 +164,7 @@ export default async function HomePage() {
                   {featured.tranche_number ? ` · Release ${String(featured.tranche_number).padStart(2, "0")}` : ""}
                 </p>
                 {featured.resolution_status && (
-                  <span className={`hidden lg:inline font-mono text-xs uppercase ${featured.resolution_status === "unresolved" ? "text-critical" : "text-ink-dim"}`}>
+                  <span className={`hidden lg:inline font-mono text-xs uppercase ${featured.resolution_status === "unresolved" ? "text-critical" : featured.resolution_status === "identified" ? "text-identified" : "text-ink-dim"}`}>
                     {featured.resolution_status.replaceAll("_", " ")}
                   </span>
                 )}
