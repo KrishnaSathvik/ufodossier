@@ -101,7 +101,7 @@ export default function AboutPage() {
               They are still listed, because the file exists even when most of it is blacked out.
             </p>
             <p className="mb-4" id="geocoding">
-              Roughly 60% of incidents could be placed on the map; the rest
+              About a third of incidents could be placed on the map; the rest
               lack precise coordinates in the source text and appear in lists
               but not on the map. Older FBI case files often describe sightings
               without specific geographic detail.
