@@ -472,8 +472,11 @@ export function getFragmentBySlug(slug: string): FragmentRecord | null {
   );
 }
 
+/** Newest release first, like the video tab. */
 export function listAudio(): SourceRecord[] {
-  return loadCatalog().sources.filter((source) => source.type === "audio");
+  return loadCatalog()
+    .sources.filter((source) => source.type === "audio")
+    .sort((a, b) => b.release - a.release);
 }
 
 export function identityForCase(caseId: string): CanonicalContext | null {

@@ -53,7 +53,8 @@ export default async function ReleaseDetailPage({ params }: { params: Promise<{ 
         <p className="text-ink-dim max-w-prose mb-6">
           {row.releasedOn ? `Released ${longDate(row.releasedOn)}. ` : ""}
           {row.records.toLocaleString()} official files, {row.pdfs.toLocaleString()} PDFs,{" "}
-          {row.media.toLocaleString()} media files, {row.acceptedFragments.toLocaleString()} checked passages.
+          {row.media.toLocaleString()} media files
+          {row.acceptedFragments > 0 ? `, ${row.acceptedFragments.toLocaleString()} checked passages` : ""}.
         </p>
         <ul className="divide-y divide-rule border-y border-rule [overflow-wrap:anywhere]">
           {sources.map((source) => (
