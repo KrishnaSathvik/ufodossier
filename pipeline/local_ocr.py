@@ -31,6 +31,11 @@ DEFAULT_DPI = 300
 # CIA-UAP-009 is a 67×110pt page (embedded JPEG 134×221). Upscaling it
 # does not recover text. Anything under ~2 inches on the short side is a thumbnail.
 THUMBNAIL_SHORT_SIDE_PT = 144
+# Second try for pages that come back empty. A page needs this much mean word
+# confidence and this many words before its text is used.
+RETRY_MIN_CONFIDENCE = 75.0
+RETRY_MIN_WORDS = 60
+RETRY_MARGINS = (0.02, 0.05)  # share of the page cut from each side
 
 
 @dataclass
@@ -95,6 +100,125 @@ def _render_and_ocr_page(pdf_path: Path, page_idx: int, dpi: int = DEFAULT_DPI) 
     except Exception as e:
         logger.exception("OCR failed page %d of %s: %s", page_idx + 1, pdf_path.name, e)
         return ""
+
+
+def _clean_scan(img: Any, margin: float) -> Any:
+    """Cut the black scanner border, turn white-on-black copies around, raise the contrast."""
+    from PIL import ImageOps, ImageStat
+
+    gray = img.convert("L")
+    width, height = gray.size
+    middle = gray.crop((width // 5, height // 5, width * 4 // 5, height * 4 // 5))
+    dx, dy = int(width * margin), int(height * margin)
+    gray = gray.crop((dx, dy, width - dx, height - dy))
+    if ImageStat.Stat(middle).median[0] < 110:
+        gray = ImageOps.invert(gray)
+    return ImageOps.autocontrast(gray, cutoff=2)
+
+
+def _read_with_confidence(img: Any, psm: int) -> tuple[str, float]:
+    """OCR text with its lines kept, and Tesseract's mean word confidence (0-100)."""
+    import pytesseract
+
+    data = pytesseract.image_to_data(img, config=f"--psm {psm}", output_type=pytesseract.Output.DICT)
+    lines: dict[tuple[int, int, int], list[str]] = {}
+    scores: list[float] = []
+    for i, word in enumerate(data["text"]):
+        if not word.strip():
+            continue
+        lines.setdefault((data["block_num"][i], data["par_num"][i], data["line_num"][i]), []).append(word)
+        scores.append(float(data["conf"][i]))
+    text = "\n".join(" ".join(words) for words in lines.values())
+    return text, round(sum(scores) / len(scores), 1) if scores else 0.0
+
+
+def retry_empty_page(pdf_path: Path, page_idx: int, dpi: int = DEFAULT_DPI) -> dict[str, Any]:
+    """
+    Second try for a page that OCR returned empty.
+
+    `accepted` is False when the text is still garbled or handwritten. Callers
+    must drop that text: the quote check compares a quote with the OCR text, so
+    it cannot tell a misread report from a good one.
+    """
+    import pymupdf as fitz
+    from PIL import Image
+
+    doc = fitz.open(pdf_path)
+    try:
+        pix = doc.load_page(page_idx).get_pixmap(dpi=dpi, alpha=False)
+        img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+    finally:
+        doc.close()
+    best: dict[str, Any] = {}
+    for margin in RETRY_MARGINS:
+        cleaned = _clean_scan(img, margin)
+        for psm in (4, 6):
+            text, confidence = _read_with_confidence(cleaned, psm)
+            quality = score_page_text(page_idx + 1, text)
+            found = {
+                "accepted": retry_is_readable(quality, confidence),
+                "text": text,
+                "confidence": confidence,
+                "words": quality.word_count,
+                "category": quality.category,
+            }
+            rank = (found["accepted"], quality.category == "native_good", confidence)
+            if not best or rank > best["rank"]:
+                best = {**found, "rank": rank}
+    best.pop("rank")
+    return best
+
+
+def retry_is_readable(quality: PageQuality, confidence: float) -> bool:
+    return (
+        quality.category == "native_good"
+        and quality.word_count >= RETRY_MIN_WORDS
+        and confidence >= RETRY_MIN_CONFIDENCE
+    )
+
+
+def came_back_empty(page: dict[str, Any]) -> bool:
+    """True for a page whose OCR returned nothing and that has not had its second try."""
+    return (
+        page["final_category"] == "ocr_failed"
+        and page["native_quality"]["reason"].startswith("ocr returned empty")
+        and not page.get("retry")
+    )
+
+
+def apply_retries(doc_dir: Path, retries: dict[int, dict[str, Any]]) -> int:
+    """
+    Save second tries into a finished document. Returns how many pages gained text.
+
+    Only pages that came back empty are written. Text that was not accepted is
+    not saved anywhere, so nothing can be extracted or quoted from it.
+    """
+    report_path = doc_dir / "page_report.json"
+    report = json.loads(report_path.read_text())
+    gained = 0
+    for page in report["pages"]:
+        found = retries.get(page["page_number"])
+        if not found or not came_back_empty(page):
+            continue
+        page["retry"] = {k: found[k] for k in ("accepted", "confidence", "words")}
+        if not found["accepted"]:
+            continue
+        text = found["text"].strip()
+        (doc_dir / f"page-{page['page_number']:03d}.txt").write_text(text + "\n")
+        page.update(final_category=found["category"], text_method="tesseract_retry", char_count=len(text))
+        page["native_quality"].update(category=found["category"], reason="read on the second OCR try")
+        report["stats"]["ocr_failed"] -= 1
+        report["stats"]["ocr_succeeded"] += 1
+        gained += 1
+    if gained:
+        combined = "\n\n".join(
+            f"--- PAGE {n} ---\n" + (doc_dir / f"page-{n:03d}.txt").read_text().removesuffix("\n")
+            for n in (page["page_number"] for page in report["pages"])
+        )
+        (doc_dir / "combined.txt").write_text(combined + "\n")
+        report["usable_text_chars"] = len(combined)
+    report_path.write_text(json.dumps(report, indent=2) + "\n")
+    return gained
 
 
 def process_pdf(
@@ -220,6 +344,11 @@ def process_pdf(
         "production_writes": False,
     }
     (doc_out / "page_report.json").write_text(json.dumps(report, indent=2) + "\n")
+    empty = [page["page_number"] for page in report["pages"] if came_back_empty(page)]
+    if empty:
+        apply_retries(doc_out, {n: retry_empty_page(pdf_path, n - 1, dpi) for n in empty})
+        report = json.loads((doc_out / "page_report.json").read_text())
+        stats = report["stats"]
     logger.info(
         "%s: pages=%d usable_chars=%d ocr_pages=%d ocr_ok=%d ocr_fail=%d",
         pdf_path.name,

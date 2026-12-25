@@ -14,6 +14,10 @@ check, evidence check and Linker V1.
       extractions are reused. Commit and push the files, and the Vercel preview
       of the branch shows the new cases.
 
+  python -m pipeline.release_import retry-empty --releases 7 8 9
+      Try OCR once more on pages that came back empty. Run prepare afterwards:
+      it reads the documents that gained text again and replaces their cases.
+
   python -m pipeline.release_import publish --releases 7 8 9
       Copy the approved cases to Supabase and make them public. Run it once,
       after the branch is on main. Rows stay flagged until the last one is in,
@@ -159,10 +163,32 @@ def fetch(release: int) -> dict[str, Any]:
     return manifest
 
 
+# Files the rules left as "non-incident until reviewed" that a person then read
+# and found sighting reports in.
+REVIEWED_AS_CASES = {
+    "DOW-UAP-D265": "Blue Book file on the July 1952 Washington sightings, with signed witness statements",
+}
+
+
 def classify(release: int) -> dict[str, Any]:
     from pipeline.local_readiness import run_stage_a
 
-    return run_stage_a(cache_dir(release), report_dir(release), reuse_ocr=True)
+    report = run_stage_a(cache_dir(release), report_dir(release), reuse_ocr=True)
+    reviewed = [row for row in report["results"] if row["external_id"] in REVIEWED_AS_CASES]
+    for row in reviewed:
+        row["extraction_action"] = "extract"
+        row["classification"].update(
+            document_class="historical_case_file",
+            contains_incidents=True,
+            confidence="high",
+            reason=REVIEWED_AS_CASES[row["external_id"]],
+            method="reviewed",
+        )
+    if reviewed:
+        for action in ("extract", "source_only"):
+            report[f"{action}_count"] = sum(r["extraction_action"] == action for r in report["results"])
+        _write(report_dir(release) / "classifications.json", report)
+    return report
 
 
 def _text_for(row: dict[str, Any]) -> str:
@@ -170,6 +196,35 @@ def _text_for(row: dict[str, Any]) -> str:
         return ""
     path = ROOT / row["text_path"]
     return path.read_text() if path.is_file() else ""
+
+
+def unreadable_pages(doc_dir: Path) -> list[int]:
+    """Pages that failed both OCR tries and whose own text layer is garbled or missing."""
+    from pipeline.text_quality import score_page_text
+
+    bad = []
+    for page in _read(doc_dir / "page_report.json")["pages"]:
+        if (page.get("retry") or {}).get("accepted") is not False:
+            continue
+        number = page["page_number"]
+        # A soft hyphen only marks a line break. It does not make a page garbled.
+        text = re.sub("\u00ad\\s*", "", (doc_dir / f"page-{number:03d}.txt").read_text())
+        if score_page_text(number, text).category != "native_good":
+            bad.append(number)
+    return bad
+
+
+def _quotable_text(row: dict[str, Any]) -> str:
+    """The document text without its unreadable pages, so no case can quote them."""
+    text = _text_for(row)
+    doc_dir = (ROOT / row["text_path"]).parent if row.get("text_path") else None
+    if not text or not (doc_dir / "page_report.json").is_file():
+        return text
+    for number in unreadable_pages(doc_dir):
+        text = re.sub(
+            rf"(^--- PAGE {number} ---\n).*?(?=^--- PAGE \d+ ---$|\Z)", r"\1\n", text, flags=re.M | re.S
+        )
+    return text
 
 
 def _to_extract(release: int) -> list[dict[str, Any]]:
@@ -188,7 +243,7 @@ def estimate(releases: list[int]) -> dict[str, Any]:
     documents = sections = 0
     for release in releases:
         for row in _to_extract(release):
-            _, chunks = select_chunks(_text_for(row), strategy="auto")
+            _, chunks = select_chunks(_quotable_text(row), strategy="auto")
             documents += 1
             sections += len(chunks)
     return {
@@ -225,7 +280,7 @@ def extract(release: int) -> dict[str, Any]:
             "file_type": "pdf",
             "id": f"local:{row['filename']}",
         }
-        accepted, rejected, insufficient = extract_local(stub, _text_for(row))
+        accepted, rejected, insufficient = extract_local(stub, _quotable_text(row))
         for inc in accepted:
             inc["source_external_id"] = row.get("external_id")
             inc["document_class"] = row["classification"]["document_class"]
@@ -245,6 +300,52 @@ def extract(release: int) -> dict[str, Any]:
     if not path.exists():
         _write(path, payload)
     return payload
+
+
+def reopen(release: int, filenames: set[str]) -> int:
+    """
+    Forget the saved cases of these documents, so prepare reads them again.
+
+    The old cases go before the new ones arrive, so none can appear twice. The
+    call count stays, because those calls were paid for.
+    """
+    path = report_dir(release) / "extractions.json"
+    if not path.exists():
+        return 0
+    payload = _read(path)
+    before = len(payload["validated_incidents"])
+    for key in ("validated_incidents", "rejected_incidents", "evidence_insufficient_incidents"):
+        payload[key] = [row for row in payload[key] if row["source_filename"] not in filenames]
+    payload["completed"] = [name for name in payload["completed"] if name not in filenames]
+    _write(path, payload)
+    return before - len(payload["validated_incidents"])
+
+
+def _retry_page(job: tuple[Path, int]) -> dict[str, Any]:
+    from pipeline.local_ocr import retry_empty_page
+
+    return retry_empty_page(job[0], job[1] - 1)
+
+
+def retry_empty(release: int) -> dict[str, Any]:
+    """Second OCR try for pages that came back empty. Documents that gain text are reopened."""
+    from concurrent.futures import ProcessPoolExecutor
+
+    from pipeline.local_ocr import apply_retries, came_back_empty
+
+    os.environ["OMP_THREAD_LIMIT"] = "1"  # one core per worker
+    jobs: list[tuple[Path, int]] = []
+    for path in sorted((report_dir(release) / "ocr").glob("*/page_report.json")):
+        pdf = cache_dir(release) / f"{path.parent.name}.pdf"
+        jobs += [(pdf, page["page_number"]) for page in _read(path)["pages"] if came_back_empty(page)]
+    found: dict[str, dict[int, dict[str, Any]]] = {}
+    with ProcessPoolExecutor(max(1, min(8, (os.cpu_count() or 2) - 2))) as pool:
+        for (pdf, page), result in zip(jobs, pool.map(_retry_page, jobs)):
+            found.setdefault(pdf.stem, {})[page] = result
+    changed = {f"{name}.pdf" for name, pages in found.items() if any(p["accepted"] for p in pages.values())}
+    dropped = reopen(release, changed)
+    gained = sum(apply_retries(report_dir(release) / "ocr" / name, pages) for name, pages in found.items())
+    return {"tried": len(jobs), "read": gained, "documents": sorted(changed), "old_cases_removed": dropped}
 
 
 def _event_number(event_id: str) -> int:
@@ -639,7 +740,7 @@ def publish(release: int) -> dict[str, int]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import PURSUE releases")
-    parser.add_argument("command", choices=["prepare", "coverage", "publish"])
+    parser.add_argument("command", choices=["prepare", "retry-empty", "coverage", "publish"])
     parser.add_argument("--releases", type=int, nargs="+", required=True)
     parser.add_argument("--max-usd", type=float, default=DEFAULT_MAX_USD)
     args = parser.parse_args(argv)
@@ -652,6 +753,10 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "prepare":
         return prepare(releases, args.max_usd)
+    if args.command == "retry-empty":
+        for release in releases:
+            print(f"Release {release:02d}: {retry_empty(release)}")
+        return 0
     if args.command == "coverage":
         print(coverage(releases))
         return 0

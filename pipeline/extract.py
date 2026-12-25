@@ -178,9 +178,24 @@ def _strip_fences(raw: str) -> str:
     return raw.strip()
 
 
+_JSON_ESCAPE_RE = re.compile(r'\\(?:(["\\/bfnrt]|u[0-9a-fA-F]{4}))?')
+
+
+def _escape_stray_backslashes(raw: str) -> str:
+    """
+    Scans contain stray backslashes, and Haiku copies them into quotes as they
+    are, which is not valid JSON. Double those and leave real escapes alone, so
+    the quote still matches the source.
+    """
+    return _JSON_ESCAPE_RE.sub(lambda m: m.group(0) if m.group(1) else "\\\\", raw)
+
+
 def _parse_incident_json(raw: str, filename: str) -> list[dict] | None:
     try:
-        parsed = json.loads(raw)
+        try:
+            parsed = json.loads(raw)
+        except json.JSONDecodeError:
+            parsed = json.loads(_escape_stray_backslashes(raw))
     except json.JSONDecodeError as e:
         logger.error("haiku returned invalid JSON for %s: %s", filename, e)
         logger.debug("raw output: %s", raw[:500])
@@ -457,7 +472,15 @@ Remember: raw_excerpt must match SOURCE TEXT character-for-character (keep OCR t
             outcome="json_invalid",
         )
     )
-    return [], metas
+    # Do not drop the section without a word: smaller pieces usually come back valid.
+    return _subdivide_after_truncation(
+        client,
+        text,
+        sf,
+        split_depth=split_depth,
+        parent_section_id=section_id,
+        prior_metas=metas,
+    )
 
 
 def _subdivide_after_truncation(

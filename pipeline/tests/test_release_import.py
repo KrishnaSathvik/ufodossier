@@ -45,7 +45,11 @@ def workspace(tmp_path, monkeypatch):
     """Copy the site files so the test never edits the committed ones."""
     graph = tmp_path / "corpus" / "linker" / "full_graph.json"
     graph.parent.mkdir(parents=True)
-    graph.write_text(ri.GRAPH.read_text())
+    # Start from the graph as Releases 1-6 left it, whatever has been imported since.
+    site = json.loads(ri.GRAPH.read_text())
+    for key in ("canonical_events", "event_members", "event_sources"):
+        site[key] = [row for row in site[key] if ri._event_number(row["event_id"]) <= 598]
+    graph.write_text(json.dumps(site))
     cover = tmp_path / "corpus" / "source_coverage.json"
     cover.write_text(ri.COVERAGE.read_text())
     monkeypatch.setattr(ri, "GRAPH", graph)
