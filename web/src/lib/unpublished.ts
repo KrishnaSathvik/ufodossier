@@ -66,7 +66,10 @@ export function withNewCases<T extends { occurred_at: string | null }>(
 ): (T | UnpublishedCase)[] {
   const match = getCollectionMatches()[slug];
   if (!match || unpublished.length === 0) return current;
-  const added = unpublished.filter((row) => match.case_ids.includes(row.case_id));
+  // Collection rows show no release label, so the new cases go without one too.
+  const added = unpublished
+    .filter((row) => match.case_ids.includes(row.case_id))
+    .map((row) => ({ ...row, tranche_number: 0 }));
   const merged: (T | UnpublishedCase)[] = [...current, ...added];
   if (match.newest_first) merged.sort(byNewest);
   return match.limit ? merged.slice(0, Math.max(match.limit, current.length)) : merged;
