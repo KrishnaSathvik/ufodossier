@@ -28,7 +28,8 @@ async function getAllIncidents() {
     if (data.length < batchSize) break;
     from += batchSize;
   }
-  const added = await unpublishedCases();
+  // This list shows no release label, so the new cases go without one too.
+  const added = (await unpublishedCases()).map((row) => ({ ...row, tranche_number: undefined }));
   return added.length > 0 ? [...all, ...added].sort(byNewest) : all;
 }
 

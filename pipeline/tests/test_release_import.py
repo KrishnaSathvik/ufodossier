@@ -231,3 +231,32 @@ def test_collection_rules_match_like_the_database():
     assert not ri._matches(row, "sensor_types", "cs", ["infrared"])
     assert ri._matches(row, "occurred_at", "gte", "1947-01-01")
     assert not ri._matches(row, "country", "eq", "US")
+
+
+def test_reviewed_fixes_correct_places_and_dates(workspace, monkeypatch, tmp_path):
+    fixes = tmp_path / "fixes.json"
+    fixes.write_text(json.dumps({
+        "places": {"Washington area": {"lat": 38.9, "lon": -77.0, "why": "D.C."}, "front yard": None},
+        "cases": {"1962-USAF-1": {"case_id": "1952-USAF-1", "occurred_at": "1952-06-03"}},
+    }))
+    monkeypatch.setattr(ri, "FIXES", fixes)
+    path = workspace / "r7_local" / "extractions.json"
+    payload = json.loads(path.read_text())
+    payload["validated_incidents"] = [
+        {"case_id": "1962-USAF-1", "location_text": "Washington area", "country": "USA", "lat": 8.6, "lon": -13.2, "place_checked": True},
+        {"case_id": "B", "location_text": "front yard", "lat": -8.0, "lon": 112.6, "place_checked": True},
+    ]
+    path.write_text(json.dumps(payload))
+    ri.fix(7)
+    ri.fix(7)  # a second run changes nothing
+    first, second = json.loads(path.read_text())["validated_incidents"]
+    assert (first["case_id"], first["occurred_at"], first["country"]) == ("1952-USAF-1", "1952-06-03", "United States")
+    assert (first["lat"], first["lon"]) == (38.9, -77.0)
+    assert second["lat"] is None
+
+
+def test_a_place_with_the_same_name_somewhere_else_is_not_used():
+    hit = {"display_name": "Manassas, Virginia, United States"}
+    assert ri._believable({"region": "Virginia"}, hit, "low")
+    assert not ri._believable({"region": "California"}, hit, "high")
+    assert not ri._believable({"region": None}, hit, "low")

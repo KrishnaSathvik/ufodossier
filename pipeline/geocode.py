@@ -45,6 +45,7 @@ def geocode_location(location_text: str) -> dict | None:
                 "q": location_text,
                 "format": "json",
                 "limit": 1,
+                "accept-language": "en",
             },
             headers={"User-Agent": USER_AGENT},
             timeout=10,

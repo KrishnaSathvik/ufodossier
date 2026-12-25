@@ -1,0 +1,51 @@
+{
+  "places": {
+    "Washington area": {"lat": 38.8951, "lon": -77.0364, "why": "D.C. files, the lookup returned Sierra Leone"},
+    "Washington, D.C., area": {"lat": 38.8951, "lon": -77.0364, "why": "the lookup returned Washington state"},
+    "Washington, D.C. area": {"lat": 38.8951, "lon": -77.0364, "why": "the lookup returned Washington state"},
+    "south of Washington": {"lat": 38.8951, "lon": -77.0364, "why": "D.C. file, the lookup returned Chicago"},
+    "Chicago area": {"lat": 41.8781, "lon": -87.6298, "why": "the lookup returned Manila"},
+    "Catalina Isle, California": {"lat": 33.3879, "lon": -118.4163, "why": "the lookup returned Lake Tahoe"},
+    "Fontana & La Jolla, Calif": {"lat": 34.0922, "lon": -117.4350, "why": "two towns, placed at the first"},
+    "Tabriz, Azerbaijan": {"lat": 38.0800, "lon": 46.2919, "why": "Tabriz is in Iran"},
+    "Wright Field": {"lat": 39.7794, "lon": -84.1031, "why": "the Ohio air base, the lookup returned Texas"},
+    "Newcastle": {"lat": 39.6782, "lon": -75.6065, "why": "the Delaware air base, the lookup returned England"},
+    "Wonsan, Korea": {"lat": 39.1528, "lon": 127.4436, "why": "the lookup returned South Korea"},
+    "Sunchon, Korea": {"lat": 39.4236, "lon": 125.9336, "why": "the North Korean town, the lookup returned the southern one"},
+    "W72": {"lat": 36.6595, "lon": -75.2923, "why": "Navy training area off Virginia, point given in FAA-UAP-D001"},
+    "51 NM NE of LT J, POD: DEN": {"lat": 46.31, "lon": -120.23, "why": "51 miles northeast of the LTJ beacon in Washington state"},
+    "20 NM SE of AVE, FL200": {"lat": 35.41, "lon": -119.69, "why": "20 miles southeast of the AVE beacon in California"},
+    "Homestead 2, Utah Ranch": null,
+    "field by house": null,
+    "community area": null,
+    "front yard": null
+  },
+  "cases": {
+    "UNDATED-USAF-67FF08": {"occurred_at_text": "1957"},
+    "UNDATED-USAF-6DA13D": {"occurred_at": "1953-11-17", "occurred_at_precision": "day", "occurred_at_text": "17 November 1953"},
+    "UNDATED-USAF-FBFEF4": {"occurred_at": "1952-05-22", "occurred_at_precision": "day", "occurred_at_text": "22 May 1952 at 1600 hours"},
+    "UNDATED-USAF-163DCE": {"occurred_at_text": "November 1966"},
+    "UNDATED-USAF-AF9A8B": {"occurred_at_text": "December 1957"},
+    "UNDATED-USN-9F4969": {"occurred_at_text": "1957"},
+    "UNDATED-USAF-69E332": {"occurred_at_text": "1957"},
+    "UNDATED-DOW-50F177": {"occurred_at_text": "1957"},
+    "UNDATED-DOW-F3A318": {
+      "occurred_at_text": "July 1952",
+      "location_text": "19th Street between M and N Streets NW, Washington, D.C.",
+      "summary": "A college professor standing on 19th Street in Washington, D.C. observed a dull smoky grey mass with semi-circular forward portion that pulsated in length from unity to 2x at regular 30-second intervals, moving through an arc of about 35 degrees over 8 to 19 minutes."
+    },
+    "1948-USAF-527491": {"resolution_status": "unresolved"},
+    "1962-USAF-160168": {
+      "case_id": "1952-USAF-160168",
+      "slug": "1952-usaf-radar-detection-of-unknown-aircraft-1601",
+      "occurred_at": "1952-06-03",
+      "occurred_at_text": "3 June 1952"
+    },
+    "2022-OTHER-1D7310": {"title": "Bright lights at FL200 over Washington state", "region": "Washington"},
+    "2023-MILITARY-7B59F1": {
+      "title": "Aircraft detects unidentified aerial phenomenon over California",
+      "region": "California",
+      "summary": "A military aircraft detected an unidentified aerial phenomenon off its right side while traveling westbound at flight level 200, approximately 41 nautical miles northwest of the NID beacon in California, with the unknown phenomenon at approximately flight level 190."
+    }
+  }
+}

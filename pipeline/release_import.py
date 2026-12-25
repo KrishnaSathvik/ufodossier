@@ -18,6 +18,10 @@ check, evidence check and Linker V1.
       Try OCR once more on pages that came back empty. Run prepare afterwards:
       it reads the documents that gained text again and replaces their cases.
 
+  python -m pipeline.release_import fix --releases 7 8 9
+      Apply the corrections in pipeline/reviewed_fixes.json to the saved cases
+      and rebuild the links and collections. prepare does this too.
+
   python -m pipeline.release_import publish --releases 7 8 9
       Copy the approved cases to Supabase and make them public. Run it once,
       after the branch is on main. Rows stay flagged until the last one is in,
@@ -519,10 +523,53 @@ def prepare(releases: list[int], max_usd: float) -> int:
     return 1 if failed else 0
 
 
+# Reviewed corrections to places the lookup got wrong and to dates and names the
+# scan got wrong. A place set to null has no point worth showing.
+FIXES = Path(__file__).with_name("reviewed_fixes.json")
+COUNTRIES = {"USA": "United States", "UNITED STATES": "United States", "U.S.": "United States", "US": "United States"}
+
+
+def fix(release: int) -> dict[str, int]:
+    """Apply the reviewed corrections to the saved cases. Uses no network and no database."""
+    path = report_dir(release) / "extractions.json"
+    payload = _read(path)
+    fixes = _read(FIXES)
+    changed = {"cases": 0, "places": 0}
+    for inc in payload["validated_incidents"]:
+        inc["country"] = COUNTRIES.get(inc.get("country"), inc.get("country"))
+        if inc["case_id"] in fixes["cases"]:
+            inc.update(fixes["cases"][inc["case_id"]])
+            changed["cases"] += 1
+        name = (inc.get("location_text") or "").strip()
+        if name in fixes["places"]:
+            point = fixes["places"][name]
+            inc["lat"], inc["lon"] = (point["lat"], point["lon"]) if point else (None, None)
+            inc["geocode_method"] = "manual" if point else None
+            inc["geocode_confidence"] = "med" if point else None
+            inc["place_checked"] = True
+            changed["places"] += 1
+    _write(path, payload)
+    return changed
+
+
+def _believable(inc: dict[str, Any], hit: dict[str, Any], confidence: str) -> bool:
+    """
+    False when the lookup found some other place with the same name.
+
+    The result has to be in the state the case names. With no state to check, a
+    weak match is not used: "front yard" and "W72" both find a place somewhere.
+    """
+    region = (inc.get("region") or "").strip()
+    if region:
+        return region.lower() in hit.get("display_name", "").lower()
+    return confidence != "low"
+
+
 def place(release: int) -> dict[str, int]:
     """Add map points to the new cases. Each place name is looked up once."""
     from pipeline.geocode import MIN_DELAY, confidence_from_importance, geocode_location
 
+    fix(release)
     path = report_dir(release) / "extractions.json"
     payload = _read(path)
     found: dict[str, dict | None] = {}
@@ -534,10 +581,11 @@ def place(release: int) -> dict[str, int]:
             found[name] = geocode_location(name)
             time.sleep(MIN_DELAY)
         hit = found[name]
-        if hit:
+        confidence = confidence_from_importance(hit["importance"]) if hit else None
+        if hit and _believable(inc, hit, confidence):
             inc["lat"], inc["lon"] = hit["lat"], hit["lon"]
             inc["geocode_method"] = "nominatim"
-            inc["geocode_confidence"] = confidence_from_importance(hit["importance"])
+            inc["geocode_confidence"] = confidence
         inc["place_checked"] = True
     _write(path, payload)
     cases = payload["validated_incidents"]
@@ -740,7 +788,7 @@ def publish(release: int) -> dict[str, int]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import PURSUE releases")
-    parser.add_argument("command", choices=["prepare", "retry-empty", "coverage", "publish"])
+    parser.add_argument("command", choices=["prepare", "retry-empty", "fix", "coverage", "publish"])
     parser.add_argument("--releases", type=int, nargs="+", required=True)
     parser.add_argument("--max-usd", type=float, default=DEFAULT_MAX_USD)
     args = parser.parse_args(argv)
@@ -756,6 +804,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "retry-empty":
         for release in releases:
             print(f"Release {release:02d}: {retry_empty(release)}")
+        return 0
+    if args.command == "fix":
+        for release in releases:
+            print(f"Release {release:02d}: {fix(release)}")
+        print("Collections:", collections())
+        print("Linked:", link(releases))
+        print("Site list:", coverage(releases))
         return 0
     if args.command == "coverage":
         print(coverage(releases))

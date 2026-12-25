@@ -44,9 +44,11 @@ function toGeoJSON(incidents: MapIncident[]): GeoJSON.FeatureCollection {
       let lon = inc.lon;
       let lat = inc.lat;
       if (count > 0) {
-        const angle = (count * 2 * Math.PI) / 6; // spread in a hex pattern
-        lon += OFFSET * Math.cos(angle);
-        lat += OFFSET * Math.sin(angle);
+        // Six to a ring, and each full ring starts a wider one, so no two dots land on the same spot
+        const ring = Math.ceil(count / 6);
+        const angle = (count * 2 * Math.PI) / 6 + ring * 0.5;
+        lon += OFFSET * ring * Math.cos(angle);
+        lat += OFFSET * ring * Math.sin(angle);
       }
 
       return {

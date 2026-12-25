@@ -62,7 +62,8 @@ COLLECTIONS = [
             "filters": [
                 ("resolution_status", "eq", "identified"),
             ],
-            "limit": 20,
+            "order": ("occurred_at", {"desc": True, "nullsfirst": False}),
+            "limit": None,
         },
     },
     {
@@ -75,7 +76,7 @@ COLLECTIONS = [
             "filters": [
                 ("resolution_status", "eq", "unresolved"),
             ],
-            "order": ("occurred_at", {"desc": True}),
+            "order": ("occurred_at", {"desc": True, "nullsfirst": False}),
             "limit": 25,
         },
     },
