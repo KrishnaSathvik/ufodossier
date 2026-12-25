@@ -1,4 +1,4 @@
-import { listSources } from "./corpus/catalog";
+import { getPinFixes, listSources } from "./corpus/catalog";
 import { getSupabaseServer } from "./supabase";
 import thumbnails from "./video-thumbnails.json";
 import { unpublishedCases } from "./unpublished";
@@ -23,7 +23,12 @@ export async function getMapIncidents() {
     .not("lat", "is", null)
     .not("lon", "is", null);
   const added = (await unpublishedCases()).filter((row) => row.lat != null && row.lon != null);
-  return [...(data ?? []), ...added];
+  // A preview shows the corrected points before publishing puts them in the database.
+  const fixes = process.env.VERCEL_ENV === "preview" ? getPinFixes() : {};
+  const current = (data ?? [])
+    .filter((row) => fixes[row.case_id]?.lat !== null)
+    .map((row) => ({ ...row, lat: fixes[row.case_id]?.lat ?? row.lat, lon: fixes[row.case_id]?.lon ?? row.lon }));
+  return [...current, ...added];
 }
 
 export async function getTotalIncidentCount() {

@@ -5,8 +5,8 @@
   "cache_dir": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/.cache/files/pursue/r9",
   "runtime_seconds": 0.2,
   "count": 78,
-  "extract_count": 78,
-  "source_only_count": 0,
+  "extract_count": 77,
+  "source_only_count": 1,
   "results": [
     {
       "filename": "DOW-UAP-D214.pdf",
@@ -836,13 +836,13 @@
       "ocr_failed": 0,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D251/combined.txt",
       "classification": {
-        "document_class": "historical_case_file",
-        "contains_incidents": true,
+        "document_class": "correspondence",
+        "contains_incidents": false,
         "confidence": "high",
-        "reason": "Blue Book file with a witness questionnaire, Virginia, 1952",
-        "method": "reviewed"
+        "reason": "Letter/correspondence form; no encounter narrative",
+        "method": "rules"
       },
-      "extraction_action": "extract"
+      "extraction_action": "source_only"
     },
     {
       "filename": "DOW-UAP-D252.pdf",

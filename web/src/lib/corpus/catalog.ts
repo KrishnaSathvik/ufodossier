@@ -499,6 +499,11 @@ export function identityForCase(caseId: string): CanonicalContext | null {
   };
 }
 
+/** Corrected map points for older cases, by case id. Publishing writes them to the database. */
+export function getPinFixes(): Record<string, { lat: number | null; lon: number | null }> {
+  return readJsonOptional("pipeline/reports/corpus_qa/live_pin_fixes.json", {});
+}
+
 /** Which collections the newest cases fall into. Written by pipeline/release_import.py. */
 export function getCollectionMatches(): Record<string, { case_ids: string[]; limit: number | null; newest_first: boolean }> {
   return readJsonOptional("pipeline/reports/corpus_qa/new_collection_cases.json", {});

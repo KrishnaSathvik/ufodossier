@@ -1097,7 +1097,7 @@
       "altitude_feet": null,
       "shape_description": null,
       "size_description": null,
-      "resolution_status": "identified",
+      "resolution_status": "unresolved",
       "resolution_notes": "Possible (Hot Air) Balloon",
       "source_file_id": "local:DOW-UAP-D212.pdf",
       "case_id": "UNDATED-USAF-163DCE",

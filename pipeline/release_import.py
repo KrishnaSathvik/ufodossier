@@ -23,7 +23,8 @@ check, evidence check and Linker V1.
       and rebuild the links and collections. prepare does this too.
 
   python -m pipeline.release_import publish --releases 7 8 9
-      Copy the approved cases to Supabase and make them public. Run it once,
+      Copy the approved cases to Supabase, make them public and correct the older
+      map points listed in corpus_qa/live_pin_fixes.json. Run it once,
       after the branch is on main. Rows stay flagged until the last one is in,
       so a stop halfway shows nothing.
 
@@ -174,7 +175,6 @@ REVIEWED_AS_CASES = {
     "DOW-UAP-D203": "Air Intelligence Information Report on two sightings near Upland, California, September 1957",
     "DOW-UAP-D213": "Project 10073 record and interviews on sightings at Glendale and La Jolla, 17 June 1949",
     "DOW-UAP-D214": "Air Force flying discs file, 1952, with sighting reports among its letters",
-    "DOW-UAP-D251": "Blue Book file with a witness questionnaire, Virginia, 1952",
     "DOW-UAP-D265": "Blue Book file on the July 1952 Washington sightings, with signed witness statements",
 }
 
@@ -214,11 +214,19 @@ def classify(release: int) -> dict[str, Any]:
     return report
 
 
-def _text_for(row: dict[str, Any]) -> str:
+def _text_file(row: dict[str, Any]) -> Path | None:
+    """The saved text of a document. The recorded path is from the computer that read it."""
     if not row.get("text_path"):
-        return ""
+        return None
     path = ROOT / row["text_path"]
-    return path.read_text() if path.is_file() else ""
+    if not path.is_file() and "/pipeline/reports/" in row["text_path"]:
+        path = REPORTS / row["text_path"].split("/pipeline/reports/", 1)[1]
+    return path if path.is_file() else None
+
+
+def _text_for(row: dict[str, Any]) -> str:
+    path = _text_file(row)
+    return path.read_text() if path else ""
 
 
 def unreadable_pages(doc_dir: Path) -> list[int]:
@@ -240,8 +248,10 @@ def unreadable_pages(doc_dir: Path) -> list[int]:
 def _quotable_text(row: dict[str, Any]) -> str:
     """The document text without its unreadable pages, so no case can quote them."""
     text = _text_for(row)
-    doc_dir = (ROOT / row["text_path"]).parent if row.get("text_path") else None
-    if not text or not (doc_dir / "page_report.json").is_file():
+    if not text:
+        return text
+    doc_dir = _text_file(row).parent
+    if not (doc_dir / "page_report.json").is_file():
         return text
     for number in unreadable_pages(doc_dir):
         text = re.sub(
@@ -459,6 +469,22 @@ def _linker_catalog() -> dict[str, dict[str, Any]]:
     return catalog
 
 
+def _join_reviewed(payload: dict[str, Any]) -> None:
+    """Put cases that a person found to be one sighting under one event."""
+    for case_ids in _read(FIXES).get("same_sighting", []):
+        events = [e for e in payload["canonical_events"] if set(case_ids) & set(e["member_case_ids"])]
+        if len(events) < 2:
+            continue
+        first, others = events[0], {event["event_id"] for event in events[1:]}
+        first["member_case_ids"] = [case for event in events for case in event["member_case_ids"]]
+        first["notes"] = [*first["notes"], "joined after review: statements about one sighting"]
+        payload["canonical_events"] = [e for e in payload["canonical_events"] if e["event_id"] not in others]
+        for key in ("event_members", "event_sources"):
+            for row in payload[key]:
+                if row["event_id"] in others:
+                    row["event_id"] = first["event_id"]
+
+
 def link(releases: list[int]) -> dict[str, Any]:
     """
     Run Linker V1 over the new releases and add the result to the site graph.
@@ -490,6 +516,7 @@ def link(releases: list[int]) -> dict[str, Any]:
         candidates=candidates,
         texts=texts,
     )
+    _join_reviewed(payload)
 
     graph = _read(GRAPH)
     new_files = {row["filename"] for row in classifications}
@@ -597,8 +624,8 @@ def prepare(releases: list[int], max_usd: float) -> int:
         return 2
     for release in releases:
         extract(release)
-        mark_tried(release)
         print(f"Release {release:02d}: {place(release)}")
+        mark_tried(release)
     print("Dates to check:", len(check_dates(releases)))
     print("Collections:", collections())
     print("Linked:", link(releases))
@@ -608,8 +635,9 @@ def prepare(releases: list[int], max_usd: float) -> int:
     return 1 if failed else 0
 
 
-# Reviewed corrections to places the lookup got wrong and to dates and names the
-# scan got wrong. A place set to null has no point worth showing.
+# Reviewed corrections. "places": points the lookup got wrong (null means no point
+# worth showing). "cases": wrong dates, names and labels. "drop": cases whose quote
+# describes no sighting. "same_sighting": cases that are one event.
 FIXES = Path(__file__).with_name("reviewed_fixes.json")
 COUNTRIES = {"USA": "United States", "UNITED STATES": "United States", "U.S.": "United States", "US": "United States"}
 
@@ -619,11 +647,16 @@ def fix(release: int) -> dict[str, int]:
     path = report_dir(release) / "extractions.json"
     payload = _read(path)
     fixes = _read(FIXES)
-    changed = {"cases": 0, "places": 0}
+    # A correction can change the case id, and it still has to apply on the next run.
+    corrections = {**fixes["cases"], **{c["case_id"]: c for c in fixes["cases"].values() if "case_id" in c}}
+    dropped = fixes.get("drop", {})
+    kept = [inc for inc in payload["validated_incidents"] if inc["case_id"] not in dropped]
+    changed = {"cases": 0, "places": 0, "dropped": len(payload["validated_incidents"]) - len(kept)}
+    payload["validated_incidents"] = kept
     for inc in payload["validated_incidents"]:
         inc["country"] = COUNTRIES.get(inc.get("country"), inc.get("country"))
-        if inc["case_id"] in fixes["cases"]:
-            inc.update(fixes["cases"][inc["case_id"]])
+        if inc["case_id"] in corrections:
+            inc.update(corrections[inc["case_id"]])
             changed["cases"] += 1
         name = (inc.get("location_text") or "").strip()
         if name in fixes["places"]:
@@ -871,6 +904,23 @@ def publish(release: int) -> dict[str, int]:
     return {"cases_now_public": len(shown.data or [])}
 
 
+def fix_live_pins() -> int:
+    """Correct the map points of older cases that landed on a wrong place of the same name."""
+    from pipeline.db import get_supabase
+
+    sb = get_supabase()
+    done = 0
+    for case_id, point in _read(CORPUS / "live_pin_fixes.json").items():
+        change = {
+            "lat": point["lat"],
+            "lon": point["lon"],
+            "geocode_method": None if point["lat"] is None else "manual",
+            "geocode_confidence": None if point["lat"] is None else "med",
+        }
+        done += len(sb.table("incidents").update(change).eq("case_id", case_id).execute().data or [])
+    return done
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import PURSUE releases")
     parser.add_argument("command", choices=["prepare", "retry-empty", "fix", "coverage", "publish"])
@@ -893,6 +943,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "fix":
         for release in releases:
             print(f"Release {release:02d}: {fix(release)}")
+            mark_tried(release)
         print("Collections:", collections())
         print("Linked:", link(releases))
         print("Site list:", coverage(releases))
@@ -902,6 +953,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     for release in releases:
         print(f"Release {release:02d}: {publish(release)}")
+    print("Older map points corrected:", fix_live_pins())
     from pipeline.seed_collections import seed
 
     seed()

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:09:47.393512+00:00",
+  "generated_at": "2026-12-25T20:29:57.021978+00:00",
   "records": [
     {
       "provider": "pursue",
@@ -12954,12 +12954,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952",
-      "classification": "historical_case_file",
-      "extract_or_source_only": "extract",
-      "accepted_incident_count": 1,
+      "classification": "correspondence",
+      "extract_or_source_only": "source_only",
+      "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_processed"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",

@@ -1,0 +1,21 @@
+{
+  "UNDATED-FBI-4237ED": {"lat": 38.7773, "lon": -75.0866, "why": "Fort Miles is in Delaware, the point was in Washington state"},
+  "1947-USAF-164FEB": {"lat": 42.6728, "lon": -88.5443, "why": "southern Wisconsin, the point was in North Carolina"},
+  "1947-USAF-C042": {"lat": 33.4484, "lon": -112.0741, "why": "Phoenix, Arizona, the point was in China"},
+  "UNDATED-FBI-71D05F": {"lat": 43.1058, "lon": -81.1414, "why": "Thorndale, Ontario, the point was in Texas"},
+  "UNDATED-FBI-DC536B": {"lat": 43.1435, "lon": -81.0300, "why": "Kintore, Ontario, the point was in Scotland"},
+  "2023-DEPARTMENT-98C959": {"lat": 19.4306, "lon": -99.1175, "why": "the Mexican Congress, the point was in Texas"},
+  "UNDATED-FBI-F1CFC9": {"lat": 38.7209, "lon": -75.0760, "why": "Rehoboth Beach, Delaware, the point was in Namibia"},
+  "1947-FBI-33B6": {"lat": 46.2024, "lon": -121.4909, "why": "Mount Adams, Washington, the point was in New Zealand"},
+  "1948-DEPARTMENT-85544F": {"lat": 35.6870, "lon": -105.9378, "why": "Santa Fe, the point was in western New Mexico"},
+  "UNDATED-NASA-46DF01": {"lat": 38.4700, "lon": -89.9300, "why": "St. Clair County, the point was near Chicago"},
+  "1949-USAF-4B0319": {"lat": 56.2300, "lon": -64.7200, "why": "Indian House Lake in northern Quebec, the point was in Ontario"},
+  "UNDATED-USAF-E0E5": {"lat": null, "lon": null, "why": "southwestern states, no single place"},
+  "UNDATED-FBI-AD6F1C": {"lat": null, "lon": null, "why": "State of Washington, the point was in Rhode Island"},
+  "1952-NASA-BD0AF8": {"lat": null, "lon": null, "why": "worldwide, the point was in Australia"},
+  "UNDATED-OTHER-FC97CA": {"lat": null, "lon": null, "why": "western U.S., the point was in New York"},
+  "UNDATED-OTHER-26A05E": {"lat": null, "lon": null, "why": "western U.S., the point was in New York"},
+  "UNDATED-DEPARTMENT-3685C6": {"lat": null, "lon": null, "why": "Pacific time zone, the point was on Norfolk Island"},
+  "1952-USN-BD13B7": {"lat": null, "lon": null, "why": "across the United States, no single place"},
+  "UNDATED-FBI-A4C4": {"lat": null, "lon": null, "why": "a lake with no name"}
+}

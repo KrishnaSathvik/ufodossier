@@ -6,8 +6,8 @@
     "south of Washington": {"lat": 38.8951, "lon": -77.0364, "why": "D.C. file, the lookup returned Chicago"},
     "Chicago area": {"lat": 41.8781, "lon": -87.6298, "why": "the lookup returned Manila"},
     "Catalina Isle, California": {"lat": 33.3879, "lon": -118.4163, "why": "the lookup returned Lake Tahoe"},
-    "Fontana & La Jolla, Calif": {"lat": 34.0922, "lon": -117.4350, "why": "two towns, placed at the first"},
-    "Tabriz, Azerbaijan": {"lat": 38.0800, "lon": 46.2919, "why": "Tabriz is in Iran"},
+    "Fontana & La Jolla, Calif": {"lat": 34.0922, "lon": -117.435, "why": "two towns, placed at the first"},
+    "Tabriz, Azerbaijan": {"lat": 38.08, "lon": 46.2919, "why": "Tabriz is in Iran"},
     "Wright Field": {"lat": 39.7794, "lon": -84.1031, "why": "the Ohio air base, the lookup returned Texas"},
     "Newcastle": {"lat": 39.6782, "lon": -75.6065, "why": "the Delaware air base, the lookup returned England"},
     "Wonsan, Korea": {"lat": 39.1528, "lon": 127.4436, "why": "the lookup returned South Korea"},
@@ -19,7 +19,8 @@
     "field by house": null,
     "community area": null,
     "front yard": null,
-    "United States": null
+    "United States": null,
+    "WASHINGTON D.C.": {"lat": 38.8950982, "lon": -77.0363849, "why": "the lookup missed the capital letters"}
   },
   "cases": {
     "UNDATED-USAF-67FF08": {
@@ -34,14 +35,37 @@
       "slug": "1953-usaf-round-saucer-over-catalina-california-6da1",
       "occurred_at": "1953-11-16",
       "occurred_at_precision": "day",
-      "occurred_at_text": "16 November 1953"
+      "occurred_at_text": "16 November 1953",
+      "resolution_status": "unresolved"
     },
-    "UNDATED-OTHER-5FDA00": {"occurred_at_text": "2026", "occurred_at_precision": "year"},
-    "UNDATED-USAF-FBFEF4": {"occurred_at": "1952-05-22", "occurred_at_precision": "day", "occurred_at_text": "22 May 1952 at 1600 hours"},
-    "UNDATED-USAF-163DCE": {"occurred_at_text": "November 1966"},
-    "UNDATED-USAF-AF9A8B": {"occurred_at_text": "December 1957"},
-    "UNDATED-USN-9F4969": {"occurred_at_text": "1957"},
-    "UNDATED-USAF-69E332": {"occurred_at_text": "1957"},
+    "UNDATED-OTHER-5FDA00": {
+      "occurred_at_text": "2026",
+      "occurred_at_precision": "year"
+    },
+    "UNDATED-USAF-FBFEF4": {
+      "case_id": "1952-USAF-FBFEF4",
+      "slug": "1952-usaf-radar-tracks-and-airborne-search-fbfe",
+      "title": "Radar tracks and airborne search, May 23, 1952",
+      "summary": "A door guard at Kirtland AFB reported a bright silver object in the western sky. Radar showed three tracks, identified as a Constellation, a Piper Cub and a C-47. A test flight searched for the object while it was still in sight from the ground and did not find it.",
+      "occurred_at": "1952-05-23",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "23 May 1952 at 1600 hours",
+      "resolution_status": "unresolved",
+      "resolution_notes": "The three radar tracks were identified as aircraft, the object itself was not. This statement reads 22 May. Two other sworn statements about the same object say 23 May."
+    },
+    "UNDATED-USAF-163DCE": {
+      "occurred_at_text": "November 1966",
+      "resolution_status": "unresolved"
+    },
+    "UNDATED-USAF-AF9A8B": {
+      "occurred_at_text": "December 1957"
+    },
+    "UNDATED-USN-9F4969": {
+      "occurred_at_text": "1957"
+    },
+    "UNDATED-USAF-69E332": {
+      "occurred_at_text": "1957"
+    },
     "UNDATED-DOW-50F177": {
       "case_id": "1957-DOW-50F177",
       "slug": "1957-gov-round-object-bursting-in-flame-50f1",
@@ -58,17 +82,6 @@
       "occurred_at_precision": "day",
       "occurred_at_text": "1 August 1952"
     },
-    "UNDATED-USAF-BC6D3D": {
-      "case_id": "1952-USAF-BC6D3D",
-      "slug": "1952-usaf-driver-reports-object-hampton-virginia-bc6d",
-      "title": "Driver reports object in Hampton, Virginia",
-      "summary": "A witness from Hollywood, Florida reported an object seen at night while driving in Hampton, Virginia, and filled in an Air Force questionnaire about it.",
-      "location_text": "Hampton, Virginia",
-      "region": "Virginia",
-      "occurred_at": "1952-08-01",
-      "occurred_at_precision": "day",
-      "occurred_at_text": "1 August 1952"
-    },
     "1950-USN-84BFBB": {
       "title": "Sausage-shaped object over Waukegan, Illinois",
       "slug": "1950-usn-sausage-shaped-object-over-waukegan-84bf",
@@ -79,18 +92,56 @@
       "location_text": "19th Street between M and N Streets NW, Washington, D.C.",
       "summary": "A college professor standing on 19th Street in Washington, D.C. observed a dull smoky grey mass with semi-circular forward portion that pulsated in length from unity to 2x at regular 30-second intervals, moving through an arc of about 35 degrees over 8 to 19 minutes."
     },
-    "1948-USAF-527491": {"resolution_status": "unresolved"},
+    "1948-USAF-527491": {
+      "resolution_status": "unresolved"
+    },
     "1962-USAF-160168": {
       "case_id": "1952-USAF-160168",
       "slug": "1952-usaf-radar-detection-of-unknown-aircraft-1601",
       "occurred_at": "1952-06-03",
       "occurred_at_text": "3 June 1952"
     },
-    "2022-OTHER-1D7310": {"title": "Bright lights at FL200 over Washington state", "region": "Washington"},
+    "2022-OTHER-1D7310": {
+      "title": "Bright lights at FL200 over Washington state",
+      "region": "Washington"
+    },
     "2023-MILITARY-7B59F1": {
       "title": "Aircraft detects unidentified aerial phenomenon over California",
       "region": "California",
       "summary": "A military aircraft detected an unidentified aerial phenomenon off its right side while traveling westbound at flight level 200, approximately 41 nautical miles northwest of the NID beacon in California, with the unknown phenomenon at approximately flight level 190."
+    },
+    "1952-USAF-98FAF8": {
+      "resolution_status": "unresolved",
+      "resolution_notes": "The observer's own opinion was a piece of paper carried up by the wind. Another sworn statement about the same object gives no explanation."
+    },
+    "UNDATED-NARA-8C2FD1": {
+      "title": "Roswell flying disk story of Dan and Mrs. Wilmot",
+      "summary": "A 2004 email titled \"Funny True Story\" copies an old newspaper story about Dan and Mrs. Wilmot of Roswell, who said a large glowing oval object crossed the sky from southeast to northwest in 40 to 50 seconds. The email gives no year. The Roswell Daily Record printed this story on July 8, 1947.",
+      "occurred_at_text": "July 1947"
+    },
+    "1953-USAF-839CE2": {
+      "resolution_status": "unresolved"
+    },
+    "UNDATED-DOW-4D2994": {
+      "resolution_status": "unresolved",
+      "resolution_notes": "The scan does not show which conclusion was ticked. The source suggested lights flashing on clouds or tracers."
+    },
+    "1952-USAF-FDD9F8": {
+      "resolution_status": "unresolved"
+    },
+    "UNDATED-USAF-35174B": {
+      "resolution_status": "unresolved"
+    },
+    "1947-FBI-FE574A": {
+      "resolution_status": "unresolved"
+    },
+    "1952-DOW-C01716": {
+      "resolution_status": "unresolved"
     }
-  }
+  },
+  "drop": {
+    "UNDATED-USAF-BC6D3D": "its only quote is the Air Force letter confirming that a report arrived",
+    "1952-USAF-BC6D3D": "its only quote is the Air Force letter confirming that a report arrived"
+  },
+  "same_sighting": [["1952-USAF-98FAF8", "1952-USAF-FBFEF4", "1952-USAF-DA878C"]]
 }

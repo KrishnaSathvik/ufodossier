@@ -294,3 +294,46 @@ def test_a_place_with_the_same_name_somewhere_else_is_not_used():
     assert ri._believable({"region": "Virginia"}, hit, "low")
     assert not ri._believable({"region": "California"}, hit, "high")
     assert not ri._believable({"region": None}, hit, "low")
+
+
+def test_reviewed_fixes_drop_and_join_cases(workspace, monkeypatch, tmp_path):
+    fixes = tmp_path / "fixes.json"
+    fixes.write_text(json.dumps({
+        "places": {},
+        "cases": {"UNDATED-1": {"case_id": "1952-1", "resolution_status": "unresolved"}},
+        "drop": {"LETTER": "no sighting in the quote"},
+        "same_sighting": [["1952-1", "1952-2"]],
+    }))
+    monkeypatch.setattr(ri, "FIXES", fixes)
+    path = workspace / "r7_local" / "extractions.json"
+    payload = json.loads(path.read_text())
+    payload["validated_incidents"] = [
+        {"case_id": "1952-1", "resolution_status": "identified"},  # renamed by an earlier run
+        {"case_id": "LETTER"},
+    ]
+    path.write_text(json.dumps(payload))
+    assert ri.fix(7)["dropped"] == 1
+    assert json.loads(path.read_text())["validated_incidents"] == [
+        {"case_id": "1952-1", "resolution_status": "unresolved", "country": None}
+    ]
+
+    events = {
+        "canonical_events": [
+            {"event_id": "a", "member_case_ids": ["1952-1"], "notes": []},
+            {"event_id": "b", "member_case_ids": ["1952-2"], "notes": []},
+        ],
+        "event_members": [{"event_id": "a", "case_id": "1952-1"}, {"event_id": "b", "case_id": "1952-2"}],
+        "event_sources": [],
+    }
+    ri._join_reviewed(events)
+    assert [e["member_case_ids"] for e in events["canonical_events"]] == [["1952-1", "1952-2"]]
+    assert {m["event_id"] for m in events["event_members"]} == {"a"}
+
+
+def test_older_map_points_are_corrected(workspace, database):
+    (workspace / "corpus" / "live_pin_fixes.json").write_text(json.dumps({
+        "A": {"lat": 1.5, "lon": 2.5, "why": ""}, "B": {"lat": None, "lon": None, "why": ""},
+    }))
+    database["incidents"] = [{"case_id": c, "lat": 9.0, "lon": 9.0} for c in ("A", "B", "C")]
+    assert ri.fix_live_pins() == 2
+    assert [r["lat"] for r in database["incidents"]] == [1.5, None, 9.0]
