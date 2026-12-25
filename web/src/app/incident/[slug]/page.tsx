@@ -70,8 +70,8 @@ function localIncident(idOrSlug: string) {
     video_url: null,
     cover_image_url: null,
     source_cover_image_url: null,
-    lat: null,
-    lon: null,
+    lat: fragment.lat,
+    lon: fragment.lon,
     local_only: true,
   };
 }

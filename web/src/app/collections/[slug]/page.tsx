@@ -1,5 +1,6 @@
 import { JsonLd } from "@/components/JsonLd";
 import { IncidentList } from "@/components/IncidentList";
+import { unpublishedCases, withNewCases } from "@/lib/unpublished";
 import { getSupabaseServer } from "@/lib/supabase";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -49,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!collection) return {};
 
   return {
-    title: `${collection.title} — UFO Dossier`,
+    title: collection.title,
     description: collection.standfirst,
     alternates: { canonical: `/collections/${slug}` },
     openGraph: {
@@ -66,7 +67,7 @@ export default async function CollectionPage({ params }: { params: Promise<{ slu
   const collection = await getCollection(slug);
   if (!collection) notFound();
 
-  const incidents = await getCollectionIncidents(collection.id);
+  const incidents = withNewCases(slug, await getCollectionIncidents(collection.id), await unpublishedCases());
 
   const introParas = collection.intro_md
     ? collection.intro_md.split("\n\n").filter(Boolean)

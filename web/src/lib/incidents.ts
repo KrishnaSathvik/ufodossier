@@ -1,6 +1,7 @@
 import { listSources } from "./corpus/catalog";
 import { getSupabaseServer } from "./supabase";
 import thumbnails from "./video-thumbnails.json";
+import { unpublishedCases } from "./unpublished";
 import { visibleOnly } from "./visibility";
 
 /** First frame of the recording, from DVIDS. Blank first frames are left out of the list. */
@@ -21,7 +22,8 @@ export async function getMapIncidents() {
   )
     .not("lat", "is", null)
     .not("lon", "is", null);
-  return data ?? [];
+  const added = (await unpublishedCases()).filter((row) => row.lat != null && row.lon != null);
+  return [...(data ?? []), ...added];
 }
 
 export async function getTotalIncidentCount() {
@@ -37,7 +39,8 @@ export async function getGeocodePendingCount() {
   const { count } = await visibleOnly(sb.from("incidents").select("id", { count: "exact", head: true }))
     .not("location_text", "is", null)
     .is("lat", null);
-  return count ?? 0;
+  const added = (await unpublishedCases()).filter((row) => row.location_text && row.lat == null);
+  return (count ?? 0) + added.length;
 }
 
 export async function getMediaIncidents() {

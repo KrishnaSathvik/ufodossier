@@ -171,20 +171,59 @@ def database(monkeypatch):
     return db
 
 
-def test_loaded_cases_stay_hidden_until_published(workspace, database):
-    first = ri.load(7)
-    assert first == {"files": 3, "cases_added_hidden": 2, "already_there": 0}
-    assert all(r["flagged"] and r["flag_reason"] == "staged_release_07" for r in database["incidents"])
+def test_nothing_is_public_until_the_last_row_is_in(workspace, database, monkeypatch):
+    database["incidents"] = [{"id": "old", "flagged": True, "flag_reason": "duplicate_excerpt"}]
+    ri._load(7)
+    new = [r for r in database["incidents"] if r["id"] != "old"]
+    assert len(new) == 2 and all(r["flagged"] and r["flag_reason"] == "loading_release_07" for r in new)
     assert {r["status"] for r in database["source_records"]} == {"pending"}
-    assert len(database["source_records"]) == 28
     assert not database["releases"][0]["is_public"]
 
-    # Running it again adds nothing.
-    assert ri.load(7)["cases_added_hidden"] == 0
-    assert (len(database["incidents"]), len(database["source_files"])) == (2, 3)
-
-    # An older duplicate that is flagged for another reason stays flagged.
-    database["incidents"].append({"id": "old", "flagged": True, "flag_reason": "duplicate_excerpt"})
+    # Publishing finishes the job, and leaves nothing of the loading state behind.
     assert ri.publish(7) == {"cases_now_public": 2}
-    assert [r["flagged"] for r in database["incidents"]] == [False, False, True]
+    assert [(r["flagged"], r["flag_reason"]) for r in new] == [(False, None)] * 2
     assert {r["status"] for r in database["source_records"]} == {"active"}
+    assert database["releases"][0]["is_public"]
+    # An older duplicate that is flagged for another reason stays flagged.
+    assert database["incidents"][0]["flagged"]
+
+    # Running it again adds nothing.
+    counts = {name: len(rows) for name, rows in database.items()}
+    ri.publish(7)
+    assert {name: len(rows) for name, rows in database.items()} == counts
+
+
+def test_prepare_never_opens_the_database(workspace, monkeypatch):
+    def refuse():
+        raise AssertionError("prepare opened the database")
+
+    monkeypatch.setitem(sys.modules, "pipeline.db", types.SimpleNamespace(get_supabase=refuse))
+    monkeypatch.setitem(sys.modules, "pipeline.geocode", types.SimpleNamespace(
+        MIN_DELAY=0,
+        confidence_from_importance=lambda _i: "med",
+        geocode_location=lambda name: {"lat": 63.8, "lon": -171.7, "importance": 0.4} if "Alaska" in name else None,
+    ))
+    monkeypatch.setitem(sys.modules, "pipeline.section_router", types.SimpleNamespace(select_chunks=lambda *_a, **_k: ([], [])))
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
+    monkeypatch.setattr(ri, "fetch", lambda _r: {"ok": 3, "err": 0})
+    monkeypatch.setattr(ri, "classify", lambda _r: {})
+    monkeypatch.setattr(ri, "_to_extract", lambda _r: [])
+    monkeypatch.setattr(ri, "extract", lambda _r: {})
+    assert ri.prepare([7], 5) == 0
+
+    cases = json.loads((workspace / "r7_local" / "extractions.json").read_text())["validated_incidents"]
+    assert [c.get("lat") for c in cases] == [63.8, None]
+    groups = json.loads((workspace / "corpus" / "new_collection_cases.json").read_text())
+    assert groups["unresolved"]["case_ids"] == ["1953-USAF-AAAAAA", "1953-USAF-BBBBBB"]
+    assert groups["unresolved"]["limit"] == 25
+    assert groups["cases-resolved"]["case_ids"] == []
+
+
+def test_collection_rules_match_like_the_database():
+    row = {"branch": "NASA", "source_filename": "x/Apollo_11.pdf", "sensor_types": ["radar", "visual"], "occurred_at": "1952-07-20"}
+    assert ri._matches(row, "source_filename", "ilike", "%apollo%")
+    assert not ri._matches(row, "source_filename", "ilike", "apollo%")
+    assert ri._matches(row, "sensor_types", "cs", ["radar"])
+    assert not ri._matches(row, "sensor_types", "cs", ["infrared"])
+    assert ri._matches(row, "occurred_at", "gte", "1947-01-01")
+    assert not ri._matches(row, "country", "eq", "US")

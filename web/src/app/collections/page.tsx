@@ -1,3 +1,4 @@
+import { unpublishedCases, withNewCases } from "@/lib/unpublished";
 import { getSupabaseServer } from "@/lib/supabase";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -38,10 +39,11 @@ async function getCollections() {
     countMap.set(row.collection_id, (countMap.get(row.collection_id) ?? 0) + 1);
   }
 
-  return collections.map((c) => ({
-    ...c,
-    incident_count: countMap.get(c.id) ?? 0,
-  }));
+  const unpublished = await unpublishedCases();
+  return collections.map((c) => {
+    const current = Array.from({ length: countMap.get(c.id) ?? 0 }, () => ({ occurred_at: null }));
+    return { ...c, incident_count: withNewCases(c.slug, current, unpublished).length };
+  });
 }
 
 export default async function CollectionsPage() {

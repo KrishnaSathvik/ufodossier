@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { RedactedExcerpt } from "@/components/RedactedExcerpt";
 import { getSupabaseServer } from "@/lib/supabase";
 import { getCorpusStats, listReleases } from "@/lib/corpus/catalog";
+import { byNewest, unpublishedCases } from "@/lib/unpublished";
 import { visibleOnly } from "@/lib/visibility";
 import Link from "next/link";
 import Image from "next/image";
@@ -76,12 +77,18 @@ async function getFeatured() {
 }
 
 export default async function HomePage() {
-  const [stats, incidents, featured, corpus] = await Promise.all([
+  const [stats, published, publishedFeature, corpus, unpublished] = await Promise.all([
     getStats(),
     getAllIncidents(),
     getFeatured(),
     Promise.resolve(getCorpusStats()),
+    unpublishedCases(),
   ]);
+  const upcoming = unpublished.sort((a, b) => b.tranche_number - a.tranche_number || byNewest(a, b));
+  const incidents = [...upcoming, ...published];
+  const featured = upcoming.find((incident) => incident.resolution_status === "unresolved") ?? publishedFeature;
+  stats.incident_count += upcoming.length;
+  stats.unresolved_count += upcoming.filter((incident) => incident.resolution_status === "unresolved").length;
 
   const latestIncidents = incidents.filter((incident) => incident.id !== featured?.id).slice(0, 10);
 

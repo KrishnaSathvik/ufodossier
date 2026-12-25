@@ -1,5 +1,6 @@
 import { IncidentList } from "@/components/IncidentList";
 import { getSupabaseServer } from "@/lib/supabase";
+import { byNewest, unpublishedCases } from "@/lib/unpublished";
 import { visibleOnly } from "@/lib/visibility";
 import type { Metadata } from "next";
 
@@ -27,7 +28,8 @@ async function getAllIncidents() {
     if (data.length < batchSize) break;
     from += batchSize;
   }
-  return all;
+  const added = await unpublishedCases();
+  return added.length > 0 ? [...all, ...added].sort(byNewest) : all;
 }
 
 export default async function IncidentsPage() {

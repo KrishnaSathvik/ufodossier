@@ -51,6 +51,8 @@ export type FragmentRecord = {
   occurredAtPrecision: string | null;
   altitudeFeet: number | null;
   durationSeconds: number | null;
+  lat: number | null;
+  lon: number | null;
 };
 
 type CoverageRow = {
@@ -191,6 +193,8 @@ function toFragment(row: Record<string, unknown>, release: string): FragmentReco
     occurredAtPrecision: (row.occurred_at_precision as string | null) ?? null,
     altitudeFeet: typeof row.altitude_feet === "number" ? row.altitude_feet : null,
     durationSeconds: typeof row.duration_seconds === "number" ? row.duration_seconds : null,
+    lat: typeof row.lat === "number" ? row.lat : null,
+    lon: typeof row.lon === "number" ? row.lon : null,
   };
 }
 
@@ -493,6 +497,11 @@ export function identityForCase(caseId: string): CanonicalContext | null {
     seriesLabel: series?.label,
     seriesEventCount: series?.event_ids.length,
   };
+}
+
+/** Which collections the newest cases fall into. Written by pipeline/release_import.py. */
+export function getCollectionMatches(): Record<string, { case_ids: string[]; limit: number | null; newest_first: boolean }> {
+  return readJsonOptional("pipeline/reports/corpus_qa/new_collection_cases.json", {});
 }
 
 export function sourceOnlyIds(): string[] {

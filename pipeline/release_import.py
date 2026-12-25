@@ -6,19 +6,18 @@ release no longer needs its own runner. The parts that decide what counts as a
 case are the frozen ones: classifier, page router, Haiku extraction, quote
 check, evidence check and Linker V1.
 
-  python -m pipeline.release_import add --releases 7 8 9
-      prepare, then load. Stops before load if anything in prepare failed.
-
   python -m pipeline.release_import prepare --releases 7 8 9
-      Download the PDFs, read them, extract and check cases, link them, and
-      update the JSON the site reads. Local files only. Safe to run again:
-      finished downloads, OCR and extractions are reused.
-
-  python -m pipeline.release_import load --releases 7 8 9
-      Copy the result to Supabase as HIDDEN rows. The live site skips them.
+      Download the PDFs, read them, extract and check cases, place them on the
+      map, link them, and update the JSON the site reads. This only writes files
+      on this computer (.cache and pipeline/reports). It never opens the
+      database, so the live site cannot change. Safe to run again: finished downloads, OCR and
+      extractions are reused. Commit and push the files, and the Vercel preview
+      of the branch shows the new cases.
 
   python -m pipeline.release_import publish --releases 7 8 9
-      Make those rows public. Run only after the preview is approved.
+      Copy the approved cases to Supabase and make them public. Run it once,
+      after the branch is on main. Rows stay flagged until the last one is in,
+      so a stop halfway shows nothing.
 
 Keys come from pipeline/.env, as before.
 """
@@ -57,13 +56,14 @@ INCIDENT_COLUMNS = (
     "reporting_unit", "sensor_types", "duration_seconds", "altitude_feet",
     "shape_description", "size_description", "title", "summary", "raw_excerpt",
     "resolution_status", "resolution_notes", "extracted_at",
-    "extraction_model", "extraction_version",
+    "extraction_model", "extraction_version", "lat", "lon", "geocode_method",
+    "geocode_confidence",
 )
 
 
-def staged_reason(release: int) -> str:
-    """Marks rows that are loaded but not approved. The web preview reads it."""
-    return f"staged_release_{release:02d}"
+def loading_reason(release: int) -> str:
+    """Marks rows of a release that is still being copied to the database."""
+    return f"loading_release_{release:02d}"
 
 
 def _now() -> str:
@@ -409,6 +409,8 @@ def prepare(releases: list[int], max_usd: float) -> int:
         return 2
     for release in releases:
         extract(release)
+        print(f"Release {release:02d}: {place(release)}")
+    print("Collections:", collections())
     print("Linked:", link(releases))
     print("Site list:", coverage(releases))
     if failed:
@@ -416,8 +418,87 @@ def prepare(releases: list[int], max_usd: float) -> int:
     return 1 if failed else 0
 
 
+def place(release: int) -> dict[str, int]:
+    """Add map points to the new cases. Each place name is looked up once."""
+    from pipeline.geocode import MIN_DELAY, confidence_from_importance, geocode_location
+
+    path = report_dir(release) / "extractions.json"
+    payload = _read(path)
+    found: dict[str, dict | None] = {}
+    for inc in payload["validated_incidents"]:
+        name = (inc.get("location_text") or "").strip()
+        if inc.get("place_checked") or not name:
+            continue
+        if name not in found:
+            found[name] = geocode_location(name)
+            time.sleep(MIN_DELAY)
+        hit = found[name]
+        if hit:
+            inc["lat"], inc["lon"] = hit["lat"], hit["lon"]
+            inc["geocode_method"] = "nominatim"
+            inc["geocode_confidence"] = confidence_from_importance(hit["importance"])
+        inc["place_checked"] = True
+    _write(path, payload)
+    cases = payload["validated_incidents"]
+    return {"cases": len(cases), "on_map": sum(1 for inc in cases if inc.get("lat") is not None)}
+
+
+def _matches(row: dict[str, Any], column: str, op: str, value: Any) -> bool:
+    """The few PostgREST filters that seed_collections.COLLECTIONS uses."""
+    have = row.get(column)
+    if have is None:
+        return False
+    if op == "eq":
+        return str(have) == str(value)
+    if op == "ilike":
+        pattern = ".*".join(re.escape(part) for part in str(value).split("%"))
+        return re.fullmatch(pattern, str(have), re.IGNORECASE | re.DOTALL) is not None
+    if op == "gte":
+        return str(have) >= value
+    if op == "lte":
+        return str(have) <= value
+    if op == "cs":
+        return set(value) <= set(have)
+    raise ValueError(f"filter {op} is not supported")
+
+
+def collections() -> dict[str, int]:
+    """
+    Say which collections the new cases belong to, by the seeding rules.
+
+    The preview reads this. On publish, seed_collections decides again from
+    the database with the same rules.
+    """
+    from pipeline.seed_collections import COLLECTIONS
+
+    agencies = {row["external_id"]: row["agency"] for row in official_records() if row["source_type"] == "pdf"}
+    rows = [
+        {**inc, "source_agency": agencies.get(inc["source_external_id"])}
+        for path in sorted(REPORTS.glob("r*_local/extractions.json"))
+        if int(re.search(r"r(\d+)_local", str(path)).group(1)) >= FIRST_RELEASE
+        for inc in _read(path)["validated_incidents"]
+    ]
+    out = {}
+    for spec in COLLECTIONS:
+        query = spec["query"]
+        if query.get("case_ids"):
+            hits = [row for row in rows if row["case_id"] in query["case_ids"]]
+        elif "or_filters" in query:
+            rules = [rule.split(".", 2) for rule in query["or_filters"].split(",")]
+            hits = [row for row in rows if any(_matches(row, *rule) for rule in rules)]
+        else:
+            hits = [row for row in rows if all(_matches(row, *rule) for rule in query.get("filters", []))]
+        out[spec["slug"]] = {
+            "case_ids": [row["case_id"] for row in hits],
+            "limit": query.get("limit"),
+            "newest_first": "order" in query,
+        }
+    _write(CORPUS / "new_collection_cases.json", out)
+    return {slug: len(row["case_ids"]) for slug, row in out.items() if row["case_ids"]}
+
+
 # --------------------------------------------------------------------------
-# load and publish
+# publish
 # --------------------------------------------------------------------------
 
 
@@ -479,9 +560,9 @@ def _embed(texts: list[str]) -> list[list[float]]:
     return vectors + (embed_batch(batch) if batch else [])
 
 
-def load(release: int) -> dict[str, int]:
+def _load(release: int) -> dict[str, int]:
+    """Copy one release to Supabase. Everything stays hidden: cases flagged, files pending."""
     from pipeline.db import get_supabase
-    from pipeline.geocode import MIN_DELAY, confidence_from_importance, geocode_location
 
     out = report_dir(release)
     classified = {r["external_id"]: r for r in _read(out / "classifications.json")["results"]}
@@ -517,26 +598,13 @@ def load(release: int) -> dict[str, int]:
 
     pending = [i for i in incidents if not _one(sb, "incidents", "id", case_id=i["case_id"])]
     vectors = _embed([f"{i['title']}\n{i['summary']}\n{i['raw_excerpt']}" for i in pending])
-    places: dict[str, dict | None] = {}
     for inc, vector in zip(pending, vectors):
         eid = inc["source_external_id"]
         row = {key: inc[key] for key in INCIDENT_COLUMNS if inc.get(key) is not None}
         row["source_file_id"] = files[eid]
         row["embedding"] = "[" + ",".join(str(x) for x in vector) + "]"
         row["flagged"] = True
-        row["flag_reason"] = staged_reason(release)
-        place = (inc.get("location_text") or "").strip()
-        if place and place not in places:
-            places[place] = geocode_location(place)
-            time.sleep(MIN_DELAY)
-        hit = places.get(place)
-        if hit:
-            row.update(
-                lat=hit["lat"],
-                lon=hit["lon"],
-                geocode_method="nominatim",
-                geocode_confidence=confidence_from_importance(hit["importance"]),
-            )
+        row["flag_reason"] = loading_reason(release)
         saved = sb.table("incidents").insert(row).execute().data[0]
         sb.table("incident_sources").insert(
             {
@@ -546,17 +614,18 @@ def load(release: int) -> dict[str, int]:
                 "role": "primary",
             }
         ).execute()
-    return {"files": len(files), "cases_added_hidden": len(pending), "already_there": len(incidents) - len(pending)}
+    return {"files": len(files), "cases_copied": len(pending), "already_there": len(incidents) - len(pending)}
 
 
 def publish(release: int) -> dict[str, int]:
     from pipeline.db import get_supabase
 
+    print(f"Release {release:02d}: {_load(release)}")
     sb = get_supabase()
     shown = (
         sb.table("incidents")
         .update({"flagged": False, "flag_reason": None})
-        .eq("flag_reason", staged_reason(release))
+        .eq("flag_reason", loading_reason(release))
         .execute()
     )
     sb.table("source_records").update({"status": "active"}).eq("release_number", release).eq(
@@ -570,7 +639,7 @@ def publish(release: int) -> dict[str, int]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import PURSUE releases")
-    parser.add_argument("command", choices=["add", "prepare", "coverage", "load", "publish"])
+    parser.add_argument("command", choices=["prepare", "coverage", "publish"])
     parser.add_argument("--releases", type=int, nargs="+", required=True)
     parser.add_argument("--max-usd", type=float, default=DEFAULT_MAX_USD)
     args = parser.parse_args(argv)
@@ -581,18 +650,11 @@ def main(argv: list[str] | None = None) -> int:
     if releases[0] < FIRST_RELEASE:
         raise SystemExit(f"Releases before {FIRST_RELEASE:02d} are already loaded.")
 
-    if args.command in {"add", "prepare"}:
-        code = prepare(releases, args.max_usd)
-        if code or args.command == "prepare":
-            return code
+    if args.command == "prepare":
+        return prepare(releases, args.max_usd)
     if args.command == "coverage":
         print(coverage(releases))
         return 0
-    if args.command in {"add", "load"}:
-        for release in releases:
-            print(f"Release {release:02d}: {load(release)}")
-        return 0
-
     for release in releases:
         print(f"Release {release:02d}: {publish(release)}")
     from pipeline.seed_collections import seed
