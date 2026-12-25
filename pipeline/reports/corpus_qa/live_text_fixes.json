@@ -1,0 +1,14 @@
+{
+  "UNDATED-USAF-F28F86": {
+    "title": "Washington D.C. Radar and Pilot Sightings - July 20, 1952",
+    "occurred_at": "1952-07-20",
+    "occurred_at_precision": "day",
+    "why": "The passage gives no year; it describes the July 1952 Washington sightings, not 1951"
+  },
+  "UNDATED-USAF-D173A2": {
+    "title": "Washington D.C. Radar and Interceptor Engagement - July 26, 1952",
+    "occurred_at": "1952-07-26",
+    "occurred_at_precision": "day",
+    "why": "The second night of the same sightings, a week later"
+  }
+}

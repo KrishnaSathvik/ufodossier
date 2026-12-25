@@ -24,7 +24,7 @@ check, evidence check and Linker V1.
 
   python -m pipeline.release_import publish --releases 7 8 9
       Copy the approved cases to Supabase, make them public and correct the older
-      map points listed in corpus_qa/live_pin_fixes.json. Run it once,
+      map points and dates listed in corpus_qa/live_*_fixes.json. Run it once,
       after the branch is on main. Rows stay flagged until the last one is in,
       so a stop halfway shows nothing.
 
@@ -921,6 +921,18 @@ def fix_live_pins() -> int:
     return done
 
 
+def fix_live_dates() -> int:
+    """Correct the title and date of older cases that were given the wrong year."""
+    from pipeline.db import get_supabase
+
+    sb = get_supabase()
+    done = 0
+    for case_id, fix in _read(CORPUS / "live_text_fixes.json").items():
+        change = {key: value for key, value in fix.items() if key != "why"}
+        done += len(sb.table("incidents").update(change).eq("case_id", case_id).execute().data or [])
+    return done
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Import PURSUE releases")
     parser.add_argument("command", choices=["prepare", "retry-empty", "fix", "coverage", "publish"])
@@ -954,6 +966,7 @@ def main(argv: list[str] | None = None) -> int:
     for release in releases:
         print(f"Release {release:02d}: {publish(release)}")
     print("Older map points corrected:", fix_live_pins())
+    print("Older dates corrected:", fix_live_dates())
     from pipeline.seed_collections import seed
 
     seed()

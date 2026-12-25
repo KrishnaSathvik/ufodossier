@@ -196,7 +196,7 @@ def _run_query(sb, spec: dict) -> list[str]:
         rows = sorted(result.data or [], key=lambda row: order.get(row["case_id"], 10_000))
         return [row["id"] for row in rows]
 
-    q = sb.table(spec["table"]).select("id").eq("flagged", False)
+    q = sb.table(spec["table"]).select("id, occurred_at").eq("flagged", False)
 
     if "or_filters" in spec:
         q = q.or_(spec["or_filters"])
@@ -212,7 +212,11 @@ def _run_query(sb, spec: dict) -> list[str]:
         q = q.limit(spec["limit"])
 
     result = q.execute()
-    return [row["id"] for row in (result.data or [])]
+    rows = result.data or []
+    if "order" not in spec:
+        # No order given: oldest first, undated last.
+        rows = sorted(rows, key=lambda row: row.get("occurred_at") or "9999")
+    return [row["id"] for row in rows]
 
 
 def seed():

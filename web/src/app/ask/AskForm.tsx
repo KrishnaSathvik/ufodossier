@@ -62,6 +62,8 @@ function answerText(text: string, citations: Citation[]): string {
     )
     .replace(/[ \t]+([.,;:!?])/g, "$1")
     .replace(/[ \t]{2,}/g, " ")
+    // A list right under its opening line still shows as a list.
+    .replace(/^(?!\s*[-*]\s)(.*\S.*)\n(?=\s*[-*]\s)/gm, "$1\n\n")
     .trim();
 }
 

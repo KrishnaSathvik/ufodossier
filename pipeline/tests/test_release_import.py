@@ -337,3 +337,13 @@ def test_older_map_points_are_corrected(workspace, database):
     database["incidents"] = [{"case_id": c, "lat": 9.0, "lon": 9.0} for c in ("A", "B", "C")]
     assert ri.fix_live_pins() == 2
     assert [r["lat"] for r in database["incidents"]] == [1.5, None, 9.0]
+
+
+def test_older_dates_are_corrected(workspace, database):
+    (workspace / "corpus" / "live_text_fixes.json").write_text(json.dumps({
+        "A": {"title": "July 20, 1952", "occurred_at": "1952-07-20", "why": ""},
+    }))
+    database["incidents"] = [{"case_id": c, "title": "old", "occurred_at": None} for c in ("A", "B")]
+    assert ri.fix_live_dates() == 1
+    assert database["incidents"][0] == {"case_id": "A", "title": "July 20, 1952", "occurred_at": "1952-07-20"}
+    assert database["incidents"][1]["title"] == "old"
