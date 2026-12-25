@@ -1,6 +1,6 @@
 {
   "What did the FBI investigate in 1947?": {
-    "answer": "There are 33 FBI records from 1947; eight are shown here. They concern reports of flying discs and other unusual objects, including the June 24 Mount Rainier/Mount Adams reports [1947-FBI-0292] [1947-FBI-33B6], sightings near Bakersfield, Boise, Hackensack, and Twin Falls [1947-FBI-22AF] [1947-FBI-3A2E52] [1947-FBI-0E20EB] [1947-FBI-1E3E2B], and photographs taken in Phoenix [1947-FBI-54799C].\n\nThe FBI and Navy also examined a reported disc that landed on a Seattle roof. They found a constructed device made with plywood, radio tubes, and an oil container [1947-FBI-589206]. Several of the other reports remain unresolved in the records shown.",
+    "answer": "The archive has 38 FBI records from 1947. The ten shown here are mostly reports of flying discs or groups of objects, plus two cases involving physical material.\n\nSightings around June 24, 1947:\n- Kenneth Arnold, an experienced pilot, reported a formation of fast, disc-like objects near Mount Rainier. The case is unresolved [1947-FBI-0292].\n- A prospector in the Mt. Adams district said he saw the same objects at about the same time. He described them as round, about 30 feet across, and tapering to a point. This is also unresolved [1947-FBI-33B6].\n\nOther sightings:\n- Bakersfield, California, June 14: a pilot saw ten objects flying north, and seven later returned. The file marks it identified, but its explanation is doubtful. The witness first thought they were Navy XF5U-1 aircraft, yet only one was built and it never left Connecticut [1947-FBI-22AF].\n- Hackensack, New Jersey, August 3: two men reported a slowly revolving disc that moved rapidly. Unresolved [1947-FBI-0E20EB].\n- Philadelphia, August 6: several people saw a large white object with a buzzing or hissing sound and a trail. A chemical fire nearby was checked but did not match. No definitive explanation was found [1947-FBI-3CC541].\n- Twin Falls, Idaho, August 19: residents saw groups of objects in triangular and other formations. Two records cover this event, and both are unresolved [1947-FBI-1E3E2B] [1947-FBI-69E1E9].\n- Logan, Utah, September 8: witnesses saw groups of small white or yellowish objects. They thought the objects could be birds, but they seemed to move faster. Unresolved [1947-FBI-C1D58C].\n\nPhysical material:\n- West Rindge, New Hampshire, July 7: metal fragments caused burned spots and small fires. MIT scientists estimated the original object was about 14 inches across, machine-tooled, and exposed to intense heat. The file suggests a possible jet turbo plane or V-2 bomb lining, but the case is unresolved [1947-FBI-FE574A].\n- Seattle, July 16: a disk found on a roof was examined by Navy experts and FBI agents. It was a constructed device of plywood, radio tubes, and an oil can, and it could not fly [1947-FBI-D76FE8].",
     "citations": [
       {
         "id": "1947-FBI-0292",
@@ -30,15 +30,6 @@
         "href": "/incident/1947-gov-richard-rankin-bakersfield-sighting-22af"
       },
       {
-        "id": "1947-FBI-3A2E52",
-        "slug": "1947-gov-united-airlines-crew-boise-sighting-3a2e",
-        "case_id": "1947-FBI-3A2E52",
-        "title": "United Airlines crew Boise sighting",
-        "occurred_at": "1947-07-04",
-        "location_text": "over Boise, Idaho",
-        "href": "/incident/1947-gov-united-airlines-crew-boise-sighting-3a2e"
-      },
-      {
         "id": "1947-FBI-0E20EB",
         "slug": "1947-fbi-hackensack-nj-flying-disc-sighting-0e20",
         "case_id": "1947-FBI-0E20EB",
@@ -46,6 +37,15 @@
         "occurred_at": "1947-08-03",
         "location_text": "HACKENSACK, NJ",
         "href": "/incident/1947-fbi-hackensack-nj-flying-disc-sighting-0e20"
+      },
+      {
+        "id": "1947-FBI-3CC541",
+        "slug": "1947-fbi-flying-objects-over-philadelphia-3cc5",
+        "case_id": "1947-FBI-3CC541",
+        "title": "Flying Objects over Philadelphia",
+        "occurred_at": "1947-08-06",
+        "location_text": "Philadelphia, Pennsylvania",
+        "href": "/incident/1947-fbi-flying-objects-over-philadelphia-3cc5"
       },
       {
         "id": "1947-FBI-1E3E2B",
@@ -57,46 +57,46 @@
         "href": "/incident/1947-gov-twin-falls-idaho-multiple-observations-1e3e"
       },
       {
-        "id": "1947-FBI-54799C",
-        "slug": "1947-fbi-william-rhoads-arizona-photographs-5479",
-        "case_id": "1947-FBI-54799C",
-        "title": "William Rhoads Arizona photographs",
+        "id": "1947-FBI-69E1E9",
+        "slug": "1947-fbi-flying-objects-over-twin-falls-69e1",
+        "case_id": "1947-FBI-69E1E9",
+        "title": "Flying Objects over Twin Falls, Idaho",
+        "occurred_at": "1947-08-19",
+        "location_text": "Twin Falls, Idaho",
+        "href": "/incident/1947-fbi-flying-objects-over-twin-falls-69e1"
+      },
+      {
+        "id": "1947-FBI-C1D58C",
+        "slug": "1947-fbi-flying-objects-over-logan-utah-c1d5",
+        "case_id": "1947-FBI-C1D58C",
+        "title": "Flying Objects over Logan, Utah",
+        "occurred_at": "1947-09-08",
+        "location_text": "Logan, Utah",
+        "href": "/incident/1947-fbi-flying-objects-over-logan-utah-c1d5"
+      },
+      {
+        "id": "1947-FBI-FE574A",
+        "slug": "1947-fbi-metal-fragments-at-west-rindge-fe57",
+        "case_id": "1947-FBI-FE574A",
+        "title": "Metal Fragments at West Rindge, New Hampshire",
         "occurred_at": "1947-07-07",
-        "location_text": "Phoenix, Arizona",
-        "href": "/incident/1947-fbi-william-rhoads-arizona-photographs-5479"
+        "location_text": "WEST RINDGE , N. H.",
+        "href": "/incident/1947-fbi-metal-fragments-at-west-rindge-fe57"
       },
       {
-        "id": "1947-FBI-589206",
-        "slug": "1947-fbi-seattle-disk-landing-on-roof-5892",
-        "case_id": "1947-FBI-589206",
-        "title": "Seattle disk landing on roof, July 16, 1947",
-        "occurred_at": "1947-07-15",
-        "location_text": "Seattle, Washington",
-        "href": "/incident/1947-fbi-seattle-disk-landing-on-roof-5892"
-      },
-      {
-        "id": "DOW-UAP-D097",
-        "slug": null,
-        "case_id": "DOW-UAP-D097",
-        "title": "DOW-UAP-D097, Project Sign Progress Report, 1948",
-        "occurred_at": null,
-        "location_text": null,
-        "href": "/source/DOW-UAP-D097"
-      },
-      {
-        "id": "DOW-UAP-D100",
-        "slug": null,
-        "case_id": "DOW-UAP-D100",
-        "title": "DOW-UAP-D100, Air Materiel Command Report on Unidentified Flying Objects, 1947-1948",
-        "occurred_at": null,
-        "location_text": null,
-        "href": "/source/DOW-UAP-D100"
+        "id": "1947-FBI-D76FE8",
+        "slug": "1947-fbi-flying-disk-on-roof-in-d76f",
+        "case_id": "1947-FBI-D76FE8",
+        "title": "Flying Disk on Roof in Seattle",
+        "occurred_at": "1947-07-16",
+        "location_text": "SEATTIE",
+        "href": "/incident/1947-fbi-flying-disk-on-roof-in-d76f"
       }
     ],
     "citation_status": "valid"
   },
   "Which incidents involved radar detection?": {
-    "answer": "Thirty-three records mention radar. The incidents described in the records shown are:\n\n- January 1947, North Sea: Radar detected a fast object that an RAF fighter could not intercept. [1947-USN-7828E5]\n- April 18, 1948: Air-search radar tracked a target; its location is not stated. [1948-USAF-A09FD8]\n- March 1–4, 1950, Oak Ridge: Stuart Adcock reported repeated radar returns. Investigators could not verify them and questioned his equipment’s reliability. [1950-USAF-ABC2] [1950-USAF-3455]\n- June 29, 1950, Phoenix: An object seen by witnesses was also tracked by radar and pursued by a B-29. [1950-USAF-B40F]\n- October 12, 1950, Oak Ridge: Ground radar indicated at least eleven objects. An intercepting fighter reported no visual or onboard-radar contact. [1950-USAF-A022]\n- December 14, 1950, Oak Ridge: Radar showed a group of targets; a fighter intercept produced no visual identification. [1950-USAF-0972]\n- December 20, 1950, Oak Ridge: Radar detected a slow-moving return. An F-82 intercepted and circled a small smoke cloud. [1950-USAF-1E05]\n- July 1955, near Newfoundland: A KC-97 crew’s sighting coincided with ground-radar returns. A USAF committee could not explain both, according to DOW-UAP-D095, Joint U.S.-Canadian Aviation Projects and UFO Sighting Reports, 1954-1955.\n- November 19, 1964, near Puerto Rico: A Navy pilot reported an object, and USS Gyatt recorded a radar track. CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965, and CIA-UAP-D023, Briefing Notes for Mr. Walter Elder, describe the same incident.",
+    "answer": "The archive has 103 records that mention radar. These are the closest matches.\n\nCases with radar detections:\n- North Sea, January 1947: an RAF Mosquito night fighter tried and failed to intercept a very rapid object detected by radar. Unresolved. [1947-USN-7828E5]\n- Oak Ridge, Tennessee, March 1950: Stuart Adcock reported an object at about 100,000 feet on his own adapted radar set. Investigators doubted his equipment and could not verify it. [1950-USAF-3455]\n- Oak Ridge, October 12, 1950: Air Force radar at Knoxville picked up eleven or more objects crossing the atomic facility. A fighter sent to intercept found nothing visually or on its own radar. Unresolved. [1950-USAF-A022]\n- Chicago area, June 3, 1952: six to ten unknown aircraft were tracked at about 25,900 feet and 450 mph. Headquarters concluded the cause was very probably arcing in the equipment. [1952-USAF-160168]\n- Unspecified radar station, June 24-27, 1952: operators saw blips moving at about 3,600 mph during severe electrical storms. Unresolved. [UNDATED-USAF-B37084]\n- TIMOTHY radar site, June 22, 1954: an F-86D tracked a target that split into two returns and disappeared. A radar malfunction was ruled out. Unresolved. [1954-USAF-34623D]\n- Near Puerto Rico, November 19, 1968: the USS Clyatt held an object on radar for twenty-one seconds as it closed on a fighter. Unresolved. [1968-USN-6F2707]\n- Cinq-Mars-la-Pile, France, January 28, 1994: a control center recorded an unidentified track. Unresolved. [1994-USAF-3880AD]\n- W72 areas, November 24, 2015: a radar detection was reported, along with alleged helmet camera footage of a dark moving object. Unresolved. [2015-USAF-38D9C4]\n- United States, 2023: a civil radar recorded eight detections over 84 seconds at an estimated 55,000 to 70,000 feet. If they were one object, its speed was at least about 1,650 mph, but the data cannot confirm that. Unresolved. [UNDATED-DOW-07AB46] The same event is covered in \"DOW-UAP-D165, Unresolved Radar Detection, North America, 2023\".\n\nReleased files that describe other radar incidents:\n- \"DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952\": two F-94s made radar contact with four objects reported in a V formation on July 26, 1952.\n- \"DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952\": covers the July 1952 radar and visual reports over Washington. Samford assessed them as most likely natural or atmospheric phenomena.\n- \"DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014\": an F/A-18F crew detected two motionless radar tracks on April 23, 2014, then saw two more objects pass rapidly through the infrared view.",
     "citations": [
       {
         "id": "1947-USN-7828E5",
@@ -108,24 +108,6 @@
         "href": "/incident/1947-usn-north-sea-radar-detection-raf-7828"
       },
       {
-        "id": "1948-USAF-A09FD8",
-        "slug": "1948-usaf-radar-contact-18-april-1948-a09f",
-        "case_id": "1948-USAF-A09FD8",
-        "title": "Radar Contact - 18 April 1948",
-        "occurred_at": "1948-04-18",
-        "location_text": null,
-        "href": "/incident/1948-usaf-radar-contact-18-april-1948-a09f"
-      },
-      {
-        "id": "1950-USAF-ABC2",
-        "slug": "1950-usaf-radar-detection-over-oak-ridge-abc2",
-        "case_id": "1950-USAF-ABC2",
-        "title": "Radar detection over Oak Ridge, Tennessee",
-        "occurred_at": "1950-03-01",
-        "location_text": "Oak Ridge, Tennessee",
-        "href": "/incident/1950-usaf-radar-detection-over-oak-ridge-abc2"
-      },
-      {
         "id": "1950-USAF-3455",
         "slug": "1950-usaf-oak-ridge-radar-detections-march-3455",
         "case_id": "1950-USAF-3455",
@@ -133,15 +115,6 @@
         "occurred_at": "1950-03-04",
         "location_text": "Oak Ridge, Tennessee",
         "href": "/incident/1950-usaf-oak-ridge-radar-detections-march-3455"
-      },
-      {
-        "id": "1950-USAF-B40F",
-        "slug": "1950-usaf-phoenix-arizona-radar-and-aircraft-b40f",
-        "case_id": "1950-USAF-B40F",
-        "title": "Phoenix, Arizona radar and aircraft pursuit",
-        "occurred_at": "1950-06-29",
-        "location_text": "Phoenix, Arizona; last sighted near Blythe, California",
-        "href": "/incident/1950-usaf-phoenix-arizona-radar-and-aircraft-b40f"
       },
       {
         "id": "1950-USAF-A022",
@@ -153,56 +126,146 @@
         "href": "/incident/1950-usaf-oak-ridge-radar-detection-october-a022"
       },
       {
-        "id": "1950-USAF-0972",
-        "slug": "1950-usaf-oak-ridge-december-14-1950-0972",
-        "case_id": "1950-USAF-0972",
-        "title": "Oak Ridge December 14, 1950 radar event",
-        "occurred_at": "1950-12-14",
-        "location_text": "Oak Ridge, Tennessee, government Atomic Energy Commission projects",
-        "href": "/incident/1950-usaf-oak-ridge-december-14-1950-0972"
+        "id": "1952-USAF-160168",
+        "slug": "1952-usaf-radar-detection-of-unknown-aircraft-1601",
+        "case_id": "1952-USAF-160168",
+        "title": "Radar detection of unknown aircraft over Chicago area",
+        "occurred_at": "1952-06-03",
+        "location_text": "Chicago area",
+        "href": "/incident/1952-usaf-radar-detection-of-unknown-aircraft-1601"
       },
       {
-        "id": "1950-USAF-1E05",
-        "slug": "1950-usaf-oak-ridge-december-20-1950-1e05",
-        "case_id": "1950-USAF-1E05",
-        "title": "Oak Ridge December 20, 1950 radar intercept",
-        "occurred_at": "1950-12-20",
-        "location_text": "Oak Ridge, Tennessee, controlled area",
-        "href": "/incident/1950-usaf-oak-ridge-december-20-1950-1e05"
+        "id": "UNDATED-USAF-B37084",
+        "slug": "undated-usaf-radar-scope-blips-june-24-b370",
+        "case_id": "UNDATED-USAF-B37084",
+        "title": "Radar Scope Blips - June 24-27, 1952",
+        "occurred_at": null,
+        "location_text": "Radar station (location unspecified in provided text)",
+        "href": "/incident/undated-usaf-radar-scope-blips-june-24-b370"
       },
       {
-        "id": "CIA-UAP-D022",
+        "id": "1954-USAF-34623D",
+        "slug": "1954-usaf-timothy-radar-and-f-86d-3462",
+        "case_id": "1954-USAF-34623D",
+        "title": "TIMOTHY Radar and F-86D Airborne Interception, June 1954",
+        "occurred_at": "1954-06-22",
+        "location_text": "Georef LE 1604, vicinity of TIMOTHY radar control site",
+        "href": "/incident/1954-usaf-timothy-radar-and-f-86d-3462"
+      },
+      {
+        "id": "1968-USN-6F2707",
+        "slug": "1968-usn-uss-clyatt-radar-detection-19-6f27",
+        "case_id": "1968-USN-6F2707",
+        "title": "USS Clyatt Radar Detection, 19 November",
+        "occurred_at": "1968-11-19",
+        "location_text": "vicinity of Puerto Rico",
+        "href": "/incident/1968-usn-uss-clyatt-radar-detection-19-6f27"
+      },
+      {
+        "id": "1994-USAF-3880AD",
+        "slug": "1994-usaf-cinq-mars-la-pile-radar-3880",
+        "case_id": "1994-USAF-3880AD",
+        "title": "Cinq-Mars-la-Pile Radar Detection",
+        "occurred_at": "1994-01-28",
+        "location_text": "Cinq-Mars-la-Pile Control and Detection Center",
+        "href": "/incident/1994-usaf-cinq-mars-la-pile-radar-3880"
+      },
+      {
+        "id": "2015-USAF-38D9C4",
+        "slug": "2015-usaf-radar-detection-and-helmet-cam-38d9",
+        "case_id": "2015-USAF-38D9C4",
+        "title": "Radar detection and helmet cam footage in W72 areas",
+        "occurred_at": "2015-11-24",
+        "location_text": "W72 areas 1A/1B, 1C/1A/2A",
+        "href": "/incident/2015-usaf-radar-detection-and-helmet-cam-38d9"
+      },
+      {
+        "id": "UNDATED-DOW-07AB46",
+        "slug": "undated-gov-unresolved-radar-detection-united-states-07ab",
+        "case_id": "UNDATED-DOW-07AB46",
+        "title": "Unresolved Radar Detection, United States, 2023",
+        "occurred_at": null,
+        "location_text": "United States",
+        "href": "/incident/undated-gov-unresolved-radar-detection-united-states-07ab"
+      },
+      {
+        "id": "DOW-UAP-D165",
         "slug": null,
-        "case_id": "CIA-UAP-D022",
-        "title": "CIA-UAP-D022, Unidentified Flying Object Reported near Puerto Rico, 1965",
+        "case_id": "DOW-UAP-D165",
+        "title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
         "occurred_at": null,
         "location_text": null,
-        "href": "/source/CIA-UAP-D022"
+        "href": "/source/DOW-UAP-D165"
       },
       {
-        "id": "CIA-UAP-D023",
+        "id": "DOW-UAP-D221",
         "slug": null,
-        "case_id": "CIA-UAP-D023",
-        "title": "CIA-UAP-D023, Briefing Notes for Mr. Walter Elder",
+        "case_id": "DOW-UAP-D221",
+        "title": "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952",
         "occurred_at": null,
         "location_text": null,
-        "href": "/source/CIA-UAP-D023"
+        "href": "/source/DOW-UAP-D221"
       },
       {
-        "id": "DOW-UAP-D095",
+        "id": "DOW-UAP-D267",
         "slug": null,
-        "case_id": "DOW-UAP-D095",
-        "title": "DOW-UAP-D095, Joint U.S.-Canadian Aviation Projects and UFO Sighting Reports, 1954-1955",
+        "case_id": "DOW-UAP-D267",
+        "title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
         "occurred_at": null,
         "location_text": null,
-        "href": "/source/DOW-UAP-D095"
+        "href": "/source/DOW-UAP-D267"
+      },
+      {
+        "id": "DOW-UAP-D270",
+        "slug": null,
+        "case_id": "DOW-UAP-D270",
+        "title": "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/DOW-UAP-D270"
       }
     ],
     "citation_status": "valid"
   },
   "What happened near Washington D.C.?": {
-    "answer": "Several reports concerned Washington, D.C. In 1950, a resident reported a high-altitude, silvery, cigar-shaped object moving east; the case remained unresolved [1950-FBI-6552].\n\nRecords describing July 1951 say radar operators and commercial pilots observed unidentified objects over Washington for about six hours. A later radar report says jets were dispatched; one pilot saw lights that disappeared as he approached. Both cases remained unresolved [UNDATED-USAF-F28F86] [UNDATED-USAF-D173A2].\n\nIn 1952, a couple noticed an unexplained spot in a photograph taken near the Smithsonian. They had seen nothing unusual when they took it, and the case had insufficient data [1952-FBI-4C50B6].",
+    "answer": "The archive has 55 records about Washington, D.C. The ones shown here mostly concern the summer of 1952.\n\nThe best-known events came over two weekends in July 1952. On the night of July 19-20, controllers at Washington National Airport saw five unidentified targets on radar at 12:05 a.m. They searched the sky and saw nothing at that moment. Control tower operators and pilots later reported visual sightings [1952-USAF-9BCF65]. DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952, covers the same night at Andrews Air Force Base. It says the visual accounts were inconsistent, and several observers thought the objects may have been stars. It calls the radar targets the only positive report.\n\nOn the evening of July 26, more unidentified objects were reported. Only two people saw them visually. The rest were radar sightings at Washington ARTC and Andrews Approach Control [1952-USAF-E53BA2].\n\nOn July 29, National Airport radar picked up another object about 1 a.m., 9 to 12 miles south-southwest. An aircraft was asked to investigate and found nothing [1952-DOW-26E5ED].\n\nThe Air Force held a press conference that same day. It assessed the reports as likely natural or atmospheric phenomena, possibly temperature inversions and radar reflections of ground targets. The file still lists the case as unresolved [UNDATED-USAF-35174B]. You can hear the event in DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952, and in Parts 2 and 3.\n\nOther reports from the area include:\n- June 25, 1950: a resident saw a silvery, cigar-shaped object at an estimated 20,000 to 25,000 feet [1950-FBI-6552].\n- July 18, 1952: a family watched a round, golden object circle and climb for about 10 minutes [1952-USAF-4180D6].\n- July 24, 1952: an orange disc was reported between the Capitol and the Washington Monument [1952-DOW-159BEA]. Two silver cylinders were reported over Michigan Park [1952-DOW-329036].\n- August 1, 1952: a woman saw an orange-red ball that looked larger than the moon [1952-DOW-14063F].\n- August 4, 1952: this case describes aluminum tubing that fell from the sky about four miles from Washington. Examiners could not identify it, but said it could be part of a crop duster [1952-USAF-340DF6].\n- August 6, 1952: two bright discs were reported from southeastern Washington, as described in DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952.\n\nMost of these cases are marked unresolved. The July 24 orange disc is marked as having insufficient data.",
     "citations": [
+      {
+        "id": "1952-USAF-9BCF65",
+        "slug": "1952-usaf-washington-d-c-radar-and-9bcf",
+        "case_id": "1952-USAF-9BCF65",
+        "title": "Washington D.C. Radar and Visual Sightings, July 19-20, 1952",
+        "occurred_at": "1952-07-19",
+        "location_text": "Washington National Air Port, Washington, D.C.",
+        "href": "/incident/1952-usaf-washington-d-c-radar-and-9bcf"
+      },
+      {
+        "id": "1952-USAF-E53BA2",
+        "slug": "1952-usaf-washington-d-c-area-ufo-e53b",
+        "case_id": "1952-USAF-E53BA2",
+        "title": "Washington D.C. Area UFO Sightings - July 26, 1952",
+        "occurred_at": "1952-07-26",
+        "location_text": "vicinity of Washington D.C.",
+        "href": "/incident/1952-usaf-washington-d-c-area-ufo-e53b"
+      },
+      {
+        "id": "1952-DOW-26E5ED",
+        "slug": "1952-gov-national-airport-radar-sighting-july-26e5",
+        "case_id": "1952-DOW-26E5ED",
+        "title": "National Airport Radar Sighting - July 29, 1952",
+        "occurred_at": "1952-07-29",
+        "location_text": "9-12 miles south-southwest of National Airport, Washington D.C.",
+        "href": "/incident/1952-gov-national-airport-radar-sighting-july-26e5"
+      },
+      {
+        "id": "UNDATED-USAF-35174B",
+        "slug": "undated-usaf-washington-d-c-radar-and-3517",
+        "case_id": "UNDATED-USAF-35174B",
+        "title": "Washington D.C. Radar and Visual Sightings, July 1952",
+        "occurred_at": null,
+        "location_text": "Washington, D.C., area",
+        "href": "/incident/undated-usaf-washington-d-c-radar-and-3517"
+      },
       {
         "id": "1950-FBI-6552",
         "slug": "1950-fbi-douglas-harrison-washington-d-c-6552",
@@ -213,73 +276,181 @@
         "href": "/incident/1950-fbi-douglas-harrison-washington-d-c-6552"
       },
       {
-        "id": "UNDATED-USAF-F28F86",
-        "slug": "undated-usaf-washington-d-c-radar-and-f28f",
-        "case_id": "UNDATED-USAF-F28F86",
-        "title": "Washington D.C. Radar and Pilot Sightings - July 20, 1951",
-        "occurred_at": null,
-        "location_text": "Washington, D.C.",
-        "href": "/incident/undated-usaf-washington-d-c-radar-and-f28f"
+        "id": "1952-USAF-4180D6",
+        "slug": "1952-usaf-washington-d-c-round-bright-4180",
+        "case_id": "1952-USAF-4180D6",
+        "title": "Washington D.C. round bright object sighting",
+        "occurred_at": "1952-07-18",
+        "location_text": "6150 30th St NW., Washington, D. C.",
+        "href": "/incident/1952-usaf-washington-d-c-round-bright-4180"
       },
       {
-        "id": "UNDATED-USAF-D173A2",
-        "slug": "undated-usaf-washington-d-c-radar-and-d173",
-        "case_id": "UNDATED-USAF-D173A2",
-        "title": "Washington D.C. Radar and Interceptor Engagement - July 26, 1951",
-        "occurred_at": null,
-        "location_text": "Washington, D.C.",
-        "href": "/incident/undated-usaf-washington-d-c-radar-and-d173"
+        "id": "1952-DOW-159BEA",
+        "slug": "1952-gov-washington-d-c-orange-disc-159b",
+        "case_id": "1952-DOW-159BEA",
+        "title": "Washington D.C. - Orange Disc, 24 July 1952",
+        "occurred_at": "1952-07-24",
+        "location_text": "between Capitol and Washington Monument, Washington, D.C.",
+        "href": "/incident/1952-gov-washington-d-c-orange-disc-159b"
       },
       {
-        "id": "1952-FBI-4C50B6",
-        "slug": "1952-gov-narvel-reece-photograph-over-washington-4c50",
-        "case_id": "1952-FBI-4C50B6",
-        "title": "Narvel Reece Photograph Over Washington D.C.",
-        "occurred_at": "1952-10-05",
-        "location_text": "Washington D.C., near Smithsonian Institute",
-        "href": "/incident/1952-gov-narvel-reece-photograph-over-washington-4c50"
+        "id": "1952-DOW-329036",
+        "slug": "1952-gov-washington-d-c-silver-cylinders-3290",
+        "case_id": "1952-DOW-329036",
+        "title": "Washington D.C. - Silver Cylinders, 24 July 1952",
+        "occurred_at": "1952-07-24",
+        "location_text": "Michigan Park section, Washington, D.C.",
+        "href": "/incident/1952-gov-washington-d-c-silver-cylinders-3290"
+      },
+      {
+        "id": "1952-DOW-14063F",
+        "slug": "1952-gov-orange-red-ball-over-washington-1406",
+        "case_id": "1952-DOW-14063F",
+        "title": "Orange-red ball over Washington",
+        "occurred_at": "1952-08-01",
+        "location_text": "Washington, D.C.",
+        "href": "/incident/1952-gov-orange-red-ball-over-washington-1406"
+      },
+      {
+        "id": "1952-USAF-340DF6",
+        "slug": "1952-usaf-washington-d-c-fallen-object-340d",
+        "case_id": "1952-USAF-340DF6",
+        "title": "Washington D.C. Fallen Object Recovery",
+        "occurred_at": "1952-08-04",
+        "location_text": "Approximately four miles from Washington, D.C.",
+        "href": "/incident/1952-usaf-washington-d-c-fallen-object-340d"
+      },
+      {
+        "id": "DOW-UAP-D215",
+        "slug": null,
+        "case_id": "DOW-UAP-D215",
+        "title": "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/DOW-UAP-D215"
+      },
+      {
+        "id": "DOW-UAP-D258",
+        "slug": null,
+        "case_id": "DOW-UAP-D258",
+        "title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/DOW-UAP-D258"
+      },
+      {
+        "id": "DOW-UAP-PR171",
+        "slug": null,
+        "case_id": "DOW-UAP-PR171",
+        "title": "DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/DOW-UAP-PR171"
       }
     ],
     "citation_status": "valid"
   },
   "Are there any NASA-related sightings?": {
-    "answer": "Yes. There are 31 NASA records; eight are shown here. During Gemini 7, astronauts reported a “bogey” and hundreds of particles. The case identifies the bogey as debris or particles [1965-NASA-EE52BC]. The account appears in NASA-UAP-D003, Gemini 7 Transcript, 1965.\n\nNASA-UAP-D004, Apollo 11 Technical Crew Debriefing, 1969 describes an object seen on the way to the Moon; the crew speculated it might be a rocket stage. During Apollo 12, an astronaut reported flashes and particles of light that seemed to sail into space [1969-NASA-E575D5].",
+    "answer": "Yes. The archive has 31 NASA records, and these are the closest matches. They include astronaut observations and older reports that are filed under NASA.\n\nUnresolved or uncertain astronaut observations:\n- Gemini 7, December 5, 1965: Frank Borman reported an unidentified object he called a \"bogey.\" Jim Lovell added comments. This is in \"NASA-UAP-D003A, Gemini 7 Audio Excerpt, 1965.\"\n- Astronauts saw parallel lines of lights radiating up from the earth, possibly near Australia. The case is unresolved, and the location is uncertain [UNDATED-NASA-282EB0].\n- An astronaut described a bright green, aurora-type light in the airglow layer. The file says there is insufficient data [UNDATED-NASA-3A98D5].\n- Gemini 9, 1966: Thomas Stafford and Eugene Cernan described \"flashing lights\" and \"sparkles.\" This is in \"NASA-UAP-D022, Gemini 9 Debriefing, 1966.\" The file note gives no explanation.\n\nExplained astronaut observations:\n- Floating silver spheres near a spacecraft were identified as vented cryogenic oxygen or hydrogen [UNDATED-NASA-6147BE].\n- Gordon Cooper's \"fireflies\" on Mercury-Atlas 9 were attributed to frozen condensation from the spacecraft. This is in \"NASA-UAP-D010, Mercury Atlas 9 Audio Excerpt, May 15, 1963.\"\n- Light flashes reported by the Apollo 12 crew were found to be internal to the astronauts' vision. This is in \"NASA-UAP-D008, Apollo 12 Medical Debriefing - Tape 12, 1969.\"\n\nOlder reports filed under NASA, all listed as unresolved, and not described as NASA observations:\n- Airship sightings in the United States and Great Britain, mostly 1896-1897 for the U.S. reports [1890-NASA-9A83F3].\n- \"Foo fighters\" seen by World War II aviators [1942-NASA-A5892E].\n- Swedish \"ghost rockets\" in 1946 [1946-NASA-A146CF].\n- Kenneth Arnold's report of nine objects near Mount Rainier on June 24, 1947 [1947-NASA-F98CD5].",
     "citations": [
       {
-        "id": "1965-NASA-EE52BC",
-        "slug": "1965-nasa-gemini-7-bogey-at-ten-ee52",
-        "case_id": "1965-NASA-EE52BC",
-        "title": "Gemini 7 Bogey at Ten O'Clock High",
-        "occurred_at": "1965-12-15",
-        "location_text": "In orbit during Gemini 7 mission",
-        "href": "/incident/1965-nasa-gemini-7-bogey-at-ten-ee52"
+        "id": "UNDATED-NASA-282EB0",
+        "slug": "undated-nasa-parallel-lines-of-lights-near-282e",
+        "case_id": "UNDATED-NASA-282EB0",
+        "title": "Parallel Lines of Lights Near Australia",
+        "occurred_at": null,
+        "location_text": "near Australia",
+        "href": "/incident/undated-nasa-parallel-lines-of-lights-near-282e"
       },
       {
-        "id": "1969-NASA-E575D5",
-        "slug": "1969-nasa-apollo-12-lm-lights-and-e575",
-        "case_id": "1969-NASA-E575D5",
-        "title": "Apollo 12 LM lights and particles observation",
-        "occurred_at": "1969-05-19",
-        "location_text": "Moon, lunar orbit",
-        "href": "/incident/1969-nasa-apollo-12-lm-lights-and-e575"
+        "id": "UNDATED-NASA-3A98D5",
+        "slug": "undated-nasa-aurora-type-bright-green-airglow-3a98",
+        "case_id": "UNDATED-NASA-3A98D5",
+        "title": "Aurora-type bright green airglow phenomenon",
+        "occurred_at": null,
+        "location_text": "orbital flight",
+        "href": "/incident/undated-nasa-aurora-type-bright-green-airglow-3a98"
       },
       {
-        "id": "NASA-UAP-D003",
+        "id": "UNDATED-NASA-6147BE",
+        "slug": "undated-nasa-reflective-spheres-observed-floating-near-6147",
+        "case_id": "UNDATED-NASA-6147BE",
+        "title": "Reflective spheres observed floating near spacecraft during cryogenic venting",
+        "occurred_at": null,
+        "location_text": "In orbit during GT-5 mission",
+        "href": "/incident/undated-nasa-reflective-spheres-observed-floating-near-6147"
+      },
+      {
+        "id": "1890-NASA-9A83F3",
+        "slug": "1890-gov-airship-sightings-in-united-states-9a83",
+        "case_id": "1890-NASA-9A83F3",
+        "title": "Airship sightings in United States and Great Britain",
+        "occurred_at": "1890-01-01",
+        "location_text": "United States and Great Britain, also Spain, Germany, Sweden, and Russia",
+        "href": "/incident/1890-gov-airship-sightings-in-united-states-9a83"
+      },
+      {
+        "id": "1942-NASA-A5892E",
+        "slug": "1942-gov-foo-fighters-during-world-war-a589",
+        "case_id": "1942-NASA-A5892E",
+        "title": "Foo fighters during World War II",
+        "occurred_at": "1942-06-01",
+        "location_text": "Multiple theaters of operation during World War II",
+        "href": "/incident/1942-gov-foo-fighters-during-world-war-a589"
+      },
+      {
+        "id": "1946-NASA-A146CF",
+        "slug": "1946-gov-swedish-ghost-rockets-a146",
+        "case_id": "1946-NASA-A146CF",
+        "title": "Swedish ghost rockets",
+        "occurred_at": "1946-06-01",
+        "location_text": "Swedish skies, Scandinavia",
+        "href": "/incident/1946-gov-swedish-ghost-rockets-a146"
+      },
+      {
+        "id": "1947-NASA-F98CD5",
+        "slug": "1947-gov-kenneth-arnold-sighting-near-mount-f98c",
+        "case_id": "1947-NASA-F98CD5",
+        "title": "Kenneth Arnold sighting near Mount Rainier",
+        "occurred_at": "1947-06-24",
+        "location_text": "Mount Rainier, northwest United States",
+        "href": "/incident/1947-gov-kenneth-arnold-sighting-near-mount-f98c"
+      },
+      {
+        "id": "NASA-UAP-D003A",
         "slug": null,
-        "case_id": "NASA-UAP-D003",
-        "title": "NASA-UAP-D003, Gemini 7 Transcript, 1965",
+        "case_id": "NASA-UAP-D003A",
+        "title": "NASA-UAP-D003A, Gemini 7 Audio Excerpt, 1965",
         "occurred_at": null,
         "location_text": null,
-        "href": "/source/NASA-UAP-D003"
+        "href": "/source/NASA-UAP-D003A"
       },
       {
-        "id": "NASA-UAP-D004",
+        "id": "NASA-UAP-D008",
         "slug": null,
-        "case_id": "NASA-UAP-D004",
-        "title": "NASA-UAP-D004, Apollo 11 Technical Crew Debriefing, 1969",
+        "case_id": "NASA-UAP-D008",
+        "title": "NASA-UAP-D008, Apollo 12 Medical Debriefing - Tape 12, 1969",
         "occurred_at": null,
         "location_text": null,
-        "href": "/source/NASA-UAP-D004"
+        "href": "/source/NASA-UAP-D008"
+      },
+      {
+        "id": "NASA-UAP-D010",
+        "slug": null,
+        "case_id": "NASA-UAP-D010",
+        "title": "NASA-UAP-D010, Mercury Atlas 9 Audio Excerpt, May 15, 1963",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/NASA-UAP-D010"
+      },
+      {
+        "id": "NASA-UAP-D022",
+        "slug": null,
+        "case_id": "NASA-UAP-D022",
+        "title": "NASA-UAP-D022, Gemini 9 Debriefing, 1966",
+        "occurred_at": null,
+        "location_text": null,
+        "href": "/source/NASA-UAP-D022"
       }
     ],
     "citation_status": "valid"
