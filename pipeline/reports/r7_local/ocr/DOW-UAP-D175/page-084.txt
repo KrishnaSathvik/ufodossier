@@ -1,0 +1,32 @@
+4.2.3 Radar Cro s Section Ana lysis of a Spherical UFO 
+M any UAP have been reported across the globe. Pilots have reported seeing these craft in the 
+air, but when asked for confirmation of other aircra!l in the area, air traffic control reports 
+nothing on radar. 
+Only a tiny fraction or energy is bounced back to the receiving antenna, even though many 
+megawatts of power may be transmitted in a single pulse. The amount of power returned from a 
+target lo Lhe transmitting radar depends on four maj or factors: 
+I . The power transmitted in the direction of the ltlrgel. 
+2. The amount or power that impacts the target and is ref1el:led back in thc direction or thc 
+antcnnu. This is din:l:tly rlllational lo the range between the antenna and target and thc 
+target's RCS. 
+3. The amount or n.:Jkcted power that is recei ved by the antenna. 
+4. The length ortime in which the antenna is pointed al the target. 
+Pow, , uf W l\lt•• 
+R,ul1,1I1•d l ow,11 d T,111w1 
+f r,tt 11011 o f 
+H,1 i..s, ''" "' 
+C:.tpllllflll hy 
+Alllt•llllol 
+Tu111• 011 
+1,11\l"I 
+r,,1r: 1111n of 
+lnll'fl Plllf'd Pm,\lt'I 
+Sc ,1 111 u•cl lm,•J1d H,IC l,H 
+Figure 55. Factors that Determine the Energy Returned by a Target (Aerospaceweb.org , 201 0) 
+Power flux is used l o describe the relationship between these variables. The further the radar 
+wave travels, the greater the power transmitted decrease because it is spread over a larger area. 
+The inverse squarc law of the range R or 1/R2 governs the area over which the power is spread 
+from the transmitting radar. The power flux or power density of the transmillcd radar wave at 
+the range of the target has a special name called the incident power densi ty ( Pincldcm) -
+Summary Report on BJ\/\SS U/\P Analysis Capahilitics Page 83 
+November 2). 2010

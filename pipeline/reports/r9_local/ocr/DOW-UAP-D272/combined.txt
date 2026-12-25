@@ -1,0 +1,279 @@
+--- PAGE 1 ---
+05
+2025-UAP-0005
+
+STRIKE FIGHTER SQUADRON 11 - VFA-11 (NO9560) Page Determined to be Unclassified
+
+ALL CVN Class Ships and ISICs () Reviewed by Director, DRMD
+
+ALL DDG Class Ships and ISICs () IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+ALL FFG Class Ships and ISICs () Date: 09/24/2025
+
+ALL HORNET AIRCRAFT ACTIVITIES () DUSN (M) DRMD
+
+ALL ATC ACTIVITIES () Authority: FY 24 NDAA, now codified at 44 U.S.C. 2107
+
+ALL ROTARY WING AIRCRAFTACTIVITIES() Date: 09/24/2025
+Released in Part: X
+
+ALL AMPHIBIOUS SHIPS (Aviation Only) () RIN CST NEI
+ALL TACAIR AIRCRAFT ACTIVITIES () Reason: 44 USC. 2107 § 1843(a)(3)
+
+ALL UAV COMMANDS () UAP Records Collection (44 U.S.C. 2107 note), 2025 Release
+ALL CG Class Ships and ISICs ()
+
+Classification: YNGLASSIFIEB-FOR-GFFIGIAL-UEE-ONL¥-(FOUG)-
+
+From: STRIKE FIGHTER SQUADRON 11 - VFA-11 NO9560
+Subject: HAZARD REPORT OF, F/A-18F. Unidentified aerial vehicle operating in W-72 without comms with
+controlling agencies., Class HAZARD FLIGHT, General Hazard HAZARD - GENERAL
+
+This report is for-offictattrse only {FOUG}; may contain privacy-and/or-pnvileged-informration and is not to be released
+to any other activity or organization, or used for any purpose other than safety, without the written permission of
+the Commander, Naval Safety Center.
+References:
+A. OPNAVINST 3750.6 SERIES
+B. JAGINST 5800.7 SERIES
+
+1. General Information:
+A. Hazard Severity: HAZARD, Classification: FLIGHT HAZARD - GENERAL
+B. WESS Serial Number: 1398374605670
+C. Local Serial Number: 10-14
+D. RAC: 03e MODERATE RISK
+E. Endorser:
+F. Event: Hazard Aircrew (HAC} 1 and HAC2 were conducing Basic Fighter Maneuvering (BFM) in W-72 1C
+co-use airspace. After completing a BFM engagement, HAC1 noticed a stable radar trackfile in 1C who was
+not communicating with the local Fleet Area Control and Surveillance Facility or other aircraft. HAC2
+achieved radar situational awareness to the same contact. HAC1 and HAC2 subsequently knocked off the
+BFM engagement and attempted a visual identification of the radar contact. Radar indicated Hazard
+Unidentified Aerial Device (HUAD) at 0.0 Mach and 11 thousand feet. HAC1 flew nose on to HUAD 200 feet
+below. HAC2 flew one nautical mile in trailof HAC1. Both HAC1 and HAC2 maintained a stable radar
+trackfile as well as a steady CATM-9X track. Neither HAC1 or HAC2 were able to visually acquire HUAD.
+
+G. Hazard Date, Local: April 24, 2014
+
+aoas - YAP-000S
+
+-FOR-GFAGIAL- WEE ONEY-
+This report rs tor officatuse-onty-(FOUO} may contairprvacy and/or pawieged mformatron and ts not to be released
+to any other activity of organization. or usod for any purpose cther than safety. without the written permission of
+Commander, Naval Safety Center
+
+--- PAGE 2 ---
+2025-UAP-0005 05
+Page Deterinined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+H. Hazard Time, Local: 1247
+|. Time Zone: R
+J. Condition: DAY
+
+2. Data:
+A. Reporting Activity; STRIKE FIGHTER SQUADRON 11 - VFA-11 N0O9560
+B. Aircraft or UAV:
+B1.
+(1) Aircraft: FfA-18F
+(2} BUNO: 166634
+(3) Reporting Custodian: NO9560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(4} Controlling Custodian: COMNAVAIRLANT (CNAL)
+(5) Departure Location:
+(6) Destination:
+(7} # Aircrew: 2
+(8) # Injured Aircrew: 0
+(9) # Passengers: 0
+(10) # Injured Passengers: 0
+(11) TMR: 1A6
+(12) VMC/IMC N
+B2.
+(13) Aircraft: F/A-18F
+(14) BUNO: 166624
+(15) Reporting Custodian: NO9560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(16) Controlling Custodian: COMNAVAIRLANT (CNAL)
+(17) Departure Location:
+(18) Destination:
+(19) # Aircrew: 2
+(20) # Injured Aircrew: 0
+(21) # Passengers: 0
+(22) # Injured Passengers: 0
+(23) TMR: 1A6
+(24) VMC/IMC N
+
+3. Environment:
+A. Hazard Location Description: ATLANTIC OCEAN (GENERAL) W72 1C CO-USE
+B. Hazard Country: UNITED STATES
+
+C. Hazard State: VIRGINIA
+. Latitude: 36 2222 N
+E. Longitude: 07401 36 W
+
+Oo
+
+This report is foxmticratose- ety (FOHOt-may contain preecy-endor prredteyed mforrator and is not to be released
+to any other activity of orgarilzation, or used for any purpose other than safety, without the written permission of
+Commander. Naval Safety Center
+
+--- PAGE 3 ---
+05
+
+F. Location: - 2025-UAP-0005
+Page Determined to be Unclassified
+4. Weather: Reviewed by Director, DRMD
+A. Briefed By: PILOT IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+B. Briefing Utilization: NOT APP PU SMIES EI
+C.AirTemp: F
+D. Relative Humidity:
+E. Dewpoint: F
+
+F. Water Temp: F
+
+G. Wind Direction:
+
+H. Wind Gust:
+
+1. Ceiling Agl (100s ft):
+
+J. Sky Condition: SKC
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles:
+M. Altimeter Setting:
+
+N. Icing: N
+
+O. Obstruction of Vision:
+P. Precipitation:
+
+Q. Extreme WX:
+
+R. Briefing Accuracy: UNKNOWN
+
+5. Damage and Hazard Cost:
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors:
+6A. ACCEPTED CAUSE FACTORS
+A. Special - UADs operating in W-72 without coordinatian
+(1) Analysis: UADs operating in co-use airspace without prier coordination and communicating pose a
+severe threat to Naval Aviation.
+7. Recommendations:
+A. Recommendation: #1
+(1) Description: Brief to all activities operating within W-72.
+(2) Remarks:
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+(4} Applies To
+(a) Type: SPECIAL FACTOR
+(b) Statement: UADs operating in W-72 without coordination.
+
+FOR OFFICIAL USE ONLY
+This report is-for-official- uce-onty (FOUO}, may contain pavacy-andier pavieged infermetron and is not to be released
+to any other activity or organization, or used for any purpose ciher than safety. without the written permission of
+Commander Naval Safety Center
+
+--- PAGE 4 ---
+05 2025-UAP-0005 
+Page Determined to be Unclassified B. Recommendation: #2 
+Reviewed by Director, DRMD (1) Description: Brief to all activities operating within W-72. IA W FY 24 NOAA, Section 1841 (a)( I )(C) (2) Remarks: Date: 09/24/2025 
+(3) Action Agency: ALL AMPHIBIOUS SHIPS (Aviation Only) 
+(4) Applies To: 
+(a) Type: SPECIAL FACTOR 
+(b) Statement: UADs operating in W-72 without coordination. 
+C. Recommendation: #3 
+(1) Description: Brief to all activities operating within W-72. 
+(2} Remarks: 
+(3) Action Agency: ALL CG Class Ships and ISICs 
+(4) Applies To: 
+(a) Type: SPECIAL FACTOR 
+(b) Statement: UADs operating in W-72 without coordination. 
+D. Recommendation: #4 
+(1) Description: Brief to all activities operating within W-72. 
+(2) Remarks: 
+(3) Action Agency: ALL CVN Class Ships and ISICs 
+(4} Applies To: 
+(a) Type: SPECIAL FACTOR 
+(b} Statement: UADs operating in W-72 without coordination. 
+E. Recommendation: #5 
+(1) Description: Brief to all activities operating within W-72. 
+(2) Remarks: 
+(3) Action Agency: ALL DOG Class Ships and 1SICs 
+(4) Applies To: 
+(a) Type: SPECIAL FACTOR 
+(b) Statement: UADs operating in W-72 without coordination. 
+F. Recommendation: #6 
+(1) Description: Brief to all activities operating within W-72. 
+(2) Remarks: 
+(3) Action Agency: ALL FFG Class Ships and ISICs 
+(4) Applies To: 
+(a) Type: SPECIAL FACTOR 
+(b) Statement: UADs operating in W-72 without coordination. 
+G. Recommendation: #7 
+(1) Description: Brief to all activities operating within W-72. 
+(2) Remarks: 
+(3) Action Agency: ALL ROTARY WING AIRCRAFT ACTIVITIES 
+(4) Applies To: 
+(a) Type: SPECIAL FACTOR 
+F0R err1e1J11t U9!! Olk, 
+This report is lur ellieoel �sc 01 d1 fFBUO). may con.a in ll'"'B8'J e.-dler P", le ged '"le""elio11 and ,snot 10 be releaseil 
+to any other ac!Jvity or organ,zatJon. or used for any purpose otiar ihan safety without lhe written permlss.on al 
+Commander, Naval Safety Center
+
+--- PAGE 5 ---
+05
+(b) Statement: UADs operating in W-72 without coordination.
+
+H. Recommendation: #8 2025-UAP-0005
+(1) Description: Brief to all activities operating within W-72. Page Determined to be Unclassified
+(2) Remarks: Reviewed by Director, DRMD
+(3) Action Agency: ALL UAV COMMANDS IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+(4) Applies To: Date: 09/24/2025
+
+(a) Type: SPECIAL FACTOR
+(b) Statement: UADs operating in W-72 without coordination.
+|. Recommendation: #9
+(1) Description: Brief to all activities operating within W-72.
+(2) Remarks:
+(3) Action Agency: ALL ATC ACTIVITIES
+(4) Applies To:
+(a) Type: SPECIAL FACTOR
+(b) Statement: UADs operating in W-72 without coordination.
+8. CO Comments:
+A. N09560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(1) This report is submitted to raise awareness for those operating in W-72. This was the squadron's
+second occurrence in a single day, and the third in the last ten months. (WESS Serial #s
+1372355853714 and 1398374727732.) The operation of UAVs and other aerial devices must be
+properly coordinated and communicated to keep aircrew informed and safe.
+
+9. Point of Contact:
+A. Name:LCDR
+B. Phon
+C. Email
+
+—_
+eo
+—
+=~
+as}
+—
+fon)
+=f
+co
+—
+con
+~
+oO
+N
+0
+a
+=)
+=
+=
+QA
+
+BOR.OFAGIAE USE ONCY
+This report is ter-etferat wse-orty-(FOUO}-may contain pitvacy-endior prvteged informratior and is not to be released
+to any other activity or organization. or used for any purpose other than safety. without the wntten permission of
+Commander, Naval Safety Center

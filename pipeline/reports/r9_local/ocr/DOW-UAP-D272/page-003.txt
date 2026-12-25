@@ -1,0 +1,57 @@
+05
+
+F. Location: - 2025-UAP-0005
+Page Determined to be Unclassified
+4. Weather: Reviewed by Director, DRMD
+A. Briefed By: PILOT IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+B. Briefing Utilization: NOT APP PU SMIES EI
+C.AirTemp: F
+D. Relative Humidity:
+E. Dewpoint: F
+
+F. Water Temp: F
+
+G. Wind Direction:
+
+H. Wind Gust:
+
+1. Ceiling Agl (100s ft):
+
+J. Sky Condition: SKC
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles:
+M. Altimeter Setting:
+
+N. Icing: N
+
+O. Obstruction of Vision:
+P. Precipitation:
+
+Q. Extreme WX:
+
+R. Briefing Accuracy: UNKNOWN
+
+5. Damage and Hazard Cost:
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors:
+6A. ACCEPTED CAUSE FACTORS
+A. Special - UADs operating in W-72 without coordinatian
+(1) Analysis: UADs operating in co-use airspace without prier coordination and communicating pose a
+severe threat to Naval Aviation.
+7. Recommendations:
+A. Recommendation: #1
+(1) Description: Brief to all activities operating within W-72.
+(2) Remarks:
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+(4} Applies To
+(a) Type: SPECIAL FACTOR
+(b) Statement: UADs operating in W-72 without coordination.
+
+FOR OFFICIAL USE ONLY
+This report is-for-official- uce-onty (FOUO}, may contain pavacy-andier pavieged infermetron and is not to be released
+to any other activity or organization, or used for any purpose ciher than safety. without the written permission of
+Commander Naval Safety Center

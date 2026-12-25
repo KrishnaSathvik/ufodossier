@@ -1,0 +1,20 @@
+t--------~-R 
+Power reftecled back to 
+the radar depends on the 
+power lntercepled by the target 
+andthe target ortentatton 
+~pow,r•lao 
+eprNda equally IIIt 
+retums tothe radar 
+Figure 56. Effect of Distance from the radar to the Target on the Power Density (Aerospaceweb.org , 
+2010) 
+When the radar wave reaches the target, a portion is reflected back to the antenna. l n addition, 
+the reflected power also dissipates at 1/R.2 therefore it is reduced by a factor of 1/R.4 roundtrip by 
+the time it is returned to the antenna. The ability ofa radar system lo detect a target depends on 
+whether the amount or power returned is great enough to be difTerentiated from internal noise, 
+ground clutter, background radiation, and other sources of interference. This is defined as the 
+signal to noise ratio. The object of stealth is to absorb or reflect waves away from receiving 
+antenna and/or jam or propagate a false wave back to its source so that the target is nearly 
+impossible to detect or track. 
+SumnHlr) Report on BAI\SS l AP Analysi" C'apahilitics Page 84 
+November 23. 2010

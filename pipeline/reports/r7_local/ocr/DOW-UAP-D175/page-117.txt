@@ -1,0 +1,19 @@
+ATTACHMENT II - "TIC TAC" CFD CONTOUR PLOTS FOR PRESSURE, 
+TEM PERATURE AND MACH NUMBER 
+11-..00S 
+1.0Dlw1003 
+U7let002 .,.8IOe+002 
+144eet002 
+5.231et002 
+Figure 65. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 100 mph with Subsonic Inlet and 
+Subsonic Outlet 
+U40et002 
+UlletOD2 
+2.Dlee1J02 
+2..231..00Z 
+2.231e+002 
+2..236et-002 
+Figure 66. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 100 mph with Subsonic Inlet and 
+Subsonic Outlet 
+Summary Report on BAASS lJAP Analysis Capabi lities Page 116 
+November 23, 2010

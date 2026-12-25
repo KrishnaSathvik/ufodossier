@@ -1,0 +1,47 @@
+nsel,a,loc,y,c
+nsel,a,loc,z,-c
+nsel,a,loc,z,c
+d,all,ax,0.
+
+nsel,all
+
+csys,2
+
+nsel,s,loc,x,ra
+d,all,ax,0.
+
+csys,0
+
+allsel,all
+
+! incident plane wave
+plwave,-1,0,0,0,0
+
+fini
+
+/solu
+
+hfscat,scat
+eqslv,sparse
+antype,harmic
+
+harfrq, freq
+
+solve
+
+fini
+
+/postl
+
+set, 1,1
+
+hfsym,,,pme
+prfar,resn,total,0,0,,0, 180,36
+/yrange,-35,15
+plfar,rcsn,total,0,0,,0,180,180
+fini
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+Page 115

@@ -1,0 +1,64 @@
+kbc,0
+allsel,all
+solve
+finish
+
+! postprocessing w/ annotations
+
+! Load real (set,1,1,1,0) and plot pressure
+
+! Load imag (set,1,1,1,1) and plot pressure
+
+! doa load case comb. to SRSS for pressure magnitude
+
+/tsp,,0.75
+
+/ann,dele
+
+/tla,-.90,.90,Plot of real part of pressure
+/dscale,1,off
+
+set,1,1,1,0
+
+plnsol,pres
+
+/tsp,,0.75
+
+/ann,dele
+
+/tla,-.90,.90,Plot of imag part of pressure
+set,1,1,1,1
+
+/replot
+
+/tsp,,0.75
+
+/ann,dele
+
+/tla,-.90,.90,Plot of magnitude of pressure
+Iedef,1,1,1,0
+
+Icoper,srss, |
+
+/replot
+
+Isel,s,loc,x,0
+
+nsll,s, 1
+
+* get, NCOUNT,node,,count
+
+csys, 1
+
+nsel,s,loc,x,SPHRRADS
+
+nsel,r,loc,y,90,90+ TOLER
+STRTNODE=ndnext(0)
+nsel,s,loc,.x,INFIRADS,INFIRADS+TOLER
+nsel,r,loc,y,90,90+TOLER
+FININODE=ndnext(0)
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+Page 109

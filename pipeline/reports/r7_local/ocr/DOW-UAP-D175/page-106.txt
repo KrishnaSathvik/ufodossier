@@ -1,0 +1,45 @@
+ATTACHMENT I — ANSYS INPUT FILES
+USO ANSYS Multiphysics Acoustics Input File Example
+
+! 1/100th Acoustical Model of a 10 m Spherical USO in Water
+! at 1000 Hz
+
+! Define variables for problem:
+! Radiating Sphere of Radius SPHRRADS with uniform surface
+! velocity of VELOCITY oscillating at FREQUENC
+
+*set, FREQUENC, 1000
+*set, VELOCITY,0.005
+*set,PI] —_,acos(-1)
+*set, SPHRRADS.,0. 1
+*set, TOLER,0.0001
+
+! Fluid properties:
+
+! Density, Speed of sound in water, Reference pressure
+igen
+*set, WATRDENS, 1000
+
+*set, WATRSONC, 1500
+
+*set, REFEPRES,1E-6
+
+! Geometry info
+! Infinite radius at INFIRADS meters
+! INFIXOFF, INFIYOFF not used right now...
+
+*set, INFIRADS,5
+*set, INFIXOFF,0.0
+*set,INFIYOFF,0.0
+
+Mesh info
+! Use mapped mesh? YES=1 NO=0 (use NO for now)
+! Elements per wavelength (EPW)
+
+*set, MAPDMESH,0
+*set, TRIMESH , |
+*set,EPW = 50
+
+—————————————————————————————————————————————__—__
+Summary Report on BAASS UAP Analysis Capabilities Page 105
+November 23, 2010

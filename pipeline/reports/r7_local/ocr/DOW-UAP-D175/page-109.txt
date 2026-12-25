@@ -1,0 +1,63 @@
+nsel,s,loc,x,SPHRRADS
+esin
+
+nsle
+
+emodif,all
+
+!
+!
+!
+!
+
+ee ee ee ene nee neenee=
+
+Apply struct boundary conditions on element type 1
+Constrain all translation DOF (the "free" DOF)
+Reapply velocity as displacement on inner nodes in radial
+dir. (ux)
+Apply FSI (fluid-struct interface) flag to active
+
+nsel,s,loc,x,SPHRRADS
+d,all,ux,0,-VELOCIT Y/(2*PI* FREQUENC)
+sf,all,fsi
+
+Mesh Infinite fluid domain
+Instead of meshing, use ESURF to generate elements on
+
+mat,3
+
+esel,all
+nsel,s,loc,x,INFIRADS,INFIRADS+TOLER
+esurf,all
+
+allsel,all
+
+finish
+
+.
+.
+.
+
+solution options
+Full harmonic analysis
+frequency at FREQUENC
+select everything & solve
+
+antype,harm
+hropt,full
+
+hrout,on
+
+lumpm,0
+eqslv,sparse
+
+harfrqg, FREQUENC
+nsubst,
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+! existing mesh
+
+Page 108

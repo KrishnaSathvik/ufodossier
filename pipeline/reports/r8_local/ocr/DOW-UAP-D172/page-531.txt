@@ -1,0 +1,41 @@
+Column AZ Materials recovered Data Type: Text 
+This field describes all physical evidence that was removed from a site, whether by BAASS or some other 
+person or organization. Input should be as detailed as possible and include location of the materials, if 
+known. Input in this field should always be preceded by "yes:'1, then the information about the 
+recovered material(s). If the sighting was not associated with any recovered materials, or if it was not 
+reported whether any items were recovered, leave the field blank. 
+KEYWORD,S: Yes, Radiation, Radioactive, Chemical, Biological, Sample 
+Column BA Trajectory (Lift/Propulsion) Data Type: Text 
+This field describes all aspects of the objects movement. Detailed information should be input as to 
+where the object originated and terminated from the witnesses' perspective, how the object 
+maneuvered, in what direction(s) the object moved, how it lifted off or touched down, how it turned 
+(banked, rotated, pivoted, etc.), whether it was stationary or hovered, information on any accelerations 
+or decelerations, whether there was any observed exhaust or blast effect, whether the object had any 
+rotation or spin, etc. There should always be data in this field, even if it is as simple as "stationary". If 
+BAASS has access to sketches or diagrams indicating the object(s)' movement, it should be scanned and 
+linked in the Hyperlinks field. 
+KEYWORDS: Hover, Thrust, Propulsion, Lift, Accelerate, Decelerate, Blast, Turn, Rotate, Pivot, Spin, 
+Stationary, North, Northeast, East, Southeast, South, Southwest, West, Northwest, Heading, Track 
+Column BB Radar data Data Type: Text 
+This field describes whether it was reported that any radar site, including airborne radar, detected the 
+object(s). Comments should also be input if it is reported that a radar did not detect the object(s). Input 
+should be as detailed as possible and should include the radar type and information, and a description of 
+what the radar detected or tracked. Input in this field should always be preceded by "yes:", followed by 
+the radar information. If the sighting was not associated with any radar data, or if it was not reported 
+whether any radar data exists, leave the field blank. If BAASS has access to the electronic radar data, it 
+should be linked in the Hyperlinks field. 
+KEYWORDS: Yes, Contact, Track, Detect 
+Column BC Photograph or video Data Type: Text 
+This field describes whether any imagery (photograph(s), video, and/or audio recordings) exist of the 
+object(s). Input in this field should always be preceded by "yes:", followed by the associated type of 
+imagery. If the sighting was not associated with any imagery, or if it was not reported whether any 
+imagery exists, leave the field blank. If BMSS has access to the imagery, it should be scanned and linked 
+in the Hyperlinks field. 
+KEYWORDS: Yes, Photo, Video, Audio 
+SCREEN 6 ANTI-PHYSICAL LA YER 
+Column BD Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column BE WHERE? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column BF Reported patterns in apparent conflict with classical physics Data Type: Text 
+Appendix 3

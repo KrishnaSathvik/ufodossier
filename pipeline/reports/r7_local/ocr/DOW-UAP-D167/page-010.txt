@@ -1,0 +1,40 @@
+systems expert or computer scientist. Experience in serving a diverse community 
+(such as a campus or multi-site company such as a bank) would be most useful. 
+(ii) A data analyst who captures incoming data and reduces it intelligently to summary 
+text. This person will need to interview witnesses on the phone and to interface with 
+authors of external catalogues. He or she will need to be neat, very well organized, 
+able to maintain a paper-based filing system as a back-up. General knowledge of 
+standards for maps, weather reports and military and civilian aviation systems will be 
+useful. This person could come from the military or from a major company, possibly 
+as administrative assistant to an international manager. 
+Soon after the start ofimplementation we need to add: 
+(iii) A quality control coordinator who can challenge the information in the file, verify 
+sources and codes, and check that all available information has been captured. This 
+person should be an independent thinker with a good eye for noticing mistakes and 
+inconsistencies. He or she could come from many backgrounds, such as copy-editing, 
+paralegal, or technical work where close inspection is mandatory. Most importantly, 
+this person must not report to others in the data warehouse team and must be 
+protected from criticism when challenging the integrity ofthe data in the files. 
+In the second year the project needs to be completed with the addition of 
+(iv) A statistician in charge of pattern analysis, data extraction for specific studies and 
+reports, and advanced datamining. This person should have at least an M.S. degree in 
+statistics and practical experience with hard field data (as opposed to economics, 
+marketing or astronomy). Experience in geology, ecology, medicine (epidemiology) 
+or other field involving sparse data sets with high variability will be helpful. 
+(v) A second data analyst specializ.ed in the large extant literature of aerial phenomena 
+This person would review the books and reports compiled over the last 50 years, 
+including files released by various governments (the U.K., Spain, France and others) 
+in order to improve the quality and consistency of the CAPELLA files. This person 
+must have knowledge offoreign languages such as French and Spanish in addition to 
+English. His or her background could be in library science, indexing or publishing, 
+with a keen interest in literature research and impeccable mastery of reference 
+systems and international library search techniques. 
+As a team the members ofthis group should be encouraged to review the cases on file and 
+critique them, looking for missing data elements or inconsistencies in the information. In this 
+author's experience, such mistakes are frequent and they naturally pollute any statistical 
+result or physical theory developed on the basis of the system Such collective review 
+sessions would be the best training process for the group and would enhance its contribution 
+to BAASS as a whole. 
+I . Whether or not members ofthis group should be cleared is open to question. Most of the 
+information on file will be from open sources and only sensitive in terms of individual 
+CAPEI.LA Data WarehOU.Je page 9

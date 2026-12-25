@@ -1,0 +1,34 @@
+4.2.1.1 Summary and Conclusions of Acoustic Analyses 
+A successful analysis of a USO was conducted using a full harmonic acoustics simulation. The 
+plots of the real and imaginary vaJues showed good agreement with the expected theoretical 
+solutions. It may be concluded from the contour plots and graphs that the varying frequencies 
+produce acoustics pressures far out from the actual source and decline in an inverse square law 
+relationship. In the future, ships and submarines could possibly detect these pressure 
+disturbances and a frequency ofthe mode ofoperation could be calculated with a known distance 
+from the vessel. 
+4.2.2 ANSYS Multiphysics Electromagnetic Capabilities 
+The electromagnetic capabilities of ANSYS Multiphysics include a full-wave electromagnetic 
+solver applicable to resonant, propagating, radiation and scattering phenomena in the frequency 
+domain. RF or microwave passive components, antennas, attenuators, interconnects and related 
+high frequency structures may be modeled for use in applications of stealth, electronic warfare 
+and directed high energy applications. Post-processing caJculations provide electric and 
+magnetic field intensity, quality factor, scattering matrix parameters, voltage, current, 
+characteristic impedance, radar cross section, far and near electromagnetic fields beyond the 
+modeled domain, antenna patterns, including period structures, and Joule losses (ANSYS, Inc., 
+2009). Magnetohydrodynamics may also be modeled in development of propulsion units and 
+power generation, electron beam dynamics and electricaJ discharges. The Maxwell Equations 
+below provide the basis for electromagnetic calculations. 
+V. D =Pe 
+aD 
+V x H = J +at 
+aB VxE=-­at 
+V· B =0 
+where: 
+B - magnetic induction field (tesla) 
+D - displacement field (C/m2) 
+E - electric field (V/m) 
+H - magnetic field (Nm) 
+J - current density 
+Pe - charge density 
+Summary Report on BAASS UAP Analysis Capabilities Page 82 
+November 23, 2010

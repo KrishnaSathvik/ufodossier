@@ -1,0 +1,14 @@
+population already trained in its use. Although EXCEL is not a database system, it has some 
+advantages over ACCESS or other software in our case because it makes it very easy to find, 
+sort, replace and tabulate significant amounts ofdata among a set offlat files. 
+We have mentioned above that many private efforts in this field have suffered from over­
+ambitious schemes and coding systems that were too complex. They also contain an 
+Figure 1: Data Warehouse concept 
+embedded bias as a consequence ofthe beliefs ofthose compiling the data, usually under the 
+(unstated) assumption that all cases involve spacecraft from extraterrestrial origin, to the 
+exclusion of any other hypothesis. In the three appendices below we propose a series of 
+simple conventions that minimize such bias and can be applied widely across the various 
+datasets. 
+It should be noted that the total number of available cases that have given rise to sighting 
+reports is estimated to number only about 100,000. Even if we double or triple this number, 
+AAP CAPELLA Data WarehOU3e page 6Person 5

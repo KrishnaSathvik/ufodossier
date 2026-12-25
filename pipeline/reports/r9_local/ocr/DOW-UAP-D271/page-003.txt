@@ -1,0 +1,60 @@
+04
+
+4. Weather. 2025-UAP-0004
+A. Briefed By: FORECASTER Page Determined to be Unclassified
+B. Briefing Utilization. NOT APP Reviewed by Director, DRMD
+C. Air Temp: 32F IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+D. Relative Humidity: 65 Date: 09/24/2025
+
+E. Dewpoint: 23 F
+
+F. Water Temp: 66 F
+
+G. Wind Direction: 220
+
+H. Wind Gust: 25
+
+|. Ceiling Agl (100s ft):
+
+J. Sky Condition: SKC
+
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles: 10.0
+M. Altimeter Setting: 29.76
+N. Icing: N
+
+O. Obstruction of Vision:
+
+P. Precipitation:
+
+Q. Extreme Wx:
+
+R. Briefing Accuracy: NOT APPL
+
+5. Damage and Hazard Cost:
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors
+6A. ACCEPTED CAUSE FACTORS
+A. Special - Unknown agency failed to notify facilities of hazardous operations.
+(1) Analysis: Organization failed to notify the airspace controlling agency of hazardous operations to
+airmen in a military operating area. When queried. the controlling agency had no situational awareness
+of other aircraft or unmanned vehicles operating in the exclusive use airspace.
+7. Recommendations;
+A. Recommendation: #1
+(1) Description: Brief to all aircrew.
+(2) Remarks:
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+(4) Applies To:
+(a) Type: SPECIAL FACTOR
+(b) Statement: Unknown agency failed to notify facilities of hazardous operations.
+B. Recommendation: #2
+
+EOR.OFFIGIAL UEE-ONEY
+
+This report is tecotfictat-usr-oty FAA) may contain mivacy andor privieged niformateorr and is not to be released
+to any other activity or organization. or used for any purpose other than safety, without the wntten permission of
+Commander, Naval Safely Center

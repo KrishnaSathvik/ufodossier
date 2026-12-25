@@ -1,0 +1,42 @@
+elements within the domain. The accuracy of the solution increases with increasing number of 
+elements (refining ofthe mesh). 
+Typically, meshes are refined near domain borders or other places of interest; specifically where 
+the solution is desired (for example the edge of solid object where it is desired to determine the 
+amount of heat loss from the object). The solid UAP body was more refined than the air and 
+water domains because it was ofprimary importance to study fluid flow around the UAP and not 
+the flow of air/water further away from the solid domain. A close-up view ofthe refined mesh in 
+the solid UAP domain is seen in Figure 28. 
+Once the mesh was generated, then boundary and initial conditions were assigned to replicate 
+approximate physical conditions during the event. As the name implies, boundary conditions are 
+exact solutions to differential equations that exist on the outskirts of the different geometries. 
+These conditions must be met if the solution is to be correctly determined. Initial conditions are 
+time dependent relationships that describe the initial state of the problem. Thermophysical data 
+must be defined for each domain. The governing equations include the properties of the materials 
+involved (cp, µ, etc.) and an accurate analysis depends as much on the proper accounting ofthese 
+properties as on the proper identification of boundary conditions. 
+Boundary conditions on the solid UAP edges were set as a no slip surface. A no slip boundary 
+sets the fluid velocity at 0. That is to say that a fluid coming in contact with the surface will not 
+move (not slip). This is a typical boundary condition used when a fluid comes in contact with a 
+solid body. In addition, the outside walls of the boundary were set as no slip. It was assumed 
+that the walls were located far enough away from the UAP-water impact zone to play no part in 
+determination of fluid movement around the solid UAP body. 
+Thermophysical data was determined by material identification within the problem setup. The 
+UAP was defined as being made of steel, the liquid body was set as water and the gaseous body 
+was set to air. The initial velocity for the UAP was Omis, that is lo say the UAP initially starts at 
+rest. Total simulation time was set to 10 seconds with 0.2 seconds per time step (for a total of50 
+time steps). 
+4.1.6 Numerical Analysis of Incompressible Flow of a UAP Entering Water Results 
+Upon completion of the simulation; an output file was created and stored for use in the post 
+processing portion of Workbench called CFX-IPost. Once the output file has been imported to 
+CFX- Post; a variety of results may be obtained. For this investigation, a fluid dynamic analysis 
+was performed. To best view the results; a plane (parallel to they axis) was created to bisect the 
+geometry (see Figure 29). 
+The creation of a plane contained within the geometry allows for easy analysis of the solution. 
+CFX-Post was used to determine the velocities of the air and water fluid domain, the pressure of 
+the system and through examination of the volume fraction of water; a recreation of the 
+appearance ofa solid entering the water. An animated representation of the transient results was 
+created in an effort to understand how the trends in the specified variable change over time. 
+Figure 30 displays a still image ofan animated result showing how the volume fraction of water 
+changed as the UAP descended into the water domain. 
+Summary Report on BAASS UA P Analysis Capabilities Page 48 
+November 23, 2010

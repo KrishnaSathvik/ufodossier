@@ -1,0 +1,48 @@
+mp,sonc,2, WATRSONC
+mp,sonc,3, WATRSONC
+
+! Create geometry
+! Create five 90 degree quarter circles (pcirc)
+! Merge keypoints (nummrg,kp)
+
+peirc,1,SPHRRADS,0,90,
+peirc,2,1,0,90,
+peire,3,2,0,90,
+peirc,4,3,0,90,
+peire,5,4,0,90,
+nummrg,kp
+
+! Set global element size based on EPW above
+
+! Map with quads, quad-dominant for free mesh (mshape,0)
+! Mesh mapped or free (mshkey)
+
+! Set area attributes (aatt)
+
+! Mesh all areas (amesh)
+
+! Set plot controls based on element type number
+
+esize,(WATRSONC/FREQUENC)/EPW
+mshape, TRIMESH
+mshkey,MAPDMESH
+
+aatt,2,2,2
+
+amesh,all
+
+/pnum,type, |
+
+/num, |
+
+/auto
+
+eplot
+
+type, 1
+real,1
+mat, |
+Eee
+Summary Report on BAASS UAP Analysis Capabilities Page 107
+
+November 23, 2010

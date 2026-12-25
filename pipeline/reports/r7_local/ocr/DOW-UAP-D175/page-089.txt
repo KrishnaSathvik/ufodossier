@@ -1,0 +1,38 @@
+MaximumGeometry Description CommentsRCS 
+Flat plate 
+Right circular 
+cylinder 
+• 
+Square 12x a4 
+trihedral corner a= ----=--
+l?reflector 
+• 
+Right dihedral S. 8 2t,2 
+corner reflector a = ----
+l? 
+4s a2b2 
+CJ=----
+l? 
+2w a b2 
+a= ---
+A 
+Strongest radar return due to 
+triple reflection of incident wave 
+Second strongest radar return 
+due to double reflection of 
+incident wave; decreases from 
+maximum slowly with changing 8 
+and rapidly with changing <p 
+Third strongest radar return due 
+to direct reflection of incident 
+wave; decreases rapidly as 
+incidence angle changes from 
+perpendicular 
+Strong radar return as aspect (8) 
+changes, but decreases rapidly 
+as azimuth (<p) changes 
+Sphere 2 Produces the same isotropicCJ=W 8 
+return in all directions 
+Figure 58. Geometry, Description and Maximum RCS(Aerospaceweb.org , 2010) 
+Summary Report on BAASS UAP Analysis Capabilities Page 88 
+November 23, 2010

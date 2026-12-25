@@ -1,0 +1,39 @@
+This field is used to describe anything about the sighting event, or the object(s) that do not appear to 
+have acted or occurred according to the known laws of physics. For example, if an object appeared to 
+just vanish (would also be input in Trajectory field), if a solid object appeared to transit through another 
+solid object, etc. Input in this field should always be preceded by "yes:", followed by the information. If 
+the sighting was not associated with any conflicts to traditional physics, or if it was not reported 
+whether any conflicts exist, leave the field blank. 
+KEYWORDS: Yes, Vanished, Traveled (through/into/etc.) 
+SCREEN 7 CONSCIOUSNESS EFFECTS LAYER 
+Column BG Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column BH WHERE? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column Bl Witnesses reactions Data Type: Text 
+Describe the specific reactions and emotions experienced by the witness during or after the sighting. 
+Input in this field should always be preceded by "yes:", followed by the information. If the sighting was 
+not associated with any reactions, or if it was not reported whether any reactions existed, leave the field 
+blank. Examples of witness reactions include fear, scared, joy, calmness, malaise, afraid of the dark, etc. 
+KEYWORDS: Yes 
+Column BJ Social parameters Data Type: Text 
+This field describes the relationship amongst witnesses in multiple witness cases. If the sighting was 
+only observed by a single individual, or if social parameter information was not reported, leave the field 
+blank. Examples of input include "a 37 year old female and her daughter", "3 adult male co-workers", "a 
+teenage boy and 2 unidentified men", etc. 
+SCREEN 8 PHYSIOLGICAl LAYER 
+Column BK Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column BL WHERE? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column BM Physiological effects Data Type: Text 
+This field describes any physiological effects to people, animals, insects, and plants associated with 
+object sightings. Physiological effects are defined as anything that impacts someone's or something's 
+health or normal functioning. Input in this field should always be preceded by "yes:", followed by 
+"human:", "animal:", "insect:", or "plant:", followed by the descriptive information. If the sighting was 
+not associated with any physiological effects, or if it was not reported whether any physiological effects 
+occurred, leave the field blank. Examples of physiological effects include headaches, fatigue, sleep 
+disorders, tingling sensations, feelings of warm or cold, hyperventilation, sunburn, dead insects, 
+discolored or wilted vegetation, etc. As an example, if a witness reported that they received a slight 
+sunburn on their face immediately after spotting an object, and that the hair fell off the tail of their pet 
+Appendix 3

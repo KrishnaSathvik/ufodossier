@@ -1,0 +1,70 @@
+{
+  "filename": "DOW-UAP-D163.pdf",
+  "generated_at": "2026-12-25T07:17:16.704740+00:00",
+  "page_count": 3,
+  "usable_text_chars": 7579,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 1,
+    "needs_ocr": 2,
+    "ocr_failed": 0,
+    "ocr_succeeded": 2,
+    "pages_ocrd": 2,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1660,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.741,
+        "word_count": 231,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "thin but printable native text (caption/short page)"
+      },
+      "final_category": "native_thin",
+      "text_method": "native",
+      "char_count": 1660,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 3837,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.769,
+        "word_count": 589,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (soft-hyphen density (5) suggests scanned text layer)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 3749,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 2203,
+        "printable_ratio": 0.995,
+        "alpha_ratio": 0.772,
+        "word_count": 338,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (soft-hyphen density (5) suggests scanned text layer)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2121,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D163/combined.txt",
+  "production_writes": false
+}

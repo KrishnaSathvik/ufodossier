@@ -1,0 +1,252 @@
+--- PAGE 1 ---
+02 
+2025-UAP-0002 
+ALL HORNET AIRCRAFT ACTIVITIES () Page Determined to be Unclassified 
+ALL ATC ACTIVITIES() Reviewed by Director, DRMD 
+ALL TACAIR AIRCRAFT ACTIVITIES() IA W FY 24 NOAA, Section 1841 (a)( I )(C) 
+ALL UAV COMMANDS() Date: 09/24/2025 
+Classification: UNCLASSIFIED FOR OFFICIAL USE ONLY (FOUO) 
+From: STRIKE FIGHTER SQUADRON 143 -VFA-143 N09281 
+Subject: HAZARD REPORT OF, Unidentified aircraft operating in W-72 without coordinating with controlling 
+agencies, Class HAZARD FLIGHT, NEAR MID-AIR HAZARD - GENERAL 
+This report is for official use only (FOUO), may conlain-p,i._,eey and/or pr:ivilegeEI infer-melion and is not to be released 
+to any other activity or organization, or used for any purpose other than safety, without the written permission of 
+the Commander, Naval Safety Center. 
+References: 
+A. OPNAVINST 3750.6 SERIES 
+B. JAGINST 5800.7 SERIES 
+1. General Information: 
+A. Hazard Severity: HAZARD, Classification: FLIGHT HAZARD - GENERAL 
+B. WESS Serial Number: 1395065104208 
+C. Local Serial Number: 09-14 
+D. RAC: 03e- MODERATE RISK 
+E. Endorser: FLEET AREA CONTROL & SURV FAC VACAPES OCEANA 
+F. Event: Hazard Pilot (HP) entered W-72 1A to perform a currency flight. Upon check-in HP was told by the 
+controlling agency that there was no traffic in the area. HP performed some mild maneuvering as a single 
+ship, and just prior to reaching bingo fuel, he detected a radar track at 12,000' traveling at Mach 0.1. MP 
+maintained 10,000 feet for allitude deconfliction and passed no closer than 0.7 NM from the radar return. He 
+was able to identify a small while visual return at the location of the radar track. HP passed the information 
+on the unidentified aircraft to the local controlling agency. The controlling agency saw no radar returns nor a 
+squawk that correlated to the unidentified aircraft. The unidentified aircraft had similar visual characteristics 
+and was flying at the same altitude, approximate speed, and location as the HUAS described in WESS Serial 
+Number 1386708970442 on 18 November. Post night analysis was unable to determine the origin of the 
+unidentified aircraft. DUSN (M) DRMD 
+Authority: FY 24 NOAA, now codified at 44 U.S.C. 2107 
+G. Hazard Date, Local: December 18, 2013 Date: 09/24/2025 
+H. Hazard Time, local: 1500 Released in Part: X 
+I. Time Zone; R Case Number: 313UAP000002 
+J. Condition: DAY Reason: 44 U.S.C. 2107 § I 843(a)(3) 
+UAP Records Collection (44 U.S.C. 2107 note), 2025 Release 
+2. Data: 
+?.o2 5 --UAP - ooo� 
+POR OFFI Bblrl l:JSE BPILV 
+Th111 report is ler ellieiel 1111e e11ly !FOU8j. may conta,n pri,rin:y"and/01 p ...,lcged 11,fom1e11C11, and ,snot 10 be released 
+IO any other ac!Mty or o,g.in12ation. °'used lor any purpose other than salety without the written permission of 
+Commander Naval Salety Center
+
+--- PAGE 2 ---
+02
+
+A. Reporting Activity:STRIKE FIGHTER SQUADRON 143 - VFA-143 N09281
+B. Aircraft or UAV:
+
+B1.
+
+B2.
+
+(1) Aircraft: UNKNOWN
+(2) BUNO:
+(3) Reporting Custodian: -
+
+2025-UAP-0002
+
+Page Determined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+(4) Controlling Custodian:
+
+(5) Departure Location: UNKNOWN COUNTRY
+(6) Destination:
+
+(7) # Aircrew:
+
+(8) # Injured Aircrew:
+
+(9) # Passengers:
+
+(10) # Injured Passengers:
+
+(11) TMR: 1a1
+
+(12) VMC/IMC R
+
+(13) Aircraft: F/A-18E
+
+(14) BUNO: 166608
+
+(15) Reporting Custodian: NO09281 - STRIKE FIGHTER SQUADRON 143 - VFA-143
+(16) Controlling Custodian: COMNAVAIRLANT (CNAL)
+(17) Departure Location: OCEANA NAS
+
+(18) Destination:
+
+(19) # Aircrew: 1
+
+(20) # Injured Aircrew: 0
+
+(21) # Passengers: 0
+
+(22) # Injured Passengers: O
+
+(23) TMR: 1A1
+
+(24) VMC/IMC N
+
+3. Environment:
+
+A.
+B.
+
+nrnmodgd
+
+. Location:
+
+Hazard Location Description: ATLANTIC OCEAN (EASTERN - EASTLANT)
+Hazard Country: UNITED STATES
+
+. Hazard State: VIRGINIA
+. Latitude: 36 3200 N
+. Longitude: 075 20 00 W
+
+- OCEANA
+
+4. Weather:
+A. Briefed By: PILOT
+B. Briefing Utilization: USED
+
+POR OPPICIAL USE ONEY—
+This repon is for offrcsat usaorty (FORO): may conuin pracy endor paniegedinfermatarand is not to be releasad
+to any other activity of organization. co: used for any purpose other than safaty. without the written permission of
+Commander. Naval Satety Center
+
+--- PAGE 3 ---
+C.Air Temp: F
+
+D. Relative Humidity:
+
+E. Dewpoint: F
+
+F. Water Temp: F
+
+G. Wind Direction:
+
+H. Wind Gust:
+
+1, Ceiling Agi (100s ft):
+
+J. Sky Condition:
+
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles:
+M. Altimeter Setting:
+
+N. Icing: N
+
+O. Obstruction of Vision:
+P. Precipitation:
+
+Q. Extreme Wx:
+
+R. Briefing Accuracy: SUBSTANTIALLY CORRECT
+
+5. Damage and Hazard Cost:
+
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors:
+6A. ACCEPTED CAUSE FACTORS
+
+2025-UAP-0002 02
+
+Page Determined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+A. HumanFactor - Unknown agency failed to notify controlling agency of UAS operations
+
+(1) Analysis: The airspace controlling agency was unaware of a UAS operating in their area. Post flight
+
+investigation indicated that the range space was not scheduled for UAS operations, nor was any attempt
+
+made by a UAS operator to contact the airspace controlling agency.
+
+(a) Act: -.
+
+7. Recommendations:
+
+A, Recommendation: #1
+(1) Description: Brief to all aircrew.
+(2) Remarks:
+
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+
+(4) Applies To:
+(a) Type: HUMAN FACTOR
+
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+
+B. Recommendation: #2
+(1) Description: Brief to all UAS operators.
+(2) Remarks:
+
+This report is foruffictalase only (FOUO). may contain pausey-and/or prvile ged safemnatian.and 's nol to be released
+to any othe’ actmty or organization. or used for any purpose siFer than safety. without the written permission of
+
+Commander. Naval Safety Center
+
+--- PAGE 4 ---
+02
+(3) Action Agency: ALL UAV COMMANDS
+(4) Applies To:
+(a) Type: HUMAN FACTOR
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+
+C. Recommendation: #3 025-UAP-0002
+
+(1) Description: Brief to all ATC activities. Page Determined to be Unclassified
+aN ELL Reviewed by Director, DRMD
+(3) Action Agency: ALL ATC ACTIVITIES IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+(4) Applies To: Date: 09/24/2025
+(a) Type: HUMAN FACTOR
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+8. CO Comments:
+A. N09281 - STRIKE FIGHTER SQUADRON 143 - VFA-143
+(1) Submitted for tracking purposes only.
+B. N42239 - FLEET AREA CONTROL & SURV FAC VACAPES OCEANA
+(1) This is the second similar encounter with an unknown aircraft in W72 co-use airspace. No UAS
+operations were requested or scheduled this day. Giant Killer had no RADAR awareness to the reported
+traffic. Quenes were made to surface vessels operating in the area and to all known UAS operators and
+agencies with negative response. These events highlight the need for heightened aircrew awareness
+and proactive action by air traffic controllers. Any UAS obsérved operating in the VACAPES OPAREA
+outside scheduled exclusive use airspace should be immediately reported. A detailed description of the
+
+encounter and any available post flight sensor data will assist in identifying the hazard aircraft. Proper
+scheduling and procedural adherence to published guidance is critical for ALL users of the Special Use
+Airspace (SUA) - the importance of compliance cannot be overstated. All units that utilize FACSFAC
+services to include all seabormne vessels with UAS capability must adhere to the contents of FAA JO
+7610.4 and FACSFACVACAPESINST 3120.1.
+
+DRMD 44 U.S.C. 2107 § 1843(a)(3)
+
+FOR OF FIGIAL YEE ONLY
+This report is-fornffratoss ony FON) may contain prvecye dior pqjudegediaiogmaiaa-and is not to be released
+to any other activity or organization, o¢ used for any purpose other thar Safety, without the written permisston of
+Commander Naval Satety Center

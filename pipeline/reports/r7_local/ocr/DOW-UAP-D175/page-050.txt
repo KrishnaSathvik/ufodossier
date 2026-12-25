@@ -1,0 +1,15 @@
+Manipulation of the created plane view allowed for a two dimensional analysis for a variety of 
+parameters. Figure 31 displays a still frame of the animation depicting how pressure varied 
+throughout geometry. 
+Figure 31 displayed the expected trend of an increasing pressure with increasing depth. A 
+re-creation of the physical appearance of the UAP impacting and descending into water may be 
+achieved through analysis of the transient animated results of volume fraction of water. Figure 
+32 displays a still shot of this animation after the UAP has impacted and entered the water 
+domain. 
+The radially expanding concentric circles display the resulting ripple effect after the solid has 
+penetrated through the surface of the water. Figure 33 displays a side view of the same result. 
+The original result animations from which the still screenshots (Figure 29 through Figure 33) 
+were taken are provided in .mpeg form. Jn addition to the preceding results, several animations 
+depicting transient trends of fluid density and fl uid velocity have been provided. 
+Summary Report on BAASS UAP Analysis Capabilities Page 49 
+November 23, 2010

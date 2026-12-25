@@ -1,0 +1,46 @@
+01 
+(3)Action Agency: ALL UAV COMMANDS 
+(4)Applies To: 
+(a)Type: SPECIAL FACTOR 
+(b) Statement: Unknown agency failed to nolify controlling agency of UAS operations 
+C. Recommendation: #3 2025-UAP-0O0 t 
+(1)Description: Brief to all ATC activities. Page Determined to be Unclassified 
+(2) Remarks: Reviewed by Director, DRMD 
+(3)Action Agency: ALL ATC ACTIVITIES IA W FY 24 NDAA, Section t 841 (a)( 1 )(C) 
+(4)Applies To: Date: 09/24/2025 
+(a)Type: SPECIAL FACTOR 
+(b)Statement: Unknown agency failed to notify controlling agency of UAS operations 
+8. CO Comments: 
+A. N09281 - STRIKE FIGHTER SQUADRON 143 -VFA-143 
+(1)With the increased prevalence of UASs, the midair potential between manned and unmanned aircraft 
+is a growing concern. In many ways UASs pose a greater midair risk than manned aircraft. They are 
+often less visually significant and less radar apparent than manned aircraft. Additionally, they may not 
+be squawking and typically have less SA to the aircraft in their vicinity than manned aircraft. The 
+unmanned aircraft community, manned aircraft community, and ATC need to proaclively manage this 
+hazard before we are faced with a mishap. 
+8. N42239e- FLEET AREA CONTROL & SURV FAC VACAPES OCEANA 
+(1)UAS operations within FACSFAC VACAPES operating areas are scheduled in Exclusive Use 
+airspace. Participating exercise aircraft are permitted into the Exclusive Use airspace only after proper 
+deconmction, and approval by, the Officer Conducting Exercise (OCE). No UAS operations were 
+requested or scheduled in W-72 this day. Giant Killer Ocean Sector controller had no RADAR 
+awareness to any air traffic within W-72 1A/B. Queries were made to all navy surface vessels operating 
+in the area and to all known UAS operators. Giant Killer, to date, has received no acknowledgement of 
+any UAS operations in W-72 this day. Events of this nature stress the importance of proactive air traffic 
+control and heightened awareness of aircrews in the dynamic arena of an offshore operating area. 
+While FACSFAC VACAPES operating areas can be effectively scheduled and deconflicted amongst 
+participating units, non participating UAS usage is a possibility that we must remain vigilant against. 
+FACSFAC VACAPES ATC personnel and operational users of the airspace should be spring loaded to 
+recognize unexpected and potentially adverse situations and take immediate action to identify and avoid 
+conflict, and report any such sighting. Proper scheduling and procedural adherence to published 
+guidance is critical for ALL users of the Special Use Airspace (SUA). The importance of compliance 
+cannot be overstated or repeated enough to ensure efficient access to finite training airspace while 
+maintaining the highest level of safety. All units that utilize FACSFAC services to include all seaborne 
+vessels with UAS capability must adhere to the contents of FAA JO 7610.4 and 
+FACSFACVACAPESINST 3120.1. With proper planning and procedural adherence, efficient use of the 
+airspace is maximized while the likelihood of connicts between manned flight and UAS are minimized. 
+Proper scheduling , situational awareness, and open communication by all participating assets will 
+greatly increase the margin of safety. 
+FOR OFFICIAL 1:19E 8PiL\' 
+This report IS lot offic11111 d3C i,"I> !FO�o,. may contain JllffllCTilndlor pli..,;1e9ed 1Al8Pfflllltii,11 and IS nol 10 be released 
+to any olher aclivlty or organltation or used for any purpose other lh:in safety, without tho written pennlsston of 
+Commander Naval Safety Center

@@ -1,0 +1,41 @@
+CAPELLA Data Warehouse 
+Database/Spreadsheet 
+User's Guide 
+Version 7 
+Introduction 
+BAASS has developed a Data Warehouse to support research on unusual aerial phenomena and related 
+anomalies. BAASS has titled this data warehouse Project CAPELLA. The Data Warehouse currently 
+consists of nine spreadsheets and their associated supporting documentation, such as witness 
+interviews, photographs, videos, recordings, sketches, analytical reports, etc. Eight of the spreadsheets 
+contain historical reporting information. Two of the spreadsheets will continue to catalogue current and 
+future sighting reports. BAAS$ intends to expand the Data Warehouse with additional 
+databases/spreadsheets and unusual aerial phenomena information. 
+The nine databases/spreadsheets currently included in the data warehouse are: 
+1. NIDS Spreadsheet 
+• Historical 
+2. l1843(a)(2) !Pilot Spreadsheet 
+• Historical 
+3. Sign/Grudge/Blue Book Spreadsheet 
+• Historical 
+4. UFOCAT Spreadsheet 
+• Historical 
+5. MU FON Case Management System Database 
+• Historical and Current Reporting 
+6. Project Colares Spreadsheet 
+• Historical 
+7. Canadian Release Spreadsheet 
+• Historical 
+8. United Kingdom Release Spreadsheet 
+• Historical 
+9. BAASS Spreadsheet 
+• Current Reporting 
+The Data Warehouse is designed to facilitate sophisticated analyses and data mining to improve our 
+understanding of the extent, structure, and fre quency of unusual aerial phenomena, as well as their 
+potential correlation to known physical, environmental, biological, or socio-political factors. 
+Color Coding 
+Each database is identified by its own autonomous color coding identifier in the "Catalogue Entry" and 
+"WHERE? Location" columns. Color coding is as follows: 
+NIDS spreadsheet is yellow 
+!1843(a)(2) !spreadsheet is light grey 
+Blue Book spreadsheet is maroonish-pink 
+Appendix 3

@@ -1,0 +1,52 @@
+01
+2025-UAP-0001
+
+ALL ATC ACTIVITIES () Page Determined to be Unclassified
+
+ALL TACAIR AIRCRAFT ACTIVITIES () Reviewed by Director, DRMD
+
+ALL UAV COMMANDS () IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Classification: UNGLASSIFIED-FOR-OFFIGIAL-USE-ONEY-{FOUO) Date: 09/24/2025
+
+From: STRIKE FIGHTER SQUADRON 143 - VFA-143 N09281
+Subject: HAZARD REPORT OF, Unidentified aircraft operating in W-72 without coordinating with controlling
+agencies., Class HAZARD FLIGHT, NEAR MID-AIR HAZARD - NEAR MID-AIR
+
+This report is for-effietal-tuse-onty {FOU0)- may contain privaey-and/or piivileged-<mformation and is not to be released
+to any other activity or organization, or used for any purpose other than safety, without the written permission of
+the Commander, Naval Safety Center.
+References:
+A. OPNAVINST 3750.6 SERIES
+B. JAGINST 5800.7 SERIES
+
+1. General Information:
+A. Hazard Severity: HAZARD, Classification: FLIGHT HAZARD - NEAR MID-AIR
+B. WESS Serial Number: 1386708970442
+C. Local Serial Number: 04-14
+D. RAC: 02 - SERIOUS RISK
+E. Endorser: FLEET AREA CONTROL & SURV FAC VACAPES OCEANA
+F. Event: Hazard Pilot (HP) entered W-72 1A/B to perform a currency flight. Upon check-in HP was told by
+the controlling agency that there was no traffic in the area. Shortly after check-in, HP detected a radar track
+off his nose at 12,000" traveling at Mach 0.1. Shortly after detecting the radar track, HP was able to visually
+acquire a small aircraft. The aircraft had an approximately 5 foot wingspan and was colored white with no
+other distinguishable features. Due to the small size, the aircraft was determined to be a UAS. The HP
+tracked the Hazard UAS (HUAS) for approximately 1 hour, and relayed position data to the controlling
+agency. Surface traffic was light with only a single stationary commercial fishing trawler and a single
+unidentified US Naval vessel traveling south in the vicinity of the HUAS location. At no point in the flight did
+the controlling facility see a radar return or a Squawk that correlated with the HUAS. Post flight, the
+controlling agency contacted numerous local UAS operators, but none claimed knowledge of the HUAS.
+Additionally, the identity of the Naval vessel in the vicinity was undetermined.
+
+DUSN (M) DRMD
+G. Hazard Date, Local: November 18.2013 Authority: FY 24 NDAA, now codified at 44 U.S.C. 2107
+H. Hazard Time, Local: 1255 Date: 09/24/2025
+|. Time Zone: R Released in Part: X
+J. Condition: DAY Case Number: 313UAP000001
+
+Reason: 44 U.S.C. 2107 § 1843(a)(3)
+2. Data: UAP Records Collection (44 U.S.C. 2107 note), 2025 Release
+a0rs - UAP- 0001
+
+This report is lat-oMerel wse-onty{FOUO), may contain-prAvaey-end/or priviteged nifortrrationcarid 1s not to be released
+to any other actnity or organizaton. or used for any purpose other than safety without the written permission of
+Commander, Naval Safety Center

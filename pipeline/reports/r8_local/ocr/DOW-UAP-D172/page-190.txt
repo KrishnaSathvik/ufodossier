@@ -1,0 +1,16 @@
+I his mlormauun is propr ictmy and cm,not be eissemim1tcd gr "'Sed 
+,,ilhout prior 1\iiltc11 co,rsc11t fr 011, the Opereti11g MaRager ofQAJ'SS10, 
+with digital output and lots of bells & whistles if required (eg GPS). For DC E field 
+measurements, I would investigate, the Campbell Scientific device 
+http://www.campbellsci.com/electric-field-meter. 
+For ionizing radiation, I'd suggest the Radalert or Digalert, see 
+http://www.geigercounters.com/index.htm. 
+The Memsense device appears a good choice but its temperature 
+coefficient should be noted. Also it may be able to replace the total field 
+magnetometer if the specs are more or less the same. 
+As of July 23, 2009, the current project is in the final stages of softwa re 
+integration, prior to testing of the complete package. 
+(b) Conceptual design of sensor package from East Coast team. 
+These details are still a "Work-in-Progress" and will be available for a future 
+report. 
+Page 184

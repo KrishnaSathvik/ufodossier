@@ -1,0 +1,37 @@
+w II ecific investigation files, are maintained by the NARCAP group under D J?43(a)(2) 
+1843(a)(2) 
+In recent years, easy access to personal computers and the Internet has made it much easier 
+for interested groups to start their own files. There are at least 30 active catalogues at various 
+points of development, with obvious overlap and widely-varying standards. Special 
+catalogues exist for material trace analysis, abduction claims, ancient sightings, and also for 
+particular countries or regions. Several groups are active through closed Internet conferences 
+and have begun to develop and exchange information through wikis in various languages. 
+Furthermore, the range of available data sources has been expanded as countries like the U.K 
+and Spain followed the example of the U.S. Project Blue Book in releasing their declassified 
+files, although not in an organized, structured computer-readable format. 
+Lack of data validation and lack of standards has impeded progress among the researchers 
+responsible for these databases. It is natural for people who have recently become aware of 
+the field to launch into their own implementation of a file of selected cases in the hope of 
+rapidly "solving" some of the problems raised by this pu1..zling phenomenon. Unfortunately, 
+they rarely have the financial wherewithal or professional staff necessary to conduct field 
+investigations or even elementary checks on the validity ofthe information they collect. 
+As time goes on, unfortunately, this reinventing of the wheel fails to generate new results. 
+Every group has implemented its own way of indexing, ":'hich makes it impractical, if not 
+impossible, to exchange data Furthennore, these groups have often used software techniques 
+that were overly complex and hindered research and ease of access instead of promoting it: 
+These catalogues rely on ambitious coding systems that demand large editing and updating 
+efforts. As the implementers get older and are constrained by family or professional 
+requirements they tend to move on and lose interest, and the files get abandoned for lack of 
+trained staff to maintain the overaJI structure. 
+1. Implementation requirements 
+The new system to be developed needs (I) to support a family·ofcatalogues of observations 
+of unusual aerial phenomena whose nature or behavior suggest the presence of an 
+unrecognized threat, (2) to be up and running within a short time, (3) to extend the search for 
+such data to as many relevant regions ofthe world as possible to find out what knowledgeable 
+researchers or authorities in those regions possess about such phenomena and (4) to allow 
+sophisticated analyses and datamining to improve our own understanding of the extent, 
+structure, and frequency of such events, as well as their potential correlation to known 
+physical, environmental, biological or socio-political factors. 
+The project should avoid the major pitfalls identified above. It should not require any special 
+hardware or network scheme. It has to serve a closed community of physicists and analysts 
+CAPEI.LA Data Warehowe page 4

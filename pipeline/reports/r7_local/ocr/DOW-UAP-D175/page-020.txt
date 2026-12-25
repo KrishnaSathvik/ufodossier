@@ -1,0 +1,34 @@
+2.3.3.6 Hardware for ANSYS Workbench Platform 
+The research and work performed by BAASS ranges from technical design and prototyping, all 
+the way up to advanced theoretical and computational studies of partial differential equations 
+describing multiphysics problems. An expandable twelve core Hewlett Packard server with 
+48 GB of RAM and I TB of storage is used to perform parallel processing solutions for 
+structural, fluid flow, heat transfer, high and low frequency electromagnetic problems along with 
+coupled physics oftwo or more of those listed previously. 
+2.3.4 Data Warehouse 
+BAASS developed a Data Warehouse to support research on UAP and related anomalies and 
+titled it "Project CAPELLA ". The BAASS Data Warehouse is revolutionary because it: 1) 
+AAP Person incorporates a format ~a~_c!_on _the ~ - JSix Layer Model for analyzing UAP, 2) 
+~· MP 58 •·· includes several new databases developed by BAA S, and 3) incl.udes databases developed by erson others which have never been collectively analyzed. The Data Warehouse currently consists of 
+eleven separate databases and their associated supporting documentation in electronic format 
+such as witness interviews, photographs, videos, recordings, sketches, analytical reports, etc. 
+Each of the databases contains UAP sighting events relating lo the purpose of that particular 
+database, although some ofthe reported cases do overlap. Four of the databases will continue to 
+catalogue current and future sighting reports. Seven of the databases have been completed and 
+full y integrated and populated with all pertinent info rmation captured by the CAPELLA format. 
+BAASS will continue to input historical data in the CAPELLA format and will expand the Data 
+Warehouse with additional databases and unusual aerial phenomena information. 
+The eleven databases currently included in the Data Warehouse are: 
+I . N IOS Database 
+2. l 1843(a)(2) !Pilot Database 
+3. Sign/Grudge/Dlue Book Database 
+4. UFOCA T Database 
+5. MUFON Case Management System Database 
+6. Project Colares Database 
+7. Canadian Release Database 
+8. United Kingdom Release Database 
+9. BAASS Database 
+10. Utah Ranch Database 
+11 . Post-Utah Ranch EITects Database 
+Summary Report on BAASS UAP Analysis Capabilities Page 19 
+November 23, 20 I 0

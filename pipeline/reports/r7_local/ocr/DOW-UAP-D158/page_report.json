@@ -1,0 +1,102 @@
+{
+  "filename": "DOW-UAP-D158.pdf",
+  "generated_at": "2026-12-25T07:17:35.847022+00:00",
+  "page_count": 4,
+  "usable_text_chars": 1452,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 4,
+    "ocr_failed": 3,
+    "ocr_succeeded": 1,
+    "pages_ocrd": 4,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1257,
+        "printable_ratio": 0.968,
+        "alpha_ratio": 0.29,
+        "word_count": 77,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.66, clean=0.16))"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 34,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 0,
+        "printable_ratio": 0.0,
+        "alpha_ratio": 0.0,
+        "word_count": 0,
+        "replacement_char_count": 0,
+        "category": "ocr_failed",
+        "reason": "ocr returned empty; keeping native"
+      },
+      "final_category": "ocr_failed",
+      "text_method": "empty",
+      "char_count": 0,
+      "text": "",
+      "retry": {
+        "accepted": false,
+        "confidence": 20.5,
+        "words": 152
+      }
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 648,
+        "printable_ratio": 0.975,
+        "alpha_ratio": 0.384,
+        "word_count": 72,
+        "replacement_char_count": 0,
+        "category": "ocr_failed",
+        "reason": "ocr returned empty; keeping native"
+      },
+      "final_category": "ocr_failed",
+      "text_method": "native",
+      "char_count": 648,
+      "text": "",
+      "retry": {
+        "accepted": false,
+        "confidence": 69.4,
+        "words": 195
+      }
+    },
+    {
+      "page_number": 4,
+      "native_quality": {
+        "page_number": 4,
+        "native_char_count": 704,
+        "printable_ratio": 0.966,
+        "alpha_ratio": 0.347,
+        "word_count": 60,
+        "replacement_char_count": 0,
+        "category": "ocr_failed",
+        "reason": "ocr returned empty; keeping native"
+      },
+      "final_category": "ocr_failed",
+      "text_method": "native",
+      "char_count": 704,
+      "text": "",
+      "retry": {
+        "accepted": false,
+        "confidence": 61.2,
+        "words": 106
+      }
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D158/combined.txt",
+  "production_writes": false
+}

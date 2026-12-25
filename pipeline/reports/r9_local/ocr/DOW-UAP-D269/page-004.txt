@@ -1,0 +1,37 @@
+02
+(3) Action Agency: ALL UAV COMMANDS
+(4) Applies To:
+(a) Type: HUMAN FACTOR
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+
+C. Recommendation: #3 025-UAP-0002
+
+(1) Description: Brief to all ATC activities. Page Determined to be Unclassified
+aN ELL Reviewed by Director, DRMD
+(3) Action Agency: ALL ATC ACTIVITIES IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+(4) Applies To: Date: 09/24/2025
+(a) Type: HUMAN FACTOR
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+8. CO Comments:
+A. N09281 - STRIKE FIGHTER SQUADRON 143 - VFA-143
+(1) Submitted for tracking purposes only.
+B. N42239 - FLEET AREA CONTROL & SURV FAC VACAPES OCEANA
+(1) This is the second similar encounter with an unknown aircraft in W72 co-use airspace. No UAS
+operations were requested or scheduled this day. Giant Killer had no RADAR awareness to the reported
+traffic. Quenes were made to surface vessels operating in the area and to all known UAS operators and
+agencies with negative response. These events highlight the need for heightened aircrew awareness
+and proactive action by air traffic controllers. Any UAS obsérved operating in the VACAPES OPAREA
+outside scheduled exclusive use airspace should be immediately reported. A detailed description of the
+
+encounter and any available post flight sensor data will assist in identifying the hazard aircraft. Proper
+scheduling and procedural adherence to published guidance is critical for ALL users of the Special Use
+Airspace (SUA) - the importance of compliance cannot be overstated. All units that utilize FACSFAC
+services to include all seabormne vessels with UAS capability must adhere to the contents of FAA JO
+7610.4 and FACSFACVACAPESINST 3120.1.
+
+DRMD 44 U.S.C. 2107 § 1843(a)(3)
+
+FOR OF FIGIAL YEE ONLY
+This report is-fornffratoss ony FON) may contain prvecye dior pqjudegediaiogmaiaa-and is not to be released
+to any other activity or organization, o¢ used for any purpose other thar Safety, without the written permisston of
+Commander Naval Satety Center

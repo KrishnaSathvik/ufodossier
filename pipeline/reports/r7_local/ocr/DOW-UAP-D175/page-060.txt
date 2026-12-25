@@ -1,0 +1,26 @@
+The three-dimensional acoustic wave equation 1s given below m the second order partial 
+differential equation: 
+and 
+c= ft 
+where 
+B0 - adiabatic bulk modulus (Pa) 
+c - speed ofsound in medium (mis) 
+p - pressure (Pa) 
+t - time (sec) 
+p - density of mediwn (kg!m3) 
+x - x coordinate 
+y - y coordinate 
+z- z coordinate 
+The fo llowing solutions are obtained by separation of variables in different coordinate systems. 
+Phasor solutions result, that is they have an implicit time-dependence factor of eiwt where 
+OJ =2,ifis the angular frequency. The explicit time dependence is given by: 
+p(r,t,k) =Real [p(r,k)e'wt) 
+Here k =~ is the wav,e number and r is the displacement vector. 
+C 
+In Cartesian coordinates and Cylindrical coordinates respectively: 
+p(r, k) = Ae~kr 
+p(r,k) = A,ti,1>(kr) + B,ti,2>(kr) 
+where the asymptotic approximations to the Hankel functions, when kr ➔ oo, are 
+HJll(kr) ~ {fe l(ltr- w/ 4) 
+Summary Report on BAASS UAP Analysis Capabilities Page 59 
+November 23, 2010

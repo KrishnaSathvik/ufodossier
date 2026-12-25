@@ -1,0 +1,4 @@
+Figure 54. Steady State Magnitude of Pressure (Pa) as a Function of Radial Distance (m) Plot for 10,000 Hz with 25 Elements per Wavelength in 
+Water 
+Summary Report on BAASS UAP Anal;sis Capabilities Page 81 
+November 23. 2010

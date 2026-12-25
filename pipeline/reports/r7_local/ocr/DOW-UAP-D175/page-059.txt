@@ -1,0 +1,40 @@
+4.1.7 Summary and Conclusions ofNumerical Analysis of Incompressible Flow ofa UAP 
+Entering Water Results 
+The CFX-Post generated graphs and animations are illustrative samples of what ANSYS CFX is 
+capable ofproducing. The scenario was chosen due to its simple geometry, boundary conditions 
+and relative ease of computational requirements. A typical problem of this type when solved by 
+hand, would have taken weeks if not longer. This simulation incorporated a fluid dynamic 
+analysis and further analysis may incorporate numerous other multiphysics attributes in the study 
+of UAP. Heat transfer from a craft entering the earth's atmosphere as well as the effects of 
+varying craft size, shape and speed on wave generation during water impact could be studied just 
+as easily. In addition to detennining power requirements, achieved surface temperatures etc., re­
+creations of eyewitness sightings may be. 
+Furthermore, electromagnetic capabilities allow for modeling of possible magnetohydrodynamic 
+(MHD) affects. Electrodynamics can show the energy required to create magnetic fields with 
+different materials as well as the propagation of electromagnetic waves through solid and liquid 
+mediums. Using careful design and properties of human tissue in the program it would be 
+possible to show effects on the human body from heat and high electric fields. Effects, such as 
+increase in body temperature or nervous system interruption may be able to be quantified in 
+ANSYS. This tool can greatly assist in the goal of studying human effects to reverse engineer 
+UAP technology. 
+4.2 ANALYSES OF SPHERICAL UAPS 
+4.2.1 Acoustical Analysis of a Spherical USO 
+Over the years, there have also been numerous reports USOs. In 1967, a UFO was reported 
+crashing into Shag Harbour, Nova Scotia. It was reported that hovering and flashing orange 
+lights were present, then it tilted at about a 45 degree angle and entered the water. A yellow light 
+was seen in the water moving and leaving a trail of yellow foam. The Canadian Coast Guard 
+was dispatched but by the time they arrived along with other vessels at the point of entry the 
+yellow foam was all that remained. 
+This is one of very few cases where governmental agency documents have formally declared an 
+unidentified flying object was involved. At least eleven people saw a low-flying lit object head 
+down towards the harbor. Multiple witnesses reported hearing a whistling sound "like a bomb," 
+then a "whoosh," and finally a loud bang. Some reported a flash oflight as the object entered the 
+water. Several interviewed military witnesses, including a diver involved in an attempted 
+recovery, have claimed an alien spacecraft was responsible. It was also claimed by several of the 
+witnesses that the U.S. mili was involved in recovery attempts. The case was also briefly 
+investigated by the 1843(a)(2) UFO study, which offered no explanation. 
+It has been proposed that this type of craft may operate using some sort of electromagnetic 
+frequency based propulsion system to control underwater "flight" and to achieve incredible 
+performance capabil.ities in velocity and acceleration. 
+Summary Report on B/\/\SS UAP Analysis Capabilities Page 58 
+November 23, 2010

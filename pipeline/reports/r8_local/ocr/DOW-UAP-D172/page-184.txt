@@ -1,0 +1,31 @@
+This iormaon Is proprietary and Cannot be Gisseminated or used
+c~mithout pi ior -witiien consent Remthe- Opemine Manazer ef BASSE
+
+Sensors
+Logistics | Power Computers
+oe = — ¥ , = Ad —
+| Packaging =| | Communications
+| ress | i -
+¥ ¥ Y
+Test Data Processing ©
+
+¥ x
+
+User Interface
+
+Figure 14: Design Flowchart for sensor package
+e Preliminary implementation Ideas
+o Sensors we most likely can support in a first generation design.
+
+« Visual, IR, near-IR, UVa- Cameras can be found for each of
+these spectra. Fish-eye lenses can provide a full 180hhalf-
+sphere of coverage. Steerable cameras provide higher local
+resolution and can include optical zoom. These can be
+computer controlled to quickly move to an area of interest.
+
+* EMI/ Radio-band Detectiona- Laboratory test equipment can
+provide quick solutions for shortarange sensing. Increased
+range and wider frequency bands increase complexity and cost
+and limit COTS availability.
+
+Page [78

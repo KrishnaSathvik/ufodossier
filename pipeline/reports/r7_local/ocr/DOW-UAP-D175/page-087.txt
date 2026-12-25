@@ -1,0 +1,20 @@
+RCS= CT= Geometric Cross Section x Reflectivity x Directivity 
+PbackscatterCT= 4TC 
+Pintercepted 
+The importance of RCS can best be understood by looking at an equation relating the RCS ofthe 
+target to the energy received by the antenna. 
+where 
+S = signal energy received by the radar 
+Pavg =average power transmitted by the radar 
+G = gain ofthe radar antenna 
+er = RCS 
+Ae = effective area of the radar antenna, or "aperture efficiency" 
+to, = time the radar antenna is pointed at the target (time on target) 
+R = range to the target 
+Figure 57 shows a target that presents the same aspect to the radar at ranges from 1 to 50 miles. 
+At a range of 50 miles, the relative power received by the radar is only 0.00000016, or 
+1.6 x I 07 % of the strength at one mile. This diagram graphically illustrates how significant the 
+effect ofenergy dissipation is with distance, and how sensitive radars must be to detect targets at 
+even short ranges. 
+Summary Report on BAASS UAP A11alysis Capabilities Page 86 
+November 23 , 2010

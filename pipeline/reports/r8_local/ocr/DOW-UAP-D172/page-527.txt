@@ -1,0 +1,37 @@
+Column W Local Time hh:mm Data Type: Time - hh:mm 
+The local time the event began or was first observed. Input is in four numerical digits separated by a 
+colon using the 24-hour clock (military) time system. Input leading zeros, as required. For example, 
+3:15 PM is input as "15:15" and 8:30 AM is input as "08:30". 
+Column X Time UTZ Data Type: Time - hh:mm 
+The universal time (Greenwich Mean Time)(same as Zulu time) that the event occurred. Universal time 
+equals the local time minus the time zone. For example, for a local California (PST) time of 23:30, the 
+time zone is minus eight (-8). Therefore, the universal time is 07:30 (23:30- (-8) = 07:30). 
+Column Y Long. deg. Data Type: Text 
+The degrees of longitude where the object was located (not where the witness was located). Input as 
+one, two, or three numerical characters without any leading zeros. If several positions of the object are 
+identified, all longitude and latitude numbers are for the initial known position. Degrees range from 0 
+through 180. 
+Column Z Long. min. Data Type: Text 
+The minutes of longitude where the object was located. Input as two numerical digits with a leading 
+zero, if required. Minutes range from 00 through 60. 
+Column AA Long. sec. Data Type: Text 
+The seconds of longitude where the object was located. Input as two numerical digits with a leading 
+zero, if required. Seconds range from 00 through 60. 
+Column AB Long. E/W Data Type: Text 
+The east (E) or west (W) identifier of longitude where the object was located referencing the Prime 
+Meridian (Greenwich Meridian). 
+Column AC Lat. deg. Data Type: Text 
+The degrees of latitude where the object was located (not where the witness was located). Input as 
+one, two, or three numerical characters without any leading zeros. If several positions of the object are 
+identified, all longitude and latitude numbers are for the initial known position. Degrees range from 000 
+through 180. 
+Column AD Lat. min. Data Ty pe: Text 
+The minutes of latitude where the object was located. Input as two numerical digits with a leading zero, 
+if required. Minutes range from 00 through 60. 
+Column AE Lat. sec. Data Type: Text 
+The seconds of latitude where the object was located. Input as two numerical digits with a leading zero, 
+if required. Seconds range from 00 through 60. 
+Column AF Lat. N/S Data Type: Text 
+The north (N) or south (S) identifier of latitude where the object was located referencing the equator. 
+Column AG Accuracy Y Data Type: Number 
+Appendix 3

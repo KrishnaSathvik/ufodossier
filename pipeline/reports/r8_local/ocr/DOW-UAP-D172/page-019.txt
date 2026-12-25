@@ -1,0 +1,33 @@
+TI1is info1111ation is p1 op1 ictat) ru1d cmn1ot be dissc11d11atcd 01 used 
+u ilh01,1t J:!Fier ·u inen eense11t from the Ope,ati11g Manage, ofBAASS®. 
+Report Management System (RMS) 
+In the development phase of the Bigelow Aerospace Advanced Space 
+Studies (BAASS) Investigations Division, it became apparent that a report 
+management system would be needed. We researched local Law Enforcement 
+agencies to determine the types of systems that were currently being used. 
+Several outside sources were contacted to include Motorola, Crime Star, and Nine 
+Eleven Software, to name a few. 
+Due to the nature of our business, the Report Management System (RMS) 
+needed to operate in a secure environment, and not be accessible to the general 
+public. The issue with most systems is that they are strictly written or hard coded 
+for Law Enforcement agencies or other governmental agencies. Since we needed 
+a system that could be modified to fit our specific needs, Nine Eleven software 
+was chosen. This package was chosen based upon our desire to modify a typically 
+hard coded system to accomplish our objective of creating a complete system to 
+encompass BAASS protocols. 
+The Report Management System is comprised of a Computer Aided 
+Dispatch system (CAD), Record Management System (RMS), Electronic Report 
+Writing, Electronic Evidence, Property Room Management, Case Imaging, Work 
+flow Management System, Mapping Capabilities, and a Human Resource System. 
+Introduction: The RMS is an electronic report management system that includes 
+a report approval process that is also capable of producing statistical reports in 
+order to manage case investigations. It is installed on an Intranet based web 
+server that is located in a secure network established for BAASS. This web service 
+is ONLY accessible from within the secure BAASS network and is not accessible 
+through the public internet. The system allows BAASS Investigators to create 
+electronic reports through a secured web interface. The finished report goes 
+through an approval process before being locked into a finalized report. The 
+secured intranet web based system gives authorized users the ability to access 
+the system from any computer with internet access from any location. This is very 
+critical for efficiency of case reporting for Investigators in the field. 
+Page 13

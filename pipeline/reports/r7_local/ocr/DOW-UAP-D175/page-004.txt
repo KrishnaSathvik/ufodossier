@@ -1,0 +1,8 @@
+USO ANSYS Multiphysics Acoustics Input File Example .................................................... 105 
+ATTACHMENT II - "TIC TAC" CFD CONTOUR PLOTS FOR PRESSURE, 
+ATTACHMENT III - RIGHT CIRCULAR CYLINDER CFD CONTOUR PLOTS 
+UAP ANSYS Multiphysics RCS Input Fi le Example ............................................................ 11 2 
+TEMPERATURE AND MACH NUMBER........................................................... .................... 11 6 
+FOR PRESSURE, TEMPERATURE AND MACH NUMBER ................................................ 128 
+Summary Report on BAASS UAP Analysis Capabilities Page 3 
+November 23, 2010

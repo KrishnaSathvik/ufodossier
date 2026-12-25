@@ -1,0 +1,13 @@
+Appendix 
+Game Camera identification and GPS coordinates for respective cameras 
+1843(a)(3) BAASS 0001 
+BAASS 0002 
+BAASS 0003* 
+BAASS 0004* 
+BAASS 0005* 
+BAASS 0006 
+BAASS 0007 
+BAASS 0008* 
+BAASS 0009* 
+* Cameras no longer in service 
+33

@@ -1,0 +1,70 @@
+{
+  "filename": "DOW-UAP-D222.pdf",
+  "generated_at": "2026-12-25T07:17:19.520977+00:00",
+  "page_count": 3,
+  "usable_text_chars": 5409,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 3,
+    "ocr_failed": 0,
+    "ocr_succeeded": 3,
+    "pages_ocrd": 3,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1230,
+        "printable_ratio": 0.991,
+        "alpha_ratio": 0.665,
+        "word_count": 171,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.15, clean=0.70))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1747,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 740,
+        "printable_ratio": 0.986,
+        "alpha_ratio": 0.419,
+        "word_count": 85,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.53, clean=0.26))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 480,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 3305,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.71,
+        "word_count": 468,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (soft-hyphen density (6) suggests scanned text layer)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 3133,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D222/combined.txt",
+  "production_writes": false
+}

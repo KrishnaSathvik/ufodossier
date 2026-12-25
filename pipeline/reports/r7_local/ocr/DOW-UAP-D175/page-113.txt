@@ -1,0 +1,41 @@
+UAP ANSYS Multiphysics RCS Input File Example
+
+/batch, list
+/title, RCS of a Dielectric-coated Metallic Sphere for 300 MHZ UHF
+
+/com, Problem: A metallic sphere (radius=5.0m) coated by dielectric layer
+
+/com, (thickness=1.0m, Er=4)
+
+/com, Incident Wave: -x polirazation with PHI = 0 (degree), THETA = 0 (degree)
+/nopr
+
+/prep7
+
+! problem dimensions and set-up
+freq=300e6
+lambda=3.e8/freq
+
+epsr=4
+wavel=lambda/sqrt(epsr)
+wave2=lambda
+hl=wavel/25
+h2=wave2/25
+ra=0.5*lambda
+s=0.01*lambda
+
+rb=rats
+
+a=rb+4*h2
+
+b=at+3*h2
+
+c=b+4*h2
+
+| --- define elements and materials ---
+
+et,1,HF119,1
+pT OOOOOO_______EEESESESSSSSSSSSSSSSdt
+Summary Report on BAASS UAP Analysis Capabilities Page 112
+
+November 23, 2010

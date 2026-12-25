@@ -1,0 +1,59 @@
+05
+2025-UAP-0005
+
+STRIKE FIGHTER SQUADRON 11 - VFA-11 (NO9560) Page Determined to be Unclassified
+
+ALL CVN Class Ships and ISICs () Reviewed by Director, DRMD
+
+ALL DDG Class Ships and ISICs () IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+ALL FFG Class Ships and ISICs () Date: 09/24/2025
+
+ALL HORNET AIRCRAFT ACTIVITIES () DUSN (M) DRMD
+
+ALL ATC ACTIVITIES () Authority: FY 24 NDAA, now codified at 44 U.S.C. 2107
+
+ALL ROTARY WING AIRCRAFTACTIVITIES() Date: 09/24/2025
+Released in Part: X
+
+ALL AMPHIBIOUS SHIPS (Aviation Only) () RIN CST NEI
+ALL TACAIR AIRCRAFT ACTIVITIES () Reason: 44 USC. 2107 § 1843(a)(3)
+
+ALL UAV COMMANDS () UAP Records Collection (44 U.S.C. 2107 note), 2025 Release
+ALL CG Class Ships and ISICs ()
+
+Classification: YNGLASSIFIEB-FOR-GFFIGIAL-UEE-ONL¥-(FOUG)-
+
+From: STRIKE FIGHTER SQUADRON 11 - VFA-11 NO9560
+Subject: HAZARD REPORT OF, F/A-18F. Unidentified aerial vehicle operating in W-72 without comms with
+controlling agencies., Class HAZARD FLIGHT, General Hazard HAZARD - GENERAL
+
+This report is for-offictattrse only {FOUG}; may contain privacy-and/or-pnvileged-informration and is not to be released
+to any other activity or organization, or used for any purpose other than safety, without the written permission of
+the Commander, Naval Safety Center.
+References:
+A. OPNAVINST 3750.6 SERIES
+B. JAGINST 5800.7 SERIES
+
+1. General Information:
+A. Hazard Severity: HAZARD, Classification: FLIGHT HAZARD - GENERAL
+B. WESS Serial Number: 1398374605670
+C. Local Serial Number: 10-14
+D. RAC: 03e MODERATE RISK
+E. Endorser:
+F. Event: Hazard Aircrew (HAC} 1 and HAC2 were conducing Basic Fighter Maneuvering (BFM) in W-72 1C
+co-use airspace. After completing a BFM engagement, HAC1 noticed a stable radar trackfile in 1C who was
+not communicating with the local Fleet Area Control and Surveillance Facility or other aircraft. HAC2
+achieved radar situational awareness to the same contact. HAC1 and HAC2 subsequently knocked off the
+BFM engagement and attempted a visual identification of the radar contact. Radar indicated Hazard
+Unidentified Aerial Device (HUAD) at 0.0 Mach and 11 thousand feet. HAC1 flew nose on to HUAD 200 feet
+below. HAC2 flew one nautical mile in trailof HAC1. Both HAC1 and HAC2 maintained a stable radar
+trackfile as well as a steady CATM-9X track. Neither HAC1 or HAC2 were able to visually acquire HUAD.
+
+G. Hazard Date, Local: April 24, 2014
+
+aoas - YAP-000S
+
+-FOR-GFAGIAL- WEE ONEY-
+This report rs tor officatuse-onty-(FOUO} may contairprvacy and/or pawieged mformatron and ts not to be released
+to any other activity of organization. or usod for any purpose cther than safety. without the written permission of
+Commander, Naval Safety Center

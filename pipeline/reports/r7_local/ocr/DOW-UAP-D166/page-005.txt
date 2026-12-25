@@ -1,0 +1,36 @@
+Gravity Coatrol with Supercoaductor Research 
+One ofthe milestones in this research would be to demonstrate 107 amps/cm.2". 
+U ppendh A-Hovering in the Earth,, Magnetic Field 
+A toroidal or doughnut shape containing a cummt will produce a mqnetic moment M, determined by 
+the strm.gtb. ofthe circulating current i shown in llide 1. Ifit rests in an external magnetic field B, then the force 
+and torque on the ring's cum:ot seructun, are given by the equations shown. The force depends on the gradient 
+of B, or the direction in which it changes most rapidly, as well as the orientation of the toroid. It should be 
+posml>Je to always provide a vertical force for lift against the earth's sravitational pull. 
+The variation of IDIIBIU'1ic field strength B is shown in ■ude 2, both for on the axis ofa dipole and in the 
+plaoc normal to the axis. Both in the plane and along the axis far away trom the dipole, the strength drops off u 
+1/?-. Therefore, sin.cc the earth's radius is about 4000 miles, at 8,000 miles the magnetic field is one-fourth as 
+strong. However, there is no significant differm.ce between sea level and orbital altitude of only a few hundred 
+miles. 
+Slide 3 shows that the variation of both the field sm,ngtb. and angle vary with latitudo, with the strength 
+being about twice a., strong at die pole as at the equator. As expected, the magnetic field points straight up at the 
+poles and is essentially horimmal at the equator. 
+If the orientation ofthe dipole is assumed to be positioned to minimi1" the IDlwantcd torque that would 
+cause it to change its orientation, the force on the dipole varies from a maximum near the north or south pole to 
+a oomina1 value at the equator,. roughly only a factor oftwo between the pole and the equator, as shown in 1Ude 
+4. Fortuitously, the angle ofthe force with respect to the vertical varies only plus or minus about 20 degrees, so 
+you always have more than 90% of the force in the lift direction. The value of the nominal force F° depends on 
+the current going aro-.md the toroid and the area of the area of the circle fonned by the (circular) axis of the 
+toroid. ~ for one amp-m2, the force is veey small, since there are about 10 newtons associated with the mass 
+of one kg. One newton is about 3 ounces offorce. 
+U The magnetic field strength produced by the toroidal dipole ls proportional to both the current flowing 
+..nd to the area surrounded by the toroid. From a practical point of view, designs that ~a wei~ of less 
+than 1000 pounds are probably not very interesting, so we will be~above about 1014 amp-m, semi 011 
+tilde S. For a 20 meter diameter toroid, one would expect about 1 0'° gauss. or 10' msla. This large a field would 
+have major impact on living organisms, ao internal shielding would be in order. 
+For the toroidal vehicle considered, the relationships between force, radi~ si7.e and vehicle density are 
+known as shown. Lines of constant vehicle density correspond to lines of comtant amp-m2• The useful range 
+for consideration is somewhere between that of water and air. Missile, spacecraft and airplane densities range 
+between x and y. This says that we probably need 1015 amp-m1, and for a 10 meb:r radius craft we can get about 
+a 500,000 pound f~ available. for the "design noted" point on alide 6. This will result in interesting designs if 
+superoonducton of 106 amps/cm2 are available such as with yttrium barium copper oxide. 
+Page4of5 B:AASS CONffl)EN'fIAL Nov-08

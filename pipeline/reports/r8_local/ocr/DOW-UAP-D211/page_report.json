@@ -1,0 +1,70 @@
+{
+  "filename": "DOW-UAP-D211.pdf",
+  "generated_at": "2026-12-25T07:17:35.189949+00:00",
+  "page_count": 3,
+  "usable_text_chars": 2068,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 3,
+    "ocr_failed": 0,
+    "ocr_succeeded": 3,
+    "pages_ocrd": 3,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1036,
+        "printable_ratio": 0.991,
+        "alpha_ratio": 0.697,
+        "word_count": 136,
+        "replacement_char_count": 4,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1008,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 689,
+        "printable_ratio": 0.988,
+        "alpha_ratio": 0.576,
+        "word_count": 94,
+        "replacement_char_count": 2,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.06, clean=0.48))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 667,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 436,
+        "printable_ratio": 0.968,
+        "alpha_ratio": 0.475,
+        "word_count": 46,
+        "replacement_char_count": 8,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 344,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D211/combined.txt",
+  "production_writes": false
+}

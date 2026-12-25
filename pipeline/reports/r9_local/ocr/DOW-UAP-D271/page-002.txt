@@ -1,0 +1,74 @@
+J, Condition: DAY
+
+2. Data:
+
+A. Reporting Activity: STRIKE FIGHTER SQUADRON 11 - VFA-11 N0O9560
+B. Aircraft or UAV:
+B1.
+
+(1) Aircraft:
+
+(2) BUNO: 166631
+
+(3) Reporting Custodian: NO9560a STRIKE FIGHTER SQUADRON 11 - VFA-11
+(4) Controlling Custodian: COMNAVAIRLANT (CNAL)
+
+(5) Departure Location: OCEANA NAS 2025-UAP-0004
+
+(6) Destination: OCEANA NAS, UNITED STATES Page Determined to be Unclassified
+(7) # Aircrew: 2 Reviewed by Director, DRMD
+
+(8) # Injured Aircrew: 0 IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+, Date: 09/24/2025
+(9) # Passengers: 0
+
+(10) # Injured Passengers: 0
+(11) TMR: 1A6
+(12) VMC/IMC N
+
+B2.
+
+(13) Aircraft: UNKNOWN
+
+(14) BUNO: 000000
+
+(15) Reporting Custodian: OUNKWN - OTHER UNKNOWN
+(16) Controlling Custodian: PENDING
+
+(17) Departure Location: OCEANA NAS
+
+(18) Destination: OCEANA NAS, UNITED STATES
+(19) # Aircrew:
+
+(20) # Injured Aircrew:
+
+(21) # Passengers:
+
+(22) # Injured Passengers:
+
+(23) TMR: 1a1
+
+(24) VMC/IMC N
+
+3. Environment:
+
+A.
+B.
+
+nmond
+
+Hazard Location Description: ATLANTIC OCEAN (MID - MIDLANT) W-72 (3A/3B)
+Hazard Country: UNITED STATES
+
+. Hazard State: VIRGINIA
+
+. Latitude: 36 4921 N
+
+. Longitude: 07601 54 W
+
+. Location: KNTU - OCEANA NAS
+
+FOR OFAGIALUGE-OM-¥-
+This report is fer aMmcal use ory (FOUO):-may contain eduacpand/or pintiegedmfornetron and is not to be released
+to any other activity of organization, or used for any purpose other than safety without the written permission of
+Cammander, Naval Safaty Center

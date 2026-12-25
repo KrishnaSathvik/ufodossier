@@ -1,0 +1,37 @@
+ttachcd b hind OJ 
+impl put - to e pl it the t chnology di co er d through th in tigation into 
+nexplajn d rial Ph nomenon or AP ach of the 12 ar as ntribut to 
+under tanding t chnologie not currentl in us ar und th arid. od rn, accepted 
+definition of th principl pre nted her cannot be allo ed to lin1it th cop of th 
+in e tigation or mind t f th in e tigat r. oned at th ut t ofthi guid - An 
+pen unbi d, find r- f- fa t in e ri ati i k to th ucc ful B 
+inve tigation. 
+cas fil will b stabli h d for ·n tigati n. Thi file h uJd b in 
+d r. h lnv igator , • II pr par I for th ou id f th ti Id r hich•h uJd ntain at a minimum inf ormati n: 
+#: 
+um 
+nt t iti 1 R p rt. Th fi Id r 
+th all infi rma • d btain d during th ur 
+lig ign d L d at r i ibl for maintaining the 
+fil 
+ in an I ann r. Thi 11 mu l b maintained and up-t -dat in the 
+e ent the mu gn d fi r rea n. Th remaining tab f th i part 
+ti Id r wil r n th fi llo ·ng or r: 
+• tat d ab 
+ , th fir t tab will initial r rt. 
+• nd tab ill og 
+• hird tab ill b 
+• F urth tab wi II 
+• Fi flh tab ·11 nal i Jn.!i rmation •• i th and final t b ln e tigati n• • ' • ·11 b 
+T riginal d 
+te hoto r g photo . at a minim 
+c ntaining all ph t graphs t e I b in lud d in th 
+REPORT 
+B wi ll 
+ n r ports from ariou ontractor and ntiti a well as 
+authoring of B rt . Th B r porting guideline for a AP ar as follows : 
+• urr 
+• Multipl wi 
+• 60 fe t or b lov 
+• Ph sical Effi ct 
+ppendix 2 10

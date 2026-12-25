@@ -1,0 +1,30 @@
+catalogue of pilot sightings. We propose to use it as one ofthe elements in the present work 
+(see definitions in Appendix A). 
+In the same work we also established an "SVP" code for reliability indicators, tracking (S) 
+the level of the source for the data, (V) the degree to which the site was visited or inspected 
+and (P) the probability for a conventional explanation of the reported facts. This system is 
+also described in detail in Appendix A. 
+The combination of the classification system and the reliability indicators enables a given 
+user to define his or her own "screen" to place over the data to select a particular sample or 
+subset of interest, or to split a catalogue into parts to be compared statistically against one 
+another - an operation that is usually impossible in most extant catalogues because behavior 
+and reliability are not clearly indicated. 
+More recently, f P Person 58 Iand the author have proposed a six-layer system for the 
+analysis of the phenomenon. This system (given in Appendix B) separates the various 
+elements of the witnesses' narrative into sections that are relevant to specific scientific 
+disciplines, from physics to medicine and psychology. Accordingly, the data structure we 
+have defined is implemented in Excel in the form of ten pages or screens, which can be 
+consulted and searched together, locally or globally. Each page is self-contained and designed 
+to be printed out separately ifneeded. 
+Screen 1: "When-where-what" 
+1. Line number 
+2. Catalog entry (case) number 
+3. Day (1 to 31, blank if unknown) 
+4. Month (I to 12, blank ifunknown) 
+5. Year (such as 1845 if AD., or-56 ifB.C.) 
+6. Location (usually town name and province or country) 
+7. Narrative summary ofthe observation in plain English 
+8. Classification (such as MAI or CE3) 
+9. Time ofday (local time, such as 10:34 or 21 :45) 
+10. Duration ofthe observation in minutes 
+rp Pe,son 5 AppendixC page 2

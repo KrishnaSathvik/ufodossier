@@ -1,0 +1,42 @@
+Column AN WHERE? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column AO Weather Data Type: Text 
+The reported weather conditions at the object's location. If known, include: 
+• Cloud cover in 1/8th increments (3/8 covered) or verbal description [few(!> 1/8 obscured), 
+scattered (2/8 - 3/8 obscured), broken (4/8 - 6/8 obscured), overcast (�7 /8 obscured)] 
+• Cloud height in feet above ground level (AGL) or mean sea level (MSL) 
+• Cloud conditions, such as thunder cells, cirrus, stratus, etc. 
+• Temperature in degrees Fahrenheit 
+• Visibility in miles or verbal description, such as clear, hazy, foggy 
+• Wind direction (semi-cardinal heading wind is originating from) and speed in miles per hour­
+specify if wind is at observer's location/altitude or object's location/altitude 
+• Barometric pressure 
+• Any additional amplifying information 
+KEYWORDS: Temperature: _°F, Sunny, Hot, Cold, Chilled, Clear, Few, Scattered, Broken, Overcast, 
+Obscured, Haze, Mist, Fog, Visibility:e_ miles, Feet AGL, Feet MSL 
+Column AP Site (or terrain) Data Type: Text 
+Description of the general location of the object. For example, metropolitan, rural, desert, sparse forest, 
+mountainous, etc. Multiple words can be used to describe the site. 
+Column AQ Nature of phenomenon Data Type: Text 
+This field states the number of object(s) and describes the appearance of the object(s), including color, 
+surface structure, windows or portholes, etc. If BAASS has access to sketches or diagrams indicating the 
+object(s)' appearance, it should be scanned and linked in the Hyperlinks field. 
+KEYWORDS: Spatial Alteration, (Colors), (Shapes), Window(s), Porthole(s) 
+Column AR Shape Data Type: Text 
+This field describes the shape of the object(s). May be a single word, e.g. "triangle", or may include 
+amplifying information, e.g. "cone with 2 stabilizers 1/3 back from pointy end - stabilizers mid-structure 
+on opposite sides". If BAASS has access to sketches or diagrams indicating the object(s)' shape, it should 
+be scanned and linked in the Hyperlinks field. 
+KEYWORDS: Spatial Alteration, (Shapes), Wing(s), Tail(s), Stabilizer(s), Thruster(s) 
+Column AS Size meters Data Type: Text 
+This field describes the length or dimensions of the object(s) in meters preferably, or as a comparison to 
+a know object, e.g. "a 747 aircraft". If size cannot be determined, then a comparison to an object at 
+arm's length may be input, e.g., "a nickel (dime, quarter, half-dollar, silver dollar, baseball, softball, 
+basketball, one/two/three/four finger(s)) at arm's length." 
+KEYWORDS: Spatial Alteration 
+Column AT Sound Data Type: Text 
+This field describes the sound the object made as reported by the witness. May contain a comparison to 
+a common sound made by a known event, e.g. "like the hum of an electrical transformer". If the object 
+did not hear any sound, input "none". If it was not reported whether the witness heard any sound or 
+not, leave the field blank. If BAASS has access to audio recordings, it should be annotated in the 
+Appendix 3

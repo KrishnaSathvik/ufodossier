@@ -1,0 +1,70 @@
+{
+  "filename": "DOW-UAP-D199.pdf",
+  "generated_at": "2026-12-25T07:16:05.490010+00:00",
+  "page_count": 3,
+  "usable_text_chars": 3190,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 3,
+    "ocr_failed": 0,
+    "ocr_succeeded": 3,
+    "pages_ocrd": 3,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 0,
+        "printable_ratio": 0.0,
+        "alpha_ratio": 0.0,
+        "word_count": 0,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (empty native text)"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 449,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 635,
+        "printable_ratio": 0.959,
+        "alpha_ratio": 0.342,
+        "word_count": 43,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.09, clean=0.19))"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 230,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 2318,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.716,
+        "word_count": 363,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.17, clean=0.72))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2462,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D199/combined.txt",
+  "production_writes": false
+}

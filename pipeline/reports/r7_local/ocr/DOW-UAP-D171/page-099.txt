@@ -1,0 +1,20 @@
+Temperature Dew Point Normal High*Low e
+
+50 10
+midnight 23 4 5 6 7 8 9 10 tmom1 23 45 6 7 8 8 1011
+
+inHg Barometric Pressure we
+29.9 1013
+29.8 4009
+29.7 1006
+29.6 1002
+midnight 23 4 5 6 7 8 9 10 tmnt 234567 8 9 01
+
+meh wind Wind Gust en
+midnight 23 45 6 7 B Y 10 11n00n1 3 4 10 11
+
+§
+
+6 7? 8 9 10 11no0n 1
+
+96

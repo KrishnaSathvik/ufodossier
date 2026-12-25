@@ -1,0 +1,12 @@
+Figure 1. Sample setup of petri dishes plus seeds (Wet and dry exposures). Setup 
+two complete sets - one in area of high activity and one in low activity area. 
+A. Dry seed exposure 
+88888888 
+Sweet corn Lima Beans Sugar Snap Peas Garden Bean 
+B. Wet Seed Exposure 
+88888888 
+Sweet Corn Lima Beans Sugar Snap Peas Garden Bean 
+Figure 2. Pattern of seed placement in petri dishes. 
+0 
+0 
+110

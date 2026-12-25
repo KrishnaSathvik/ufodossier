@@ -1,0 +1,40 @@
+The accuracy code associated with the year the event took place - listed in column E. Accuracy codes 
+range from 1 through 3, where: 
+• 3 indicates the exact year is known and listed in column E 
+• 2 indicates the year listed in column E is approximate - plus or minus 2 years 
+• 1 indicates the year is unknown 
+Column AH Accuracy M Data Type: Number 
+The accuracy code associated with the month the event took place - listed in column D. Accuracy codes 
+range from 1 through 3, where: 
+• 3 indicates the exact month is known and listed in column D 
+• 2 indicates the month listed in column O is approximate - plus or minus 2 months 
+• 1 indicates the month is unknown 
+Column Al Accuracy D Data Type: Number 
+The accuracy code associated with the date (day) the event took place - listed in column C. Accuracy 
+codes range from 1 through 3, where: 
+• 3 indicates the exact date is known and listed in column C 
+• 2 indicates the date listed in column C is appr0><imate - plus or minus 2 days 
+• 1 indicates the date is unknown 
+Column AJ Accuracy H Data Type: Number 
+The accuracy code associated with the time the event took place - listed in columns W and X. Accuracy 
+codes range from 1 through 3, where: 
+• 3 indicates the exact time is known and listed 
+• 2 indicates the time listed is approximate - plus or minus 2 hours 
+• 1 indicates the time is unknown 
+Column AK Accuracy foe. Data Type: Number 
+The accuracy code associated with the location of the object (not the witness)o- listed in column F. 
+Accuracy codes range from 1 through 3, where: 
+• 3 indicates the location is known and listed within one kilometer. Latitude and 
+Longitude should be input. 
+• 2 indicates the location is known and listed within ten kilometers. Latitude and 
+Longitude may be input. 
+• 1 indicates the location is unknown. Latitude and Longitude should not be input. 
+Column AL SVP code Data Type: Number 
+This is a three digit numerical code that identifies the reliability of the source {SJ, the detail of the site 
+visit {VJ, and the probability of natural explanations per the! }::lassificationoG.uide ..BAAS.S 1843(a)(2) 
+management will determine SVP code if not previously determined. Individual digits range from 1 
+through 6. The hisher the individual digit, the higher the assigned credibility. 
+SCREEN 4 PHYSICAL LAYER 
+Column AM Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Appendix 3

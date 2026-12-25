@@ -1,0 +1,37 @@
+with the need to test certain theories (and counter-theories) about the nature ofthe phenomena 
+involved. Therefore the work cannot be limited to data acquisition, indexing and storage but 
+extends to the essential tasks ofdynamic data validation and ofproviding the ability for users 
+in the project environment to apply their own interactive screens against the data 
+The project should also be of service in contacting experts in other countries to validate 
+certain findings from our teams and "drill down" deeper into certain hypotheses, archives or 
+interesting sites around the world. Therefore it should be accessible anywhere through the 
+Internet (under password protection when applicable). 
+The software should make it easy to convert existing data into a single standard structure, to 
+search for specific natural language expressions or keywords, to sort according to specific 
+criteria and to support statistical tables and graphs. 
+The system also must empower a community of researchers to propose and test their own 
+hypotheses. Such testing is not possible today: Although many interesting theories have been 
+advanced, they are limited by the poor selection of physical and social data available to us. 
+The phenomenon is so diverse that any theory of it can be proven, provided one is free to 
+select the "right'' observations - and ignore the rest! This is not good science, but in the 
+absence of reliable data bases this selection bias is unavoidable. The large, scientifically­
+based effort that is contemplated here cannot afford to repeat the mistakes that, unfortunately, 
+characterize the field. 
+In summary, in order to accomplish all this, the system bas to be portable, frugal, easily 
+implemented on various computer platforms, without the need for a dedicated system team for 
+maintenance or special programming. 
+2. Recommended platform(s) and structure 
+Given the variety ofdata sources we do not believe it is practical to design a single, massive 
+chronological catalogue for sightings of unidentified phenomena Nor is it practical to merge 
+existing databases together since every one of them has its own social, demographic and 
+cultural bias, and serves its own community and type ofresearch (e.g., on pilot cases, on trace 
+analysis, on vehicle interference, etc.) Instead we propose a data warehousing system that 
+supersedes the individual databases, using a standard structure and coding system over the set 
+offiles. 
+In contrast to the patchwork ofdatabases mentioned above, we propose to assemble a small 
+specializ.ed team and to train its members in data acquisition, data validation and quality 
+control, using only standard, commercially-available software for storage and analysis as first 
+step to reach rapid implementation 
+We believe that this can be accomplished using a standard Microsoft package such as 
+EXCEL, which is widely available (even on Apple computers) and benefits from a large 
+AAP CAPELLA Data WarehousePerson 5 page 5

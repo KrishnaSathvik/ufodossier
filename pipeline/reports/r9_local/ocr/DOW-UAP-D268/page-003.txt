@@ -1,0 +1,61 @@
+01
+
+D. Relative Humidity: 2025-UAP-0001
+E. Dewpoint: F — Petermine to be onwe
+; eviewed by Director,
+F. Water Temp: F
+c wh Tren IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+een Date: 09/24/2025
+H. Wind Gust:
+
+|. Ceiling Agl (100s ft):
+
+J. Sky Condition:
+
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles:
+
+M. Altimeter Setting:
+
+N. Icing: U
+
+O. Obstruction of Vision:
+
+P, Precipitation:
+
+Q, Extreme Wx;
+
+R. Briefing Accuracy: SUBSTANTIALLY CORRECT
+
+5. Damage and Hazard Cost:
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors:
+6A. ACCEPTED CAUSE FACTORS
+A. Special - Unknown agency failed to notify controlling agency of UAS operations
+(1) Analysis: The airspace controlling agency was unaware of a UAS operating in their area. Post flight
+investigation indicated that the range space was not scheduled for UAS operations, nor was any attempt
+made by a UAS operator to contact the airspace controlling agency.
+7, Recommendations:
+A. Recommendation: #1
+(1) Description: Brief to alt aircrew.
+(2) Remarks:
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+(4) Applies To:
+(a) Type SPECIAL FACTOR
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+B. Recommendation: #2
+(1) Description: Briefdo all UAS operators.
+(2) Remarks: Due to their smal) size. many UASs are less visually significant and radar apparent and
+therefore pose a significant risk for midair collision. Proper coordination with ATC agencies is required
+to help prevent a midair with a manned aircraft and save aircraft and lives.
+
+—FOR BFFIGHE YEE-ONLY—
+This report is fomnffiriat ose onty TPO?) may contain am@asyend/or piiuiegectinfommanorrand ts not to be released
+to any other activity of organization. of used for any purpose other than safety without the witten permission of
+Commande: Naval Safety Center
+
+rrr rr

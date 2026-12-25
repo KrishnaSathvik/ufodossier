@@ -1,0 +1,38 @@
+Referring to Figure 1, ~ 43(a)(2) ! allowed bis electrolytic cells to increase in temperature 
+from 200C to 95°C, the power ~ ty increases from about l W/cc{Pd) to about 100 W/oc(Pd). This is a 
+remarkable increase in power density for just a 75°C increase in temperature. 
+184~) . While! • Imolten salt experiments WCl'C very difficult to :replicate, he measured about 640 W/cc(Pd) 
+~450°C. 
+1843(~•• ~~==:~;\.ic:=~::n!"'~: 
+was o~•at ·aco lled 20°C and producing about 1 watt of excess heat. Unaware of an impending 
+electrylyte' replenishing ISystrm fail~ they left the cell operating uoaucndcd over a weekend. 
+1843(a)(2}- When they retumed, the lab was a mess. Appmntly, the cell bad nm dry so that the heat transfer 
+coefficient from the Pd cube to its smroundinp dccrcaaed from about 0.9 in the liquid to something closer to 
+0.1 in air. The few watts of heat being generated was more than could be transferred to the air and positive 
+temperature feedback OCCUlffll. The tmnperature rose u did the fusion reaction rate and the cube of Pd melted 
+its way ftcc ofthe test apparatus. The Pd temperature was driven to its melting point of 1554°C and part oftho 
+palladium vaporm:d. In addition, the heat from the Pd cube vapormd a hole in the marble>-like lab table and 
+cteated a depression in the floor by vaporizing the concrete. It was appment that the high intmsity reaction had 
+endured for an extended period of time. There is little doubt that high-density beat had been produced at high 
+temperature. 
+1843(a)(?)... . EJ thought they had achieved "ignition" and they warm:d their colleagues never to let that happen to 
+them. ~mtM jlnt split in tM road to praclical applications that was missed! 
+1843(a.)(?L...... ...... conducaed controlled 'boil dry' experiments using palladium rod of varying diameters and 
+cxperi e same accoleration of·the fusion reaction rate into the high-density range when the electrolysis 
+was stopped. ThtJ war another .split in the road that wa.r missed! 
+Figure I suggests that: (1) operating temperatwes in excess ofSOOOC m, required to entec into the 'high 
+density beat• range and (2) the continuom flow ofelectric power is not required to accelerate the reaction rate. 
+1843(a)(2)
+U ...an tile coadldou that ailted wbe.f"7nroc111eed'ldp'·~ beat' be repllcitea, ....... 
+The main thrust should be to~ and construct a new fbsi.on reactor based on a •gas loading' 
+principle rather than 'electrolytic loading'. With ps loading, the system temperature limitation is no longer the 
+bolling temperature ofthe heavy water electrolyte but rather the strength ofthe pressure vessel that contains the 
+fusion reaction. By choosing a spacc-aae alloy with high streng1h at high temperatures. it is possible to create 
+the condition., that exisced when high-density heat was produced in the past. 
+Alao. with the ability to maintain high ~ gas preuures at high temperature, it makes it possible co 
+maintain system energy levels well above those threshold levels apparent from electrolytic experiments that 
+produced fusion beat. 
+The by variables to con1rol are the concentration of deuterium (D/Pd ratio), the deuterium gas pressure 
+and the temperatme. Fortunately, from tbe interpolation and extrapolation of data from other sources, an 
+equilibrium diagram can be produced and is shown as Figure 2. 
+Page3 of7 B-AA-sSCONPIDENTIAL Nov-08

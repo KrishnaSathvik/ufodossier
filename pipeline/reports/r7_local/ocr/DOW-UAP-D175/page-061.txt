@@ -1,0 +1,26 @@
+and in Spherical coordinates: 
+p(r, k).,.. Ae*ikr 
+r 
+Depending on the chosen Fourier convention, one ofthese represents an outward traveling wave 
+(real) and the other an unphysical inward travelling wave (imaginary). 
+Assuming USOs operate on a frequency driven system, an ANSYS Multi physics 1/100th scale ¼ 
+symmetry Acoustical full harmonic analyses was performed to study a spherical object of 10 m 
+in both air and water for a range of frequencies at standard conditions. Provided below are 
+contour plots for the real, imaginary and magnitude components of pressure and plots for 
+pressure as a function of radius in Pa. 
+Table 3. Properties ofWater Used for AN SYS Harmonic Analyses 
+Property Value 
+Water Density 1,000 kg/m3 
+Speed of Sound 1,500 mis 
+Reference Pressure 1 >< 10-e Pa 
+Figure 34 and Figure 35 show the FEA mesh for 25 elements per wavdength and 50 elements 
+per wavelength for a 1,000 Hz analysis. Upon inspection of the maximum pressures shown in 
+Figure 36 and Figure 37, it is apparent the FEA model solution was mesh independent with a 
+pressure of 1,052 Pa for the 25 element per wavelength model and 1, 103 Pa for the 50 element 
+per wavelength model. Generally higher element models for meshes are considered more 
+accurate, but a cost in computational time may be seen in extremely large models. ln the runs 
+performed, the 25 element per wavelength model showed sufficient accuracy and reasonable 
+computation times. As frequency was adjusted higher, the elements per wavelength were 
+adjusted down to limit element numbers. 
+Summary Report on BAASS UAP Analysis Capabilities Page 60 
+November 23, 2010

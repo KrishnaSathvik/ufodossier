@@ -1,0 +1,104 @@
+{
+  "filename": "DOW-UAP-D226.pdf",
+  "generated_at": "2026-12-25T07:16:50.812954+00:00",
+  "page_count": 5,
+  "usable_text_chars": 7923,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 5,
+    "ocr_failed": 0,
+    "ocr_succeeded": 5,
+    "pages_ocrd": 5,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 2198,
+        "printable_ratio": 0.996,
+        "alpha_ratio": 0.728,
+        "word_count": 322,
+        "replacement_char_count": 10,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2327,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 956,
+        "printable_ratio": 0.931,
+        "alpha_ratio": 0.342,
+        "word_count": 90,
+        "replacement_char_count": 72,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1114,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 2358,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.721,
+        "word_count": 379,
+        "replacement_char_count": 6,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2371,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "native_quality": {
+        "page_number": 4,
+        "native_char_count": 1194,
+        "printable_ratio": 0.994,
+        "alpha_ratio": 0.715,
+        "word_count": 175,
+        "replacement_char_count": 8,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1207,
+      "text": ""
+    },
+    {
+      "page_number": 5,
+      "native_quality": {
+        "page_number": 5,
+        "native_char_count": 800,
+        "printable_ratio": 0.991,
+        "alpha_ratio": 0.714,
+        "word_count": 118,
+        "replacement_char_count": 8,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 821,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D226/combined.txt",
+  "production_writes": false
+}

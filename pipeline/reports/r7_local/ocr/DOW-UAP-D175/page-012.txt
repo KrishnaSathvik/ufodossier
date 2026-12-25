@@ -1,0 +1,44 @@
+was contracted to the Defense Intelligence Agency (DIA) in 2008 to investigate and analyze the 
+possibility of a credible threat posed by UAPs. To accomplish this mission, BAASS over the 
+past two years has focused on developing three separate resources, each unique to the study of 
+UAP: 1) to obtain the most comprehensive suite of portable field sensors and personnel 
+available, 2) to build the most all-inclusive database of UAP performance capabilities and 
+behavior in the world and 3) to acquire world class computational methodology for analysis of 
+UAP data. This report touches on all aspects of these resources, but concentrates on the in-house 
+computational capabilities. 
+BAASS acquired the ANSYS Multiphysics Finite Element Analysis (FEA) program, for "a first 
+of a kind" engineering and physics in-house resource devoted to providing a scientifically sound 
+mathematical analysis and modeling of UAP behavior. Thus BAASS has acquired significant 
+computational capability to convert field data into mathematical models and three dimensional 
+simulations. 
+This report provides theory, analytical and numerical solutions for selected UAP and USO 
+incidents through engineering and physics analyses. In particular, we examine a sentinel 
+incident - the "Tic Tac" event - where Fl A-18 aircraft from a United States Carrier Strike Group 
+were vectored to a nearby unidentified contact in November 2004. The white object observed by 
+four F/A-18F aircrew was described as 40 feet in length and shaped and colored like a "Tic Tac" 
+candy. 
+Many analyses of UAP may use analytical or closed form solutions to solve the equations that 
+describe the physics of an event. Where analytical solutions do not exist or the geometry is too 
+complex, ANSYS multiphysics provides a powerful computational platform to solve large 
+problems numerically, while combining and solving many different physical equations. 
+Compressible fluid flow analyses were performed to visualize the steady state pressure, 
+temperature and Mach number contours around two craft shapes. An incompressible fluid flow 
+problem around a solid disc shaped object descending through the air into a body of liquid was 
+investigated to observe the disturbance produced on the surface of the water. A successful 
+analysis of a USO was conducted using a full harmonic acoustics simulation; and computed 
+values showed good agreement with the expected theoretical solutions. An analysis of a 
+spherical UAP radar cross section (RCS) was conducted using a full harmonic electromagnetic 
+simulation. Various other shapes of UAP and USOs may be evaluated by applying boundary 
+conditions and transient physics equations to obtain a better understanding of the capabilities of 
+these objects. 
+BAASS employees and contractors comprise scientists, engineers, analysts, intelligence and 
+investigative professionals with a wide range of technical capabilities and backgrounds. Many of 
+the professional staff members are considered national and international experts in their 
+respective fields. BAASS' personnel have experience in performing work for government 
+agencies such as the Department of Energy and Department of Defense. A broad mandate to 
+research and develop future technology platforms pertaining to advanced propulsion, advanced 
+non- aerodynamic lift capabilities, future material science breakthroughs including 
+nanofabrication, novel power generation and signature reduction technologies, human interaction 
+and effects of advanced technologies including field and radiation biological effects exists in 
+Summary Report on BAASS UAP Analysis Capabilities Page 11 
+November 23, 20 I 0

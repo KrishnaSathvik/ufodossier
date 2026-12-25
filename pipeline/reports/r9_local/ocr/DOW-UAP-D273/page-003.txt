@@ -1,0 +1,66 @@
+06
+E. Longitude: XXX XX XX W 2025-UAP-0006
+
+EMiilccation es Page Determined to be Unclassified
+Reviewed by Director, DRMD
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+
+4. Weather: Date: 09/24/2025
+
+A. Briefed By: PILOT
+
+B. Briefing Utilization: USED
+C. AirTemp: 60F
+
+D. Relative Humidity:
+
+E. Dewpoint: F
+
+F. Water Temp: 52 F
+
+G. Wind Direction: 300
+
+H. Wind Gust:
+
+|. Ceiling Ag! (100s ft):
+
+J, Sky Condition: CAVU
+
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles: 10.0
+M. Altimeter Setting: 30.13
+N. Icing: N
+
+O. Obstruction of Vision:
+
+P. Precipitation:
+
+Q. Extreme WX:
+
+R. Briefing Accuracy: SUBSTANTIALLY CORRECT
+
+5. Damage and Hazard Cost:
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6, Factors:
+6A. ACCEPTED CAUSE FACTORS
+A. HumanFactor - Unknown agency failed to notify controlling agency of UAS operations.
+(1) Analysis: The airspace controlling agency was unaware of a UAS operating in exclusive use
+airspace. Post flight investigation indicated that the range space was not scheduled for UAS operations,
+nor was any attempt made by a UAS operator to contact the airspace controlling agency.
+(a) Act: AE103 - Procedure not followed correctly. UAS agency not following proper airspace
+coordination measures IAW FACSFACVACAPESINST 3120.1M OPS MANUAL.
+(b) Supervisory:
+(1) SV001 - Failure to enforce existing rules. UAS organizations not adhering to standard
+airspace coordination procedures.
+7. Recommendations:
+
+FOR GFFIGHE +5E ONtY-
+This report ts for offctar use UMmy {FOUD), may contain pussy and/or prmieged wlermaton and is not to be released
+to any other activity ar organization. or used for any purpose cther than safely. without the written permission of
+Commander, Naval Safety Cenier
+
+SS

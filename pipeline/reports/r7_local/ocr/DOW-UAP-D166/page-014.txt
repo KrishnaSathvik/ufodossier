@@ -1,0 +1,26 @@
+Mutual UFO Network 
+j 
+:... 
+~ 
+Control 
+MUFON Advanced Technology Establishment 
+Fort Collins, Colorado 
+ABSTRACT 
+Tmditiono.l aircraft controls have been perfected over the long history of powered flight. 
+evolving from mechanical hydraulic controls to fly-by-wire computer controls. Today's most 
+sophisticated commercial and military aircraft are almost exclusively fly-by-wire systems with 
+some allowing for manual override. 
+Aerospace vehicles of the next century will use breakthrough propulsion and lift technologies 
+that will require equally innovative vehicle control systems. For example, if a lift vehicle is 
+designed t.o nullify or counteract gravity, traditional aircraft controls that render proper pitch, 
+yaw and roll could be replaced by non-airfoil manipulation technologies that maneuver the: 
+vehicle using the lift/propulsion fieJd itself 
+Technical Approaches and Concepts 
+The design of a control system for an advanced aerospace vehicle is directly dependent on the 
+propulsion and lift method used. Electro-magnetic induced superconductor lift/propulsion could 
+be controlled, for example, by modulating the currcnt in the superconductor through a 
+combination of: 
+o Phase shift modulation (PSM) 
+o Pulse width modulation (PWM) 
+o Frequency modulation (FM) 
+Page 1of3 8AA5S CONRDENTIAl No,

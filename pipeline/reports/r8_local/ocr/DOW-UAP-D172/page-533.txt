@@ -1,0 +1,41 @@
+ferret, input "yes: human: slight sunburn on witnesses' face immediately after observing the object. 
+Animal: hair fell off the tail of pet ferret immediately after observing the object." 
+KEYWORDS: Yes, Human, Animal, Insect, Plant, Fatigue, Sleep Disorder, Headache, Ache, Tingling, 
+Hyperventilation, Sunburn, Burn, Nosebleed, 
+Column BN Pathological effects Data Type: Text 
+This field describes any pathological effects to people or animals associated with object sightings. 
+Pathological effects are defined as anything that is extreme or abnormal to health or is indicative of 
+disease. Input in this field should always be preceded by "yes:", followed by "human:" or "animal:", 
+followed by the descriptive information. If the sighting was not associated with any pathological effects, 
+or if it was not reported whether any pathological effects occurred, leave the field blank. Examples of 
+pathological effects include hair loss, extreme sunburn or burns, bumps or lumps, severe or recurring 
+nosebleeds, diseases, animal mutilations, etc. 
+KEYWORDS: Yes, Human, Animale, Disease, Nosebleed, Lump{s), Rash, Scar, Hair Loss, 
+Column BO Animal Reactions Data Type: Text 
+This field describes any observed changes in animal or insect behavior, associated with object sightings. 
+This includes abnormal behavior or sounds, running or stampeding, cowering or quivering, etc. Input in 
+this field should always be preceded by "yes:", followed by the information. If the sighting was not 
+associated with any animal reactions, or if it was not reported whether any animal reactions occurred, 
+leave the field blank. 
+KEYWORDS: Yes, (sounds), Stampede, Hide, Shake, Scatter 
+SCREEN 9 HUMAN INTERACTION LAYER 
+Column BP Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column BQ WHERE? location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column BR Consciousness effects Data Type: Text 
+This field describes the conscious or subconscious experiences of the witness{es) before, during, or after 
+the sighting. This includes feelings of being watched, time or memory loss (with time period defined), 
+etc. Input in this field should always be preceded by "yes:", followed by the information. If the sighting 
+was not associated with any consciousness effects, or if it was not reported whether any consciousness 
+effects existed, leave the field blank. 
+KEYWORDS: Yes, Time Loss, Memory Loss, Spatial Alteration, Temporal Alteration 
+Column BS Cultural effects Data Type: Text 
+This field describes the cultural relationship of a witness or amongst witnesses. If there is no noted 
+cultural information, leave the field blank. This field describes the witnesses(es) heritage or culture if it 
+is perceived to impact their perception of the sighting. This may include the witness(es)' education 
+level. 
+Column BT lifeforms Data Type: Text 
+This field describes any lifeforms or entities observed in association with a sighting. Report the number 
+of lifeforms and all amplifying information including descriptions of size, shape, color, etc. Input in this 
+Appendix 3

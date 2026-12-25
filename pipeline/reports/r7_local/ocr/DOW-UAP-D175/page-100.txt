@@ -1,0 +1,20 @@
+range and an engagement capability enabling employment of complex tactics against multiple 
+targets across multiple domains. This research intends to provide innovative approaches and 
+concepts for aircraft, propulsion, and flight technologies that demonstrate significant advances in 
+performance and capabilities beyond those in operation today. 
+This report outlined software, equipment and database descriptions along with select theory, 
+analytical and numerical solutions for UAP incidents through engineering and physics analyses. 
+Many analyses of UAP may use analytical or closed form solutions to solve the equations that 
+describe the physics of an event. Where analytical solutions do not exist or the geometry is too 
+complex, BAASS incorporates ANSYS Multiphysics to provide a powerful computational 
+platform to solve large problems numerically, while combining and solving many different 
+physical equations. The combination of computational software with field measurement 
+equipment and historical databases of UAP events allows BAASS to utilize state of the art 
+engineering techniques and tools to assess the operational capabilities of UAP and USOs. A 
+greater understanding of these objects will allow for an accurate threat assessment, as well as 
+provide the physics behind the incredible performance attributes that some have displayed. 
+BAASS' acquired knowledge and capabilities are leading the way to quantum leaps in 
+technology for travel in the atmosphere, space and under water, along with advances in 
+armament and defense systems. 
+Summary Report on BAASS UAP Analysis Capabilities Page 99 
+November 23, 2010

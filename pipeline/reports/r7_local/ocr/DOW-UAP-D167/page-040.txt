@@ -1,0 +1,27 @@
+• 
+Screen 9: "Layer V: Psychic effects" and "Layer VI: Cultural effects" 
+I. Catalog entry (case) number 
+2. Location (repeated from Screen 1) 
+3. Psychic effects: reports ofout-of-body experiences, associated 
+poltergeist orother phenomena before or after the sighting 
+4. Cultural effects, including religious, social or media reactions 
+Screen 10: Hyperlinks 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen l} 
+3. Web links to specific catalogues, documents, experts or special databases about the 
+case such as photographs, videos or special websites 
+4. Final comments on documentation 
+An example ofthe proposed format is given in the Exhibit below, with the first two pages 
+from the NIDS catalogue. 
+Conclusion 
+The requirements of a searchable, portable, easily-accessible series ofdatabases capturing all 
+six layers of information about unexplained aerial phenomena can be satisfied with a 
+comprehensive data structure using nothing more complex than Microsoft Excel. The 
+proposed 10-page structure, which can be started with a single page and expanded later as 
+information is reviewed or becomes available, has already been tested on several catalogues 
+in prototype form It will support data sorting and the production ofgraphs, mathematical or 
+statistical functions, and export to more special.iz,ed studies without requiring either new 
+training ofoperators or new programming. 
+The resulting files, in most cases, will be small enough to be transferred via e-mail 
+attachments. They will fit on most electronic media and even on portable devices. 
+IAAP Person 5 1 AppendixC page 5

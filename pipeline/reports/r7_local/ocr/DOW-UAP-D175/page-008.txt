@@ -1,0 +1,48 @@
+Figure 77. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 500 mph 
+with Mixed Inlet and Subsonic Outlet ...................................................................... 122 
+Figure 78. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 500 mph 
+Figure 79. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 500 mph 
+Figure 80. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 900 mph 
+Figure 81 . Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 900 mph 
+Figure 82. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 900 mph 
+Figure 83. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 1100 mph 
+Figure 84. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 1100 mph 
+Figure 85. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 1100 mph 
+Figure 86. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 1300 mph 
+Figure 87. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 1300 mph 
+Figure 88. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 1300 mph 
+Figure 89. Cylinder Pressure at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 90. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 91. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 92. Cylinder Pressure at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 93. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 94. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 95. Cyljnder Pressure at 1/6 Scale, Arr Temperature 223K and 300 mph 
+Figure 96. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 300 mph 
+Figure 97. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 300 mph 
+Figure 98. Cylinder Pressure at 1/6 Scale, Air Temperature 223K and 400 mph 
+Figure 99. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 400 mph 
+with Mixed Inlet and Subsonic Outlet ...................................................................... 122 
+with Mixed Inlet and Subsonic Outlet ........................................................... ........... 123 
+with Supersonic Inlet and Supersonic Outlet.. .......................................................... 123 
+with Supersonic Inlet and Supersonic Outlet ............................................................ 124 
+with Supersonic Inlet and Supersonic Outlet ............................................................ 124 
+with Supersonic Inlet and Supersonic Outlet.. .......................................................... 125 
+with Supersonjc Inlet and Supersonic Outlet ............................................................ 125 
+with Supersonic Inlet and Supersonic Outlet.. .......................................................... 126 
+with Supersonic Inlet and Supersonic Outlet.. .................................................. .. ...... 126 
+with Supersonic Inlet and Supersonic Outlet.. .................................................. ........ 127 
+with Supersonic Inlet and Supersonic Outlet.. .......................................................... 127 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 128 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 128 
+with Subsonic Inlet and Subsonic Outlet.. ............. ..... .............................................. 129 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 129 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 130 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 130 
+with Subsonic Inlet and Subsonic Outlet.. .................................................. .............. 131 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 131 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 132 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 132 
+with Subsonic Inlet and Subsonjc Outlet.. ................................................................ 133 
+Summary Report on BAASS UAP Analysis Capabilities Page 7 
+November 23, 2010

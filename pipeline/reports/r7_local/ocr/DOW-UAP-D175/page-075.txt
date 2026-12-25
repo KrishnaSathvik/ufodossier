@@ -1,0 +1,4 @@
+Figure 47. Steady State Imaginary Component of Pressure (Pa) as a Function of Radial Distance (m) Plot for 5,000 Hz with 25 Elements per 
+Wavelength in Water 
+Summar: Report on BAASS l AP Anal~sis Capabilities Page 74 
+November 23. 2010

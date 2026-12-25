@@ -1,0 +1,32 @@
+Record below the number of seeds that germinate daily: 
+Day Sweet Corn Lima bean Sugar Snap Pea Garden Bean 
+Location 1 Location 2 Location 1 Location 2 Location 1 Location 2 Location 1 Location 2 
+1-AM 
+1-PM 
+2-AM 
+2-PM 
+3-AM 
+3-PM 
+4-AM 
+4-PM 
+5-AM 
+5-PM 
+6-AM 
+6-PM 
+7-AM 
+7-PM 
+8-AM 
+8-PM 
+9-AM 
+9-PM 
+10-AM 
+10-PM 
+11-AM 
+11-PM 
+12-AM 
+12-PM 
+13-AM 
+13-PM 
+14-AM 
+14-PM 
+112

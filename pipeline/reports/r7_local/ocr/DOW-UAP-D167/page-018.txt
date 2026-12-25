@@ -1,0 +1,26 @@
+researchers have rarely applied it in support of their work. (A notable exception is the "quality 
+index" proposed by Spanish researchersl1843(a)(2) !and 1843 but it may be too detailed • (a)(2) 
+for practical use on large databases.) 
+The system needs to be simple enough to be applied quickly, and with enough mnemonic value to 
+insure it does not require constant reference to a thick codebook. 
+In our own work we now use a simple, three-digit code to indicate the weight of a UFO report. 
+Each of the three digits has a value from zero to four, as follows: 
+The first digit, "S" indicates the reliability of the source: 
+0 is used for an unknown source, or an unreliable source 
+1 is for a report attributed to a source of unknown reliability 
+2 is from a credible source, second hand 
+3 is from a credible source, first hand 
+4 is a firsthand personal interview with the witness, by a source of proven reliability 
+The second digit, "V" indicates whether or not a site visit took place: 
+0 is used when there was no site visit, or the answer is unknown 
+1 indicates a visit by a casual person unfamiliar with such phenomena 
+2 flags a site visit by a personal familiar with the range of phenomena 
+3 is a site visit by a reliable investigator with some experience 
+4 indicates a site visit by a skilled analyst 
+The third digit, "P" indicates the probability of natural explanations: 
+0 is used when the data is consistent with one or more natural causes 
+1 means that a natural explanation onlly requires slight alteration of the data 
+2 means that a natural explanation would demand gross alteration of one parameter 
+3 means that a natural explanation demands gross alteration of several parameters 
+4 means that no natural explanation is possible, given the evidence 
+IAAP Person 5 Appendix A page 7

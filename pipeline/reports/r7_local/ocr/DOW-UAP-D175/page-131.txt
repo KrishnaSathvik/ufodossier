@@ -1,0 +1,6 @@
+Figure 93. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 200 mph with Subsonic Inlet 
+and Subsonic Outlet 
+Figure 94. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 200 mph with Subsonic Inlet 
+and Subsonic Outlet 
+Summary Report on HAASS llAP Analysis Capabilities Page 130 
+November 23. 20 10

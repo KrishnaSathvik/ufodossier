@@ -1,0 +1,29 @@
+4.1.3 Numerical Analysis ofCompressible Flow 
+Compressible fluid flow analyses were performed to visualize the steady state pressure, 
+temperature and Mach number contours around two craft shapes ("Tic Tac" and right circular 
+cylinder). The use of compressible fluid fl ow and modeling of air as an ideal gas assumed the 
+aerodynamics over the craft were not being controlled or modified through other means. 
+Steady state solutions for pressure, temperature and Mach number contours around both a 
+"Tic Tac" shape and .a right circular cylinder were obtained under subsonic, supersonic and 
+mixed conditions. The CFX module was capable of solving the three dimensional unsteady 
+Navier- Stokes equations in their conservation form as shown below in Cartesian coordinates in 
+the x, y and z directions numerically. For the steady state solutions, the transient terms were 
+unchanging and fall out ofthe equations below. 
+Momentum: 
+f)w 8w 8w 8w) fJp ( fflw fflw fflw) 
+p ( 8t, + u {)x + v f)y + w f}z f}z + µ lJx2 + l)y2 + 8z2 + P9: . 
+Continuity: 
+Energy: 
+where: 
+A - Area (m2) 
+g - gravitational acceleration (9.8 m/s2) 
+gx - x directional component ofgravitational acceleration 
+gy - y directional component ofgravitational acceleration 
+gz - z directional component of gravitational acceleration 
+e - specific internal energy (J/kg) 
+p - density of the fluid (kg/m3) 
+µ - dynamic viscosity of the fluid (Pa ·s) 
+p - pressure (Pa) 
+t - time (sec) 
+Summary Report on BAASS UAP Analysis Capabilities Page 39 
+November 23, 2010

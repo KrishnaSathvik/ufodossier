@@ -1,0 +1,40 @@
+-—Fhis information is-proprictan-and-cannotb edissc limtcd or used
+
+Data Warehouse Records
+
+Anomaly (AN)
+6.7%
+
+Close Encounter
+(CE)
+30.4%
+
+Maneuver (MA)
+15.3%
+
+Figure 15. Data Warehouse Records |,» fategories aoe 1843(a)(2)
+
+e Approximately 1.9% of cases were reported by military personnel
+
+e Approximately 0.6% of cases were reported by police officers
+
+e Approximately 0.3% of cases were reported by pilots
+
+e Approximately 0.8% of cases reported physical traces
+
+*® Approximately 0.5% of cases reported physiological reactions by
+witnesses
+
+e Approximately 2.1% of cases reported entities or lifeforms
+
+e Approximately 0.6% of cases reported sightings with correlated radar
+data
+
+e Approximately 0.6% of cases reported electro-magnetic effects
+
+9. Data Warehouse Databases. The BAASS Data Warehouse currently consists of
+the following nine databases:
+
+a. NIDS Database
+
+Page 230

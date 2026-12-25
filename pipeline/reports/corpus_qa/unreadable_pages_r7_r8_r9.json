@@ -1,0 +1,563 @@
+{
+  "generated_at": "2026-12-25T08:31:40.574598+00:00",
+  "note": "Pages that failed both OCR tries. No case or quote is taken from them. pages_with_writing were sorted by eye from thumbnails and need a person to read them; other_pages look like backs, stamps, routing slips, photos, drawings, charts or blanks.",
+  "pages_with_writing": 48,
+  "other_pages": 150,
+  "documents": [
+    {
+      "release": 7,
+      "document": "DOW-UAP-D158",
+      "title": "DOW-UAP-D158, Flying Object Report, Canada, 1953",
+      "pages_in_document": 4,
+      "pages_with_writing": [
+        3,
+        4
+      ],
+      "other_pages": [
+        2
+      ]
+    },
+    {
+      "release": 7,
+      "document": "DOW-UAP-D164",
+      "title": "DOW-UAP-D164, Flying Object Report, Indiana, 1953",
+      "pages_in_document": 6,
+      "pages_with_writing": [],
+      "other_pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "release": 7,
+      "document": "DOW-UAP-D178",
+      "title": "DOW-UAP-D178, Unresolved UAP Report, Catalina Island, 1953",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        2
+      ]
+    },
+    {
+      "release": 7,
+      "document": "DOW-UAP-D180",
+      "title": "DOW-UAP-D180, Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954",
+      "pages_in_document": 298,
+      "pages_with_writing": [
+        18,
+        42,
+        43
+      ],
+      "other_pages": [
+        182,
+        283,
+        297
+      ]
+    },
+    {
+      "release": 7,
+      "document": "FBI-UAP-D043",
+      "title": "FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026",
+      "pages_in_document": 11,
+      "pages_with_writing": [],
+      "other_pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "release": 7,
+      "document": "USG-UAP-D002",
+      "title": "USG-UAP-D002, Interagency Correspondence Concerning Space Fragments, 1962-1964",
+      "pages_in_document": 72,
+      "pages_with_writing": [
+        33,
+        39
+      ],
+      "other_pages": []
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D172",
+      "title": "DOW-UAP-D172, BAASS Ten-Month Report, July 2009",
+      "pages_in_document": 538,
+      "pages_with_writing": [],
+      "other_pages": [
+        1,
+        2,
+        4,
+        6,
+        502,
+        536,
+        537,
+        538
+      ]
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D197",
+      "title": "DOW-UAP-D197, Air Intelligence Information Report, Michigan, 1957",
+      "pages_in_document": 7,
+      "pages_with_writing": [],
+      "other_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D203",
+      "title": "DOW-UAP-D203, Air Intelligence Information Report, California, 1957",
+      "pages_in_document": 10,
+      "pages_with_writing": [],
+      "other_pages": [
+        8,
+        10
+      ]
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D206",
+      "title": "DOW-UAP-D206, Unresolved UAP Report, California, 1953",
+      "pages_in_document": 15,
+      "pages_with_writing": [],
+      "other_pages": [
+        15
+      ]
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D207",
+      "title": "DOW-UAP-D207, Unresolved UAP Report, California, 1956",
+      "pages_in_document": 5,
+      "pages_with_writing": [
+        2,
+        3,
+        5
+      ],
+      "other_pages": []
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D208",
+      "title": "DOW-UAP-D208, Unresolved UAP Report, California, 1965",
+      "pages_in_document": 14,
+      "pages_with_writing": [],
+      "other_pages": [
+        14
+      ]
+    },
+    {
+      "release": 8,
+      "document": "DOW-UAP-D212",
+      "title": "DOW-UAP-D212, Unresolved UAP Report, California, 1966",
+      "pages_in_document": 34,
+      "pages_with_writing": [],
+      "other_pages": [
+        20
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D214",
+      "title": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952",
+      "pages_in_document": 325,
+      "pages_with_writing": [
+        3
+      ],
+      "other_pages": [
+        4,
+        6,
+        8,
+        10,
+        14,
+        18,
+        20,
+        37,
+        39,
+        41,
+        43,
+        45,
+        78,
+        89,
+        96,
+        98,
+        102,
+        120,
+        122,
+        124,
+        126,
+        131,
+        133,
+        144,
+        146,
+        149,
+        151,
+        190,
+        193,
+        197,
+        199,
+        204,
+        217,
+        219,
+        221,
+        223,
+        225,
+        227,
+        232,
+        236,
+        238,
+        240,
+        242,
+        244,
+        246,
+        248,
+        252,
+        254,
+        256,
+        277,
+        292,
+        296,
+        304,
+        306
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D227",
+      "title": "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952",
+      "pages_in_document": 19,
+      "pages_with_writing": [],
+      "other_pages": [
+        11
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D229",
+      "title": "DOW-UAP-D229, Flying Object Report, Virginia, 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D230",
+      "title": "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D231",
+      "title": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D232",
+      "title": "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 9,
+      "pages_with_writing": [],
+      "other_pages": [
+        2,
+        9
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D233",
+      "title": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D234",
+      "title": "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D235",
+      "title": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D236",
+      "title": "DOW-UAP-D236, Flying Object Report, Virginia, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D237",
+      "title": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D238",
+      "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D239",
+      "title": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D240",
+      "title": "DOW-UAP-D240, Flying Object Report, Maryland, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D241",
+      "title": "DOW-UAP-D241, Flying Object Report, Maryland, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D242",
+      "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D244",
+      "title": "DOW-UAP-D244, Flying Object Report, Virginia, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D245",
+      "title": "DOW-UAP-D245, Flying Object Report, Maryland, 1952",
+      "pages_in_document": 4,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D248",
+      "title": "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952",
+      "pages_in_document": 5,
+      "pages_with_writing": [],
+      "other_pages": [
+        3,
+        5
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D250",
+      "title": "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952",
+      "pages_in_document": 19,
+      "pages_with_writing": [],
+      "other_pages": [
+        4
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D252",
+      "title": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952",
+      "pages_in_document": 2,
+      "pages_with_writing": [
+        2
+      ],
+      "other_pages": []
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D260",
+      "title": "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952",
+      "pages_in_document": 6,
+      "pages_with_writing": [
+        4
+      ],
+      "other_pages": []
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D262",
+      "title": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952",
+      "pages_in_document": 2,
+      "pages_with_writing": [
+        2
+      ],
+      "other_pages": []
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D265",
+      "title": "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952",
+      "pages_in_document": 228,
+      "pages_with_writing": [
+        89,
+        109,
+        154,
+        183,
+        185,
+        186,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "other_pages": [
+        3,
+        5,
+        21,
+        22,
+        65,
+        78,
+        119,
+        168,
+        178,
+        180
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D266",
+      "title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
+      "pages_in_document": 182,
+      "pages_with_writing": [
+        25,
+        26,
+        71,
+        95
+      ],
+      "other_pages": [
+        28,
+        40
+      ]
+    },
+    {
+      "release": 9,
+      "document": "DOW-UAP-D277",
+      "title": "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952",
+      "pages_in_document": 407,
+      "pages_with_writing": [
+        41,
+        67,
+        69,
+        70,
+        87,
+        89,
+        137,
+        138,
+        143,
+        155,
+        171,
+        194,
+        196,
+        197,
+        221,
+        294,
+        296,
+        320
+      ],
+      "other_pages": [
+        4,
+        5,
+        6,
+        27,
+        33,
+        46,
+        52,
+        92,
+        98,
+        106,
+        115,
+        122,
+        129,
+        130,
+        140,
+        146,
+        162,
+        168,
+        175,
+        202,
+        203,
+        204,
+        218,
+        220,
+        225,
+        229,
+        235,
+        237,
+        281,
+        334,
+        398
+      ]
+    }
+  ]
+}

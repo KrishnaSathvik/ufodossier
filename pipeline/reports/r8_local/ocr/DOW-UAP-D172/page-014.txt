@@ -1,0 +1,28 @@
+This infermatien is pmprilitary and eairnet be ElissemiAa�e!I er tisee 
+without prfor 11Tit:tc» consent from tbe Openuing Mao ager oC BA ASS:f!) 
+BAASS DIVISIONS AND ORGANIZATIONAL SUMMARY 
+This aggressive pace of hiring has resulted in a fully staffed organization 
+capable of researching advanced aerospace technologies in the United States and 
+in some foreign countries. 
+BAASS (see organization chart Appendix 1) is organized into several 
+separate divisions each with its own specific tasking. They are: Analysis Division, 
+Translation Division, Security Division, Scientific Research Division and Special 
+Investigative Division (SID). 
+Analysis Division it
+A project of central importance for BAASS operations is the creation of a 
+data warehouse eventually involving up to a dozen separate data streams, all of 
+which have to be closely scrutinized and formatted into the BAASS "Capella" 
+format (see section 2C7 for a more complete description of the Capella database 
+structure). The BAASS analysis division has two main assignments: (a) the close 
+scrutiny of all data that need to be imported into the BAASS database and the 
+actual accomplishment of that importation, categorization and reformatting task 
+and (b) to analyze the content of thousands of files concerning the performance 
+of advanced aerospace vehicles that have been recently made available on the 
+Internet by the governments of the United Kingdom, Canada, France, Denmark, 
+Brazil and others. The BAASS analysts carefully analyze and categorize the reports 
+and then transfer the reports into database "Capella" format. For a full 
+description of this activity, see section 2C7. 
+Scientific Research Division 
+BAASS has PhD scientific talent from both the biological and physics/ 
+engineering disciplines. 
+Page 8

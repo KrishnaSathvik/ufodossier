@@ -1,0 +1,54 @@
+2025-UAP-0005 05
+Page Deterinined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+H. Hazard Time, Local: 1247
+|. Time Zone: R
+J. Condition: DAY
+
+2. Data:
+A. Reporting Activity; STRIKE FIGHTER SQUADRON 11 - VFA-11 N0O9560
+B. Aircraft or UAV:
+B1.
+(1) Aircraft: FfA-18F
+(2} BUNO: 166634
+(3) Reporting Custodian: NO9560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(4} Controlling Custodian: COMNAVAIRLANT (CNAL)
+(5) Departure Location:
+(6) Destination:
+(7} # Aircrew: 2
+(8) # Injured Aircrew: 0
+(9) # Passengers: 0
+(10) # Injured Passengers: 0
+(11) TMR: 1A6
+(12) VMC/IMC N
+B2.
+(13) Aircraft: F/A-18F
+(14) BUNO: 166624
+(15) Reporting Custodian: NO9560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(16) Controlling Custodian: COMNAVAIRLANT (CNAL)
+(17) Departure Location:
+(18) Destination:
+(19) # Aircrew: 2
+(20) # Injured Aircrew: 0
+(21) # Passengers: 0
+(22) # Injured Passengers: 0
+(23) TMR: 1A6
+(24) VMC/IMC N
+
+3. Environment:
+A. Hazard Location Description: ATLANTIC OCEAN (GENERAL) W72 1C CO-USE
+B. Hazard Country: UNITED STATES
+
+C. Hazard State: VIRGINIA
+. Latitude: 36 2222 N
+E. Longitude: 07401 36 W
+
+Oo
+
+This report is foxmticratose- ety (FOHOt-may contain preecy-endor prredteyed mforrator and is not to be released
+to any other activity of orgarilzation, or used for any purpose other than safety, without the written permission of
+Commander. Naval Safety Center

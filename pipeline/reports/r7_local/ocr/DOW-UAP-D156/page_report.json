@@ -1,0 +1,104 @@
+{
+  "filename": "DOW-UAP-D156.pdf",
+  "generated_at": "2026-12-25T07:15:09.483771+00:00",
+  "page_count": 5,
+  "usable_text_chars": 10411,
+  "stats": {
+    "native_good": 1,
+    "native_thin": 2,
+    "needs_ocr": 2,
+    "ocr_failed": 0,
+    "ocr_succeeded": 2,
+    "pages_ocrd": 2,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 2262,
+        "printable_ratio": 0.994,
+        "alpha_ratio": 0.623,
+        "word_count": 309,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.12, clean=0.58))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2056,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 3191,
+        "printable_ratio": 0.999,
+        "alpha_ratio": 0.7,
+        "word_count": 488,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "thin but printable native text (caption/short page)"
+      },
+      "final_category": "native_thin",
+      "text_method": "native",
+      "char_count": 3191,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 2358,
+        "printable_ratio": 0.995,
+        "alpha_ratio": 0.657,
+        "word_count": 333,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "thin but printable native text (caption/short page)"
+      },
+      "final_category": "native_thin",
+      "text_method": "native",
+      "char_count": 2358,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "native_quality": {
+        "page_number": 4,
+        "native_char_count": 1420,
+        "printable_ratio": 0.999,
+        "alpha_ratio": 0.723,
+        "word_count": 222,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "sufficient clean native text"
+      },
+      "final_category": "native_good",
+      "text_method": "native",
+      "char_count": 1420,
+      "text": ""
+    },
+    {
+      "page_number": 5,
+      "native_quality": {
+        "page_number": 5,
+        "native_char_count": 1621,
+        "printable_ratio": 0.997,
+        "alpha_ratio": 0.547,
+        "word_count": 234,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.53, clean=0.46))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1303,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D156/combined.txt",
+  "production_writes": false
+}

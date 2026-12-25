@@ -1,0 +1,35 @@
+Screen 2: "Witnesses and references" 
+I. Catalog entry (case) number 
+2. Location (repeated from Screen I) 
+3. Witness(es) 
+4. Primary source 
+5. Secondary reference 
+Screen 3: "Quality control" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen 1) 
+3. Regional code (three letters, such as NAM for N.America, WEU for Western Europe) 
+4. Country code (three letters, such as USA for the U.S., ITA for Italy) 
+5. Julian date 
+6. Time zone (-12 to +12, with Ofor Greenwich, positive towards the West) 
+7. Local time in decimal hours (10.50 means lOh 30m) 
+8. Universa! time in decimal hours 
+9. Degrees oflongitude 
+10. Minutes oflongitude 
+11 . Longitude East or West (E or W)? 
+12. Degrees oflatitude 
+13. Minutes oflatitude 
+14. Latitude North or South (Nor S)? 
+15. Date-time accuracy: Y or N depending on the knowledge ofthe year, 
+month, date and hour 
+16. Location accuracy (radius in kilometers) 
+17. Reliability indicator (SVP) as defined in Appendix A 
+Screen 4: "Layer I: Physics" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen l) 
+3. Weather (clear, cloudy, overcast, rain, fog, stonn, thunder) 
+4. Terrain (country, urban, forest, mountain, ocean, desert etc.) 
+5. Apparent nature ofthe object (metallic, light only, fuzzy, sharp etc) 
+6. Shape 
+7. Estimated size in meters 
+8. Presence ofsound (whirring, buzzing, melodious, whistling etc) 
+IAAP Person 5 I Appendix c page 3

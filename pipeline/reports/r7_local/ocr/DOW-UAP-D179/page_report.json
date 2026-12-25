@@ -1,0 +1,53 @@
+{
+  "filename": "DOW-UAP-D179.pdf",
+  "generated_at": "2026-12-25T07:17:36.099313+00:00",
+  "page_count": 2,
+  "usable_text_chars": 2711,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 1,
+    "needs_ocr": 1,
+    "ocr_failed": 0,
+    "ocr_succeeded": 1,
+    "pages_ocrd": 1,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 35,
+        "printable_ratio": 1.0,
+        "alpha_ratio": 0.371,
+        "word_count": 2,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (below native usability thresholds)"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 36,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 2643,
+        "printable_ratio": 0.998,
+        "alpha_ratio": 0.69,
+        "word_count": 378,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "thin but printable native text (caption/short page)"
+      },
+      "final_category": "native_thin",
+      "text_method": "native",
+      "char_count": 2643,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D179/combined.txt",
+  "production_writes": false
+}

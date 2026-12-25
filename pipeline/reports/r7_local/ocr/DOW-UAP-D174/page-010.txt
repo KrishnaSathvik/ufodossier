@@ -1,0 +1,10 @@
+the second large spike was 1232.5, 1235.5 and 1238.5 MHz. The signals fell in the 
+frequency bands of 1164-1215 and 1215-1240 MHz. This space is allocated for Earth 
+exploration-satellite (active), radio location G56, radio navigation-satellite (space-to­
+Earth) (space to space) G132, and space research (active) . Provisions G56 and G132 
+state these frequency spans are primarily for military purposes, but they can be used by 
+other federal agencies in support of science and research" The signals were detectable 
+between 1-2 GHz with both horizontal and vertically polarized antennae. Further 
+measurements and research, particularly into satellite transmitting frequencies and 
+times will be required to identify the origin of these signals. 
+9

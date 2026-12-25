@@ -1,0 +1,87 @@
+{
+  "filename": "CIA-UAP-D028.pdf",
+  "generated_at": "2026-12-25T07:16:54.934747+00:00",
+  "page_count": 4,
+  "usable_text_chars": 3414,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 4,
+    "ocr_failed": 0,
+    "ocr_succeeded": 4,
+    "pages_ocrd": 4,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1872,
+        "printable_ratio": 0.996,
+        "alpha_ratio": 0.777,
+        "word_count": 281,
+        "replacement_char_count": 8,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1838,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 879,
+        "printable_ratio": 0.981,
+        "alpha_ratio": 0.734,
+        "word_count": 118,
+        "replacement_char_count": 30,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 886,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 186,
+        "printable_ratio": 0.925,
+        "alpha_ratio": 0.263,
+        "word_count": 10,
+        "replacement_char_count": 6,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 37,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "native_quality": {
+        "page_number": 4,
+        "native_char_count": 694,
+        "printable_ratio": 0.974,
+        "alpha_ratio": 0.621,
+        "word_count": 62,
+        "replacement_char_count": 32,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 587,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/CIA-UAP-D028/combined.txt",
+  "production_writes": false
+}

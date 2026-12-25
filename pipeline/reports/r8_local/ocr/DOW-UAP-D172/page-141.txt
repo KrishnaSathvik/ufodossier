@@ -1,0 +1,26 @@
+·-n,is iufotnrntion is p1opticUD) and 1.,.aJmot be dissc:i11ina:tcd 01 used 1i
+nitho1:1tpri01 nTilteo eo1iseut front !Ju Open!l:fflgMa-Rage_r efEIA,<\SS®. 
+THE IEC FOR FUSION POWER AND SPIN-OFF APPLICATIONS 
+1843(a)(2) 
+Abstract 
+This report is intended to provide the reader with an overview of the 
+basics, the current experimental status, supporting theory, and potential 
+applications of Inertial Electrostatic Confinement (IEC} fusion. Emphasis is placed 
+on work in these areas at the University of Illinois (UIUC}, although some other 
+materials are brought in. 
+It is shown that the IEC is a unique approach to fusion in that it offers a 
+number of L'spin-"off' applications such as a small neutron source for Neutron 
+Activation Analysis (NM) on the route to fusion power. Regarding fusion power, it 
+is shown that the IEC is one of the few potential approaches that, due to it 
+characteristic non-Maxwellian plasma dominated by beam-like ions, can 
+potentially burn aneutronic fuels like p-8. That ability, combined with its simple la
+mechanical structure and small size make the IEC reactor, if achieved, an ideal 
+fusion power unit. Present experimental devices are 4-5 orders of magnitude 
+below breakeven energy gain for p-B11. However, it is argued that the ability to 
+study the physics in very small volume plasmas makes it possible to rapidly 
+investigate scale-up to a power producing device. As an example, the report 
+concludes with a conceptual experiment proposed for demonstration of 
+breakeven conditions for p-8
+1
+1 using a hydrogen plasma simulation. 
+Page 135

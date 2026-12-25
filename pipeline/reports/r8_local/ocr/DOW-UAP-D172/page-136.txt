@@ -1,0 +1,42 @@
+This information is proprietary: and cannot bedisseminated orused
+
+wt i
+
+fatigue resistance, and could replace high-strength steels in certain load-limited
+structural components in aerospace vehicles where space is limited.
+
+Because they are true glasses, thermoplastic forming near the glass
+transition temperature affords metallic glasses tremendous flexibility in
+processing. For instance, metallic glass components can be formed in a single step
+(e.g. by injection molding) in complex geometries that would be difficult or
+impossible to produce with conventional alloys. In addition, metallic glass foams
+can be made with relative ease, raising the possibility of making structural foams
+with high strength and stiffness. Finally, because they lack a crystalline grain
+structure, metallic glasses can be used to form nanoscale features with high
+fidelity. This may make metallic glasses useful in a variety of micro-
+electromechanical systems (MEMS) applications.
+
+Metallic glasses also have significant limitations for aerospace applications,
+however. Foremost among these is a lack of good glass-forming alloys; in
+particular, there are no good aluminum-rich glass-forming alloys, the known
+titanium-based alloys are either relatively dense (due to high concentrations of
+alloying elements) or contain beryllium, and the known magnesium- and iron-
+based alloys are all quite brittle, with low fracture toughness. Although metallic
+glass matrix composites can have outstanding properties (particularly strength
+and fracture toughness), the number of good composite systems known at
+present is also quite limited.
+
+Therefore, in order for metallic glasses (and their composites) to be of
+broad utility in aerospace structural applications, progress in the following areas
+is required:
+
+1. Development of new lightweight alloys and composite systems,
+preferably by computational and/or combinatorial approaches rather
+than trial and error;
+
+2. Understanding of mechanical behavior, especially
+
+a. The effect of alloy composition and structure on_ plastic
+deformation
+
+Page 130

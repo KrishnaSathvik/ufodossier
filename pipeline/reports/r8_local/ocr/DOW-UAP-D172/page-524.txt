@@ -1,0 +1,58 @@
+1843(a)(2) -
+
+UFOCAT spreadsheet islight green
+MUFON database is TBD
+Colares spreadsheetis very tight purple
+Canada spreadsheet is peach
+UK spreadsheet is baby blue
+BAASS spreadsheet is light purple
+1843(a)(2)
+Screen Format
+Earh GAPELLA spreadsheet is a Microsoft® Excel flat-file: The spreadsheet is formatted in a series of
+“screens.” Each screen isgiesigned to be presented or printed as a set of congruent information based
+n.the| —- pad{—_]six- -Layer Model. All Data Warehouse spreadsheets maintain identical data
+ich represent tha.__ICAPELLA format. Some spreadsheets contain
+
+1843(a)(2)en flavensl screen which displays supplemental information that was contained in the originating
+
+a4:
+
+database, but does not have a corollary data field in the ten screen format. The eleventh screen is used
+so that information from original databases is notlost.
+
+SCREEN I WHEN - WHEREI- WHAT
+
+Column A Line Number Data Type: Number
+Identifies row number starting with column titles. Line numbersdo not correlate with or match
+Catalogue Entry numbers. Column Ais used to quickly sort the spreadsheet back to the original format.
+
+Column Bb Catalogue Entry
+
+Identifies the nace database (e.g. “B’ = BAASS database; ma) 1843(a)(2)
+
+Column C WHEN? Day Data Type: Text
+
+The date, in one ortwo digit number format, the event occurred. No leading zeros are input. If the date
+is not known, the field is left blank. If the event occurred sometime specifically withina known date
+window, but the exact date is unknown, the window is input as a date spread. For example, if an event
+occurred “sometime between the 2™ and the 9,” then “2.9” is input. The decimal point is used to
+allow this field to be sorted chronologically, asifthe dates were numbers in hundredths. If the event is
+recurring or occurred within a specific date range, the original single date the event was reported is
+inputand a comment should be included inthe description that the event isongoing or recurred within
+a specific window.
+
+Column D WHEN? Month Data Type: Text
+
+The month, in one or two digit number format, the event occurred. No leading zeros are input. If the
+month is not known, the field is left blank. if the event occurred sometime specifically within a known
+window, the window is input as a date spread using a decimal point. For example, if an event is
+reported as occurring “during the summer,” then “5.8” is input. ifthe event is recurring, the original
+single month the event was reported is input.
+
+Column E WHEN? Year Data Type: Text
+
+The year, in four digit number format, the event occurred. If the year is not known, the field is left
+blank. If the event occurred sometime specifically within a known window, the window is input as a
+date spread using a decimal point. Only the last two digits of the ending year are input after the decimal
+
+Appendix 3

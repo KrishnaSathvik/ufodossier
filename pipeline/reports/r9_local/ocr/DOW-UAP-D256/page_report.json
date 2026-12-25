@@ -1,0 +1,36 @@
+{
+  "filename": "DOW-UAP-D256.pdf",
+  "generated_at": "2026-12-25T07:17:39.009218+00:00",
+  "page_count": 1,
+  "usable_text_chars": 136,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 1,
+    "ocr_failed": 0,
+    "ocr_succeeded": 1,
+    "pages_ocrd": 1,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 1236,
+        "printable_ratio": 0.963,
+        "alpha_ratio": 0.555,
+        "word_count": 167,
+        "replacement_char_count": 32,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 121,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D256/combined.txt",
+  "production_writes": false
+}

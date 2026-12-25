@@ -1,0 +1,37 @@
+u - x velocity (m/s) 
+v - y velocity (mis) 
+w - z velocity (mis) 
+x - x coordinate 
+y - y coordinate 
+z - z coordinate 
+The following sections provide steady state pressure, temperature and Mach number contours 
+over the "Tic Tac" and right circular cylinder for velocities of 700 mph and 1500 mph with an 
+environmental air temperature of 223 K (-58°F). Attachment II and Attachment ill show 
+contours for subsonic speeds below 700 mph and supersonic increments between 700 mph and 
+1500 mph for the "Tic Tac" and a right circular cylinder respectively. A comparison of the 
+profiles of the "Tic Tac" geometry and that of a right circular cylinder was performed due to 
+other numerous reports of craft with similar capabilities but lacking curvature at the ends ofthe 
+craft. A flat 90° surface moving through the air would be expected to cause greater resistance 
+during flight. 
+Assumptions: 
+1. Elevation of 30,000 ft - It was reported by radar observation the object descended from 
+approximately 60,000 ft to sea level in a matter ofseconds. An average 6s is computed by: 
+S2 - S1 60,000ft - Oft 6 s = = =30,000ft2 2 
+2. Ambient Air Temperature of 223 K (-58F) - An approximate ambient environmental 
+temperature of 223 K was chosen in accordance with an average elevation in the range of 
+30,000 ft (which varies with weather conditions) as a starting point for computational 
+investigations. 
+3. Air Modeled as an Ideal Gas - Air Temperature, pressure and density are all interdependent 
+and are given by the relationship ofthe ideal gas law: 
+pRuTp = --M 
+where: 
+1Ru - Gas Constant (8.3 14472 m3-Pa ·K-1-mor ) 
+M - Molar Mass (g/mol) 
+T - Temperature (K) 
+Since the temperature and density of air decreases with altitude, so does the speed of sound, 
+hence a given true velocity results in a higher Mach number at higher altitudes. The slice used 
+for the contours was taken axially for each geometric configuration. Reports from aircrew on 
+sight indicate the object flew in a horizontal position. A 0° angle of attack was used in all cases 
+to try to replicate observed flight conditions. 
+Summary Report on BAASS UAP Analysis Capabilities Page 40 
+November 23, 2010

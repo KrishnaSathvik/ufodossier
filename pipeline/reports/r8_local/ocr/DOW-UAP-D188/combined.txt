@@ -1,0 +1,375 @@
+--- PAGE 1 ---
+AAP Person |.
+4
+
+UNCLASSIFIED
+
+INFO MEMO
+U-429-09/DWO 30 October 2009
+
+FOR: DIRECTOR, DEFENSE INTELLIGENCE AGENCY
+
+FROM: [1845(ay3) | for Analysis, Defense Intelligence Agency
+
+SUBJECT: (U) Review of Advanced Aerospace Contract Deliverables
+
+(U) This info memo responds to your request for the Defense Warning Office
+(DWO) to review the quality and value of the first-year technical reports delivered
+under the Advanced Aerospace Weapon System Applications contract with
+Bigelow Aerospace Advanced Space Studies (BAASS), LLC. As a reminder, you
+made this request to DWO-3 personnel during a 15 May 2009 meeting with you
+after your meeting with Senator Harry Reid. The goal of the contract is to identify
+key technologies and physics concepts that would support revolutionary aerospace
+vehicle research and development. Contracted studies were designed to provide a
+prioritized list of technologies/concepts that then would drive detailed, focused
+searches into foreign aerospace research and development. Each research report
+(in the areas of lift, propulsion, control, power generation, spatial/temporal
+translation, materials, structural configuration, signature reduction, human
+interface, human effects, and armament) was written by world-class technical
+experts in industry and/or academia.
+
+(U) The table in Enclosure | lists the 26 extensive technical reports delivered to
+DIA in FY 2009. The report titles highlighted in red and green are the ones that
+were reviewed. Eight reviews were performed by other authors listed in the table;
+five were perfermed by outside reviewers, including three research staff members
+at Sandia National Laboratories. The DWO program manager |? Person 1 |
+
+has reviewed all of the papers and concurs with the reviews. As the
+excerpts indicate, all of the reviews were positive, some exceptionally so. Even
+within the limitation of being able to conduct only unclassified research in the first
+contract year, the quality hoped for in the reports was achieved. DWO intends to
+publish them in coming weeks as Defense Intelligence Studies. Some or all of
+these studies may be of interest to Defense Department agencies, national
+laboratories, and/or defense industries focused on blue-force capability
+development, and DWO-3 will ensure that they receive copies.
+
+UNCLASSIFIED
+
+--- PAGE 2 ---
+_____ 
+UNCLASSIFIED 
+(U) Based on draft budget guidance, Congress apparently will fund the contract's 
+option year one at $12 million. In FY 2010, DWO will use the 26 FY 2009 
+technical reports in having BAASS evaluate potential adversary exploitation 
+worldwide, select studies amenable to classified experimental verification by 
+BAASS, and have BAASS conduct new classified and unclassified studies with 
+select academic and industry partners. Deliverables are expected in late summer 
+2010. 
+2 enclosures as stated 
+. . IAAP Person 1 (U) Prepared by:IAAP Person 1 pefense Warnmg Office _a _ 
+2 
+UNCLASSIFIED
+
+--- PAGE 3 ---
+UNCLASSIFIED 
+(U) FY 2009 Technical Reports 
+UNCLASSIFIED 
+Title Author 
+MP Person 70 Inertial Electrostatic Confinement Fusion 
+Pulse-Power-Based Weaponry MP Person 6 
+Space-Time Modifications for Spaceflight Applications MP Person 57 
+MP Person 65 Novel MEMS-Based Biosensors 
+MP Person 68 Theory and Experiments of Invisibility CloakinJ:?; 
+MP Person 58 Wormholes in Space Time 
+MP Person 77 Gravity Wave Communication 
+Superconductors in Gravity Research MP Person 75 
+Antigravity for Aerospace Applications MP Person 58 
+Field Effects on Biological Tissues MP Person 81 
+MP Person 69 Positron Aerospace Propulsion 
+Vacuum Energy Applications MP Person 58 
+MP Person 80 Improved Statistical Approach to Drake Equation 
+Maverick vs. Corporate Research Cultures MP Person 75 
+Bioscnsors and BioMEMS MP Person 65 
+Affiliation 
+U Illinois 
+Northrup 
+Earth Tech 
+Arizona St U 
+U St. Andrews 
+Earth Tech 
+Gravwave 
+Earth Tech 
+Wayne State 
+Positronics 
+Earth Tech 
+Acad Astra 
+Arizona St U 
+MP Person 78 Metamaterials for Aerospace Applications 
+Warp Drives MP Person 7 4 
+MP Person 73 Controlling Devices Without Limb-Operated Interfaces 
+MP Person 66 Materials for Advanced Aerospace Platforms 
+MP Person 63Metal!ic Glasses 
+MP Person 90 Programmable Matter 
+MP Person 71Metallic Spintronics 
+High-Energy Laser Weapons MP Person 79 
+MP Person 76 Quantum Entanglement Communications 
+MP Person 67 Space Access: Where Been, Where Go 
+Advanced Nuclear Propulsion for Deep Space MP Person 72 
+U Texas 
+Wayne State 
+Ohio State U 
+Johns Hopkins U 
+Prog Matter 
+U Texas 
+Priv Consultant 
+Washington 
+Hypertech 
+Nevada 
+Red - Independent review. 
+Green - Sandia National Laboratories review. 
+3 
+UN CLASSIFIED
+
+--- PAGE 4 ---
+UNCLASSIFIED
+
+(U) Excerpts From Reviews
+
+(U) All of the following review information and comments are UNCLASSIFIED.
+
+fa Person 8 for Acrospace Applications in 2050
+AAP Person 58
+
+EarthTech International, Inc.
+
+AAP Person . ; . : 5
+58 | has provided an excellent overview of conventional approaches to
+
+gravity manipulation within the confines of Newtonian, relativistic and quantum
+physics. With his typical lucid style, he takes the time to add useful explanatory
+notes which are especially enlightening for those for whom Relativity is not their
+Jirst language. In addition, his extensive technical appendix concerning such
+exotica as squeezed vacuum states, zero-point fluctuations and negative energy is
+of great benefit.
+
+-fAP i s | Consulting Services
+
+Technological Approaches to Controlling External Devices in the Absence of
+Limb Operated Interfaces
+AAP Person 73
+
+Wayne State University School of Medicine
+
+The paper by AAP Persenr 7s looks at the present and future prospects for the
+
+human thought control of robotics and machines by way of high technology neural
+interfaces. The ultimate aim of such research is to altow an individual to control
+the function of a prosthetic or robot as an extension of his own body and mind or
+to exercise thought-based control over a mechanized environment. We find from
+
+_ Pee | [urrent review that the state of the art is still quite far away from
+achieving such control but strong efforts are being made on a number of
+
+approaches.
+
+_JAAP Person 65
+
+erconductors in Gravity Research
+
+AAP Person |
+
+Because of the author’s involvement and activity in the field, it seems natural that
+he chose to write on this subject, and he is able to demonstrate not only a solid
+
+4
+UNCLASSIFIED
+
+--- PAGE 5 ---
+AAP Person
+75
+
+UNCLASSIFIED
+
+understanding of the research area, but is also able to provide his personal
+accounts of meetings with the prominent researchers. In addition, he describes his
+own experimental results, or lack thereof. Because of his own personal attachment
+to the field, | found the report to be somewhat captivating, as I felt a strong sense
+of being close to the research and hearing from the ‘horse’s mouth,’ so to speak.
+Despite his involvement Jpoint of view seems to be that of an impartial
+observer and he does not appear to take sides, or seem to be trying to promote or
+
+‘sell’ the research field. He does an excellent job of relaying a candid and
+informative survey of what, to me, seems to be a tantalizing yet controversial field
+
+of study.
+
+Metallic Glasses: Status and Prospects for Aerospace Applications
+[AAP Person 63 |
+John Hopkins University
+
+This is an excellent and highly readable Survey report that defines Metallic
+glasses, the advantages and disadvantages to other composite materials, and how
+their mechanical properties are both alike and different from those of pure metals.
+These properties include strength, stiffness, and toughness. The author makes a
+case that the processing capability meets and sometimes exceeds those of
+thermoplastic polymers, and traditional metals. Glass hybrid composites are found
+to excel in almost all cases to current materials in widespread use.
+
+sper Pear The Society for Experimental
+——
+MechanicsJAAP Person 129
+
+Theory and Experiments of Invisibility Cloaking
+[AAP Person 68
+
+University of St. Andrews
+
+AA 3 ;
+The report by| li dai |deseribes the background and recent advances in the
+field of invisibility cloaking. This field recently emerged as one of the most
+
+exciting applications of metamaterials — artificially structured media possessing
+unusual refractive properties. AAP Person68 ——_|is a pioneer in this field, having
+published one of the first theoretical papers describing the possibility of cloaking.
+This topic still evokes misunderstandings and confusion. That is not surprising:
+the concept of invisibility (although not its technical implementation) has been
+preoccupying people for centuries tf not millennia. report does an
+excellent job of clearing some of this confusion and providing clear definitions of
+what constitutes true cloaking/invisibility. It also honestly discusses technological
+challenges to making a practical invisibility cloak.
+
+5
+UNCLASSIFIED
+
+--- PAGE 6 ---
+_e _e_e _e_e _e__ 
+_ ._AAPePeeresoene1e0 U niv ersity of Illinois _ __,I I_e _e_e _e_e _e___ 
+UNCLASSIFIED 
+-IAAP Person 78 
+l.... -.....,...------------- University of Texas at 
+Austin 
+Positron Aerospace Propulsion 
+!AAP Person 69 I 
+Positronics Research, LLC 
+This status paper is very exciting and provides new important information about 
+the present status and prospects for positron energy production and storage, 
+especially for space applications. It is recommended reading for both researchers 
+in the area and aerospace scientists. In addition, others interested in national 
+policy for both future energy and future space exploration should consider this 
+status paper to gain further insight into positron energy and propulsion. 
+Metamaterials for Aerospace Applications: Energy Harvesting, Sub­
+Wavelength Imaging, Optical-Device Miniaturization, and Non-Reciprocal 
+Optical Devices 
+AAP Person 78 IUniversity of Texas at Austin 
+Metamaterials are "materials be ond materials" with unusual electromagnetic or 
+optical properties. The report by AAP Person 78 describes several possibilities 
+how such materials can be used for advanced aeros ace a lications. As 
+examples, he often uses his own experiments. AAP Person 78 is one of the research 
+leaders in the field of metamaterials and has built up a highly credible reputation 
+in this area. Although the research area of metamaterials is still rather new and 
+mostly confined to proof-of-principle academic research at present, it will 
+undoubtedly revolutionize photonics and lead to commercial applications that are 
+interesting for the aerospace industry. 
+-._IAAP_e Person68 __,1University of St Andrews 
+Biosensors and BioMEMS: A Survey of the Present Field 
+AAP Person 65 I I Arizona State University 
+This paper reaches toward and achieves a laudable goal: making BioMEMS 
+understandable and relevant. The author's contribution is important, because the 
+number of current programs and projects in the US Government that are either 
+touting the importance of, or making responses to research requests in 2009 
+6 
+UN CLASSIFIED
+
+--- PAGE 7 ---
+AAP Person
+65 :
+
+AAP Person
+
+AAP Person
+1
+
+AAP Person
+
+with.
+
+UNCLASSIFIED
+
+numbers in the thousands. As many recent US Academy of Sciences and other
+scholarly studies have shown, few persons in the decision-making areas of the
+government have sufficient background in BioMEMS from which to make
+intelligent decisions. As key customers of this study, the sponsors are well-served
+survey. Throughout the Survey, the author often introduces
+ancillary technologies that will enable further BioMEMS development, solve
+problems, or lead to alternative technologies. The survey is made more useful to
+the reader and the sponsor because of this.
+
+- PAP cahiteine [Wayne State University Schoel of
+Medicine
+
+Metallic Spintronics
+AAP Person 7%
+University of Texas at Austin
+
+AAP sidaitiaasl paper is concerned with an emerging technology known as
+
+spintronics (“spin-based electronics”). In this technology information is carried
+by moving or altering the spin of electrons, rather than by moving the charged
+particles themselves]. at the University of
+Texas at Austin, has at least a dozen publications in the field of study in top-tier
+journals, and has won NSF grants to pursue the topic. As a result one must regard
+him as an expert in the subject and take his opinions seriously. In addition, the
+vuper cites 97 references, which is quite a lot for a 10,000 word paper. Clearly,
+EI giving an overview of the entire field rather than just supplying an
+incremental addition to it.
+
+-P Person 90 |Ravenbrick. LLC
+
+Materials for Advanced Aerospace Platforms
+AAP Person 66
+
+Ohio State University
+
+The position takes at the first instant is that previous design
+I / 8
+
+methodologies have largely failed, because of a lack of appreciation of material
+
+property life cycles, which are clearly now known to be very different. If one is to
+
+examine, for example, in an attempt to reverse engineer materials and components
+
+possibly of interest, one might want to approach the “reverse” paradigm from first
+
+principles of materials in contexts of observed performance. | Jat the AAP Person
+beginning of the study subtly suggests that observed performance...or even m0
+claimed performance...may be a better starting point.
+
+7
+UNCLASSIFIED
+
+--- PAGE 8 ---
+� 
+... 
+- AA e 81 P rsonP IWayne State University School of I ______ _,______
+- AAP Person 131 sandia National Laboratories I l___ __.... _______
+AAP Person 13_2 -... __ __.I Sandia National Laboratories I_______
+UNCLASSIFIED 
+The author elegantly describes how this "commonly encountered inconsistency 
+between technical innovation and commercial progresse" has become [in the West] 
+a current deterrent to the development and the deploymenl ( adoption) of "literally 
+all classes ... of polymers, metals, and ceramics. " 
+Medicine 
+Metallic Glasses: tatus and Prospects for Aerospace Applications 
+AAP Person 63 
+John Hopkins University 
+I fo und it to be a clear and even-handed evaluation of the pros and cons of bulk 
+metallic glasses (BMG) and composites employing them. The author clearly points 
+out possible advantages in processing while he equally clearly points out the 
+difficulties associated with inherent unstable shear band fo rmation and 
+consequent lack of general ductility. 
+AAPaPersona13o 1Sandia National Laboratories ____ .... ... _______a
+Theory and Experiments of Invisibility Cloaking 
+!AAP Person 68 I 
+University of St. Andrews 
+Overall, this is a nice qualitative description of the rapidly moving.field of 
+invisibility and cloaking and can serve as a good starting point fo r someone 
+interested in diving into the details of this new technology. 
+State-of-the-Art&Eve 1ution of High Energy Laser Weapons 
+IAAP Person 79 Je
+Independent Consultant 
+The technical discussions and history review are generally correct to the extent 
+they address the topics and this paper is a good general introduction fo r those 
+unfamiliar with high energy lasers. 
+8 
+UN CLASSIFIED

@@ -1,0 +1,28 @@
+2.1~ 
+2..CMOetOOO 
+1~ 
+1.718et000 
+1e32e+OOO 
+1496et000 
+Figure 25. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 1500 mph with Supersonic 
+Inlet and Supersonic Outlet 
+4. 1.4 Summary and Conclusions of Compressible umerical Analyses 
+ln the field of UAP studies, it is believed this preliminary analysis of the "Tic Tac" incident is 
+the first of its kind to utilize a multi-industry standard FEA code to perform computational 
+studies. The cases used are provided as a basic demonstration of the CFX fluid fl ow module and 
+illustrate some ofits capabilities, as well as a sample of some visualization tools. 
+4.1.4.1 "Tic Tac" Geometry 
+For the contour plots of pressure, temperature from I 00 mph up to 500 mph, gradual increases in 
+values are observed. with the most significant value change at the front ofthe object. The Mach 
+number values increase at the front sides of the object. Disturbance of air fl ow is witnessed in 
+the pressure and Mach contour profiles around the body. 
+Nearing the speed of sound al 700 mph, contours for pressure and Mach number started to show 
+a more pronounced shock as would be expected. Temperature values also showed a hi gher 
+increase at the front nose due to higher flow and air resistance over the body. Velocities higher 
+than 700 mph showed a drastic difference in values compared to those at JOO mph with pressure 
+differences in orders of magnitude. Al I , 100 mph. the temperature rises not only at the attack 
+nose, but started to even increase on the sides and in the wakes of ai r now. Detached shock 
+waves were witnessed in the pressure and Mach contours starting al 700 mph all the way up to 
+1.500 mph. 
+Summary Report on BAJ\SS UJ\P J\nal) sis Capabilities Page 46 
+November 23. 20 I 0

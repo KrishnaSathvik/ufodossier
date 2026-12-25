@@ -1,0 +1,51 @@
+. tine
+a local: CO
+. WAS OBJECT OBSERVED FROM THE GROUND? (a-Yes
+TaNaked Eye
+(_) Binoculars
+C) telescope
+tI Theodolite
+bs 5. WAS OBdsCl OBSERVED BY GROUND RADAR? CJ Yes
+? C1 By One Set
+CIBy Two Sets
+} {_|By Three Sets
+(6. WAS OBJicCT OBSERVED FROM THE AIR? (Yes
+_?K/C Observed Object
+{(EyInterception Attempted
+[]No Intercept Attempted
+[T. “Wishis AIRCRAFT SCRAMBLED TO INTERCEPT? [aves
+2a/C Scrambled
+C) Visual Contact Made
+
+_}] Normal
+
+MA/I Contact Made
+{]No Contact Mads
+&. DID OBJECT CHANGE DIRECTION AT ANY TIME? C) Yes wag
+rc Violent
+9. iF OBJECT WAS A "LIGHT", WAS IT: - ~~ f_} Blinking
+
+y
+
+f’e+Stead Chavatdh tor
+T I SIGHT: {11-15 Seconds U
+(J 1-5 Minutes
+
+[Over 10 Minutes
+REPORTING gece (Unit Number and Nailing igaesez
+
+13. DiD OBJECT APPEAR TO ARCH DOWNWARD?
+; 14. DID OBJECT HAVE A TAIL?
+i 15. DID ) OBJECT APPEAR 0 DISINTEGRATE?
+
+}
+
+III. AIRCRAFT DATA Yn Ps
+37. WERE AIRCRAFT NOTHD IN AREA? PSEDER
+e [ ‘one Aircraft <— Pate
+s { }More Than One Airér Cafe»,
+'1Ye ss.
+Hos Wane THERE E INDICATORS 0 OF HIGH BACKGROUND NOISh? 4
+20, WAS THE OBJECT VI VIEWED ABO ) ABOVE Lb “ELEVATION? Lees
+
+ATIC Test Form 334 (13 Aug 52)

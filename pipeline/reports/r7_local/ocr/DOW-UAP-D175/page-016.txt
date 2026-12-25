@@ -1,0 +1,40 @@
+Research performed through theoretical and computational applications, as well as modeling of 
+components of non-conventional propulsion systems is under way to provide for future 
+development of vehicles capable of operating in the atmosphere, under water and in space. 
+BAASS research intends to provide innovative approaches and concepts for aircraft, propulsion, 
+and flight technologies demonstrating significant advances in performance and capabilities 
+beyond those in operation today. 
+BAASS' twelve key technology areas concentrate on how breakthrough technologies will 
+provide for the development of advanced spacecraft concepts and weapon technologies through 
+the year 2050 and beyond. The twelve areas are: 
+l. Lift 
+2. Propulsion 
+3. Control 
+4. Power Generation 
+5. Spatial Temporal Translation 
+6. Materials 
+7. Configuration, Structure 
+8. Signature Reduction 
+9. Human Interface 
+I0. Human Effects 
+11. Armament 
+12. Other Peripheral Areas 
+2.3 BAASS PERSONNEL, SOFTWARE, EQUIPMENT AND DATA WAREHOUSE 
+Although the majority of this report is devoted to demonstrating BAASS' capabilities in 
+mathematical modeling of various UAP performance parameters, the next section provides a 
+short summary of some ofthe BAASS personnel, portable data collection sensors, as well as the 
+current BAASS in-house database architecture. 
+2.3.1 BAASS Personnel 
+BAASS employees and contractors comprise scientists, engineers, analysts, intelligence and 
+investigative professionals from diverse backgrounds. A majority of BAASS personnel have 
+performed work for government agencies such as the Department of Energy and Department of 
+Defense. 
+Research and development necessary for the procurement of the technology required for 
+advanced space and weapons systems is conducted by numerical computational analysts through 
+use of computational multiphysics FEA programs. Application and scientific programmers are 
+involved in development of computer code that drives data mining and scientific applications 
+used to evaluate historical and present UAP cases. Professionals in all areas conduct 
+experimentation, material science testing and manufacturing of prototypes in both in-house 
+facilities and collaborating facilities and laboratories. Areas of concentration include 
+Summary Report on BAASS UAP Analysis Capabilities Page 15 
+November 23, 2010

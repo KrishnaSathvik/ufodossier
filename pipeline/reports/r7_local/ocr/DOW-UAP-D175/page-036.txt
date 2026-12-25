@@ -1,0 +1,44 @@
+--
+Tic Tac Parametric Velocities for Selected Times of Event Duration 
+(Points are Not Continuous) 
+140000 
+120000 
+100000 
+'o 
+C 800008 .,,"' 
+~ 
+>-
+'a .l:! 60000 
+>"' 
+40000 
+20000 
+0 
+0.0 9.0 10.0 
+I 
+I 
+~ I I - I I 
+' 
+I 
+I I I 
+l 
+I ! 
+I I 
+II 
+I I 
+~ I I I 
+I l ◄► I I 
+♦ 
+◄► 
+◄► 
+♦ ◄► 
+◄► ◄► ♦ ◄ ♦ 
+1.0 2.0 3.0 4.0 5.0 6.0 7.0 8.0 
+Time (seconds) 
+! 
+' 
+l 
+◄► 
+♦ .. 
+Figure 11 . Tic Tac Parametric Velocities for Selected nmes of Event Duration in ft/sec 
+Summary Report on BAASS UAP Analysis Capabilities Page 35 
+November 23 . 2010

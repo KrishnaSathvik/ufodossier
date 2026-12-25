@@ -1,0 +1,27 @@
+Thi§ iAfllflfl,HieR is flRlf)f'ieliilf iil,d emmot be diSS<.miuatcd 01 u..�d 
+wi1heHI l)rier v. Fi!teii eortSefll from !-lie Opeffil:ing Mm ..,:gc, of BAASSl.>. 
+TECHNOLOGICAL APPROACHES TO CONTROLLING EXTERNAL DEVICES 
+IN THE ABSENCE OF LIMB-OPERATED INTERFACES 
+1843(a)(2) 
+Abstract 
+Since the advent of modern interactive control of computers, technologies 
+have been sought to directly connect the biological and the physical to form a 
+seamless entity. While science fiction explores the possibilities of shared 
+consciousness between brains and mainframes, real-life scientists work toward an 
+equally fantastic, but more pedestrian goal of eliminating required 
+electromechanical human-machine interfaces (HMI). Such technologies promise 
+integration of thought and computer-controlled action, without the need for a 
+limb-operated device to translate intent from physiological networks to physical 
+circuits. 
+In this treatise, underlying neural structure, function, and activity is firstii
+briefly reviewed to provide a background of the type of signals, and the scale of 
+temporal changes, that arise from conscious control within the nervous system. A 
+short primer on brain machine interfaces (BM ls) is included at the end of the 
+background material. A survey follows of the state-of-the-art detection and 
+stimulation technologies available utilizing non-invas.ive and invasive methods, 
+including several studies that exemplify research paths currently being 
+undertaken. Discussion brings together elements of the technology survey, 
+application limitations, timeline for useful commercial deployment, and predicted 
+future research directions. Two technology research paths are highlighted as the 
+most probable to produce functionally useful devices in the near and far term, 
+Page 121

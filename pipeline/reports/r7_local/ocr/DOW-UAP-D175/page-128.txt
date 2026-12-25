@@ -1,0 +1,12 @@
+Figure 87. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 1300 mph with Supersonic Inlet 
+and Supersonic Outlet 
+1.I01eta 
+1.111111000 
+1......., 
+tMle..a 
+142'o+OOO 
+130let000 
+Figure 88. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 1300 mph with Supersonic Inlet 
+and Supersonic Outlet 
+Summai) Report on BJ\J\SS l AP Analysis Capabilities Page 127 
+November 23. 20 I 0

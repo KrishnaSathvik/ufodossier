@@ -1,0 +1,47 @@
+LIST OF FIGURES 
+pg. 
+Figure 1. The UFO Pattern: A Condensed Statement ofRepeated Observations ........................ 21 
+Figure 2. Lockheed Martin Skunk Works SR-71 Black Bird ....................................................... 22 
+Figure 3. Lockheed F-117 Nighthawk Stealth Fighter ................................................................. 22 
+Figure 4. Northrop Grumman B-2 Spirit Stealth Bomber ............................................................ 23 
+Figure 5. Boeing Phantom Works B-2 Stealth X-45A UAV ........................................................ 23 
+Figure 6. Three Dimensional Rendering ofa Cylindrical or "Tic Tac" UAP .............................. 24 
+Figure 7. Three Dimensional Rendering ofa Metallic Spherical UAP ........................................ 24 
+Figure 8. Location of the AAV during the F/AI 8 Intercept ......................................................... 26 
+Figure 9. FLIR in 'White Hot' Mode ................ ............................................................................ 30 
+Figure 10. FLIR in "Black I-lot" mode .......................................................................................... 30 
+Figure 11. Tic Tac Parametric Velocities for Selected Times of Event Duration 
+in ft/sec ......................................................................................................................... 35 
+Figure 12. Tic Tac Parametric Velocities for Selected Times of Event Duration 
+Figure 14. Tic Tac Parametric Accelerations for Selected Times ofEvent Duration 
+Figure 15. Tic Tac Pressure at I /6 Scale, Air Temperature 223K and 700 mph 
+Figure 16. Tic Tac Temperature at 1 /6 Scale, Air Temperature 223K and 700 mph 
+Figure 17. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 700 mph 
+Figure 18. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 1500 mph 
+Figure 19. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 1500 mph 
+Figure 20. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 1500 mph 
+Figure 21. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 700 mph 
+Figure 22. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 700 mph 
+Figure 23. Cylinder Pressure at 1/6 Scale, Air Temperature 223K and 1500 mph 
+Figure 24. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 1500 mph 
+Figure 25. Cylinder Mach Number at 1/6 Scale, Air Temperature 223K and 1500 mph 
+in mph ......................................................................................................................... 36 
+Figure 13. Tic Tac Parametric Accelerations for Selected Times ofEvent Duration 
+in ft/sec2 ...................................................................................................................... 37 
+in g ........................................................................................................................ ...... 38 
+with Mixed Inlet and Supersonic Outlet ..................................................................... 41 
+with Mixed Inlet and Supersonic Outlet ..................................................................... 41 
+with Mixed Inlet and Supersonic Outlet.. ................................................................... 42 
+with Supersonic Inlet and Supersonic Outlet.. ............................................................ 42 
+with Supersonic Inlet and Supersonic Outlet .............................................................. 43 
+with Supersonic Inlet and Supersonic Outlet.. ............................................................ 43 
+with Mixed lnlet and Supersonic Outlet ..................................................................... 44 
+with Mixed lnlet and Supersonic Outlet ..................................................................... 44 
+with Supersonic Inlet and Supersonic Outlet.. ............................................................ 45 
+with Supersonic lnlet and Supersonic Outlet.. ............................................................ 45 
+with Supersonic Inlet and Supersonic Outlet.. ............................................................ 46 
+Figure 26. Solid Three Dimensional Geometry ofDisc and Water. ............................................. 50 
+Figure 27. Solid Three Dimensional Geometry Mesh ofDisc and Water .................................... 51 
+Figure 28. Solid Three Dimensional Geometry Mesh ofUAP Disc ............................................ 52 
+Summary Report on BAASS UAP Analysis Capabilities Page4 
+November 23, 2010

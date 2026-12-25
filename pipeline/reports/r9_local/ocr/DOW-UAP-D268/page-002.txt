@@ -1,0 +1,43 @@
+01 
+A. Reporting Activity:STRIKE FIGHTER SQUADRON 143 -VFA-143 N09281 
+2025-UAP-000 I B. Aircraft or UAV: 
+Page Determined to be Unclassified B1. Reviewed by Director, DRMD (1)Aircraft: F/A-18E IA W FY 24 NOAA, Section 1841 (a)( I )(C) 
+(2) BUNO: 166602 Date: 09/24/2025 
+(3) Reporting Custodian: N09281 - STRIKE FIGHTER SQUADRON 143 - VFA-143 
+(4) Controlling Custodian: COMNAVAIRLANT (CNAL) 
+(5)Departure Location: OCEANA NAS 
+(6) Destination: 
+(7)# Aircrew: 1 
+(8)# Injured Aircrew: 0 
+(9)# Passengers: 0 
+(10)# Injured Passengers: 0 
+(11) TMR: 1A1 
+(12) VMC/IMC N 
+B2. 
+(13)Aircraft: UNKNOWN 
+(14) BUNO: 000000 
+(15) Reporting Custodian: N63393 - NAVAL SAFETY CENTER NORFOLK VA 
+(16) Controlling Custodian: PENDING 
+(17) Departure Location: 
+(18)Destination: 
+(19)# Aircrew: 
+(20)# Injured Aircrew: 
+(21)# Passengers: 
+(22)# Injured Passengers: 
+(23) TMR: 1A 1 
+(24)VMC/JMC N 
+3. Environment: 
+A. Hazard Location Description. ATLANTIC OCEAN (WESTERN -WESTLANT) W-72 AIR-1A and AIR-18 
+B. Hazard Country: 
+C. Hazard State: 
+D. Latitude: 36 32 00 N 
+E. Longitude: 075 20 00 W 
+F. Location: -
+4. Weather: 
+A. Briefed By: PILOT 
+B. Briefing Utilization: USED 
+C. Air Temp: F 
+FOR erne,,._t US!! 014tt 
+This report tS '°1 uffioal use uuzp (1'000), may contain prrwacy- ar\dlor p11t1tegcd 1"kl""illllen alld is not to bs releas.ed 
+ta any atNtr actJvlly or 0(9anlzatJon, or 1.1$ed fo, any purpose other lhan $alety. without the written permlulon of 
+Comm;,ndor. Naval Salety Cante-r

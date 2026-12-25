@@ -1,0 +1,43 @@
+type, |
+mat, 1
+vmesh, |
+mat,2
+esize,h2
+vmesh,3
+esize,h2
+
+vmesh,6
+
+| --- PML element ---
+type,2
+
+vmesh,5
+
+alls
+
+nummrg,all
+
+! define equivalent source surface
+csys,2
+
+nsel,s,loc,x,0,a
+
+esln,s, | ,all
+
+nsel,s,loc,x,a
+
+sf,all,mxwf
+
+alls
+
+! define boundary condition
+csys,0
+
+nsel,s,loc,x,c
+
+nsel,a,loc,x,-c
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+Page 114

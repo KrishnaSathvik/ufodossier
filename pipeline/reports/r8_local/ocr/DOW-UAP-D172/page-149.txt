@@ -1,0 +1,23 @@
+Ibi< ioforroation h propriclary a!'ld GaRr.01 be Eli.::;;en,intrted 01 ascd 
+without p1 iu1 mitten consei,I f1om the Opm1ti11g Mwuag�, ofBAASSK 
+METALLIC SPINTRONICS 
+Abstract 
+The semiconductor industry has distinguished itself by a long-term trend 
+known as Moore's law (97] that foresees an exponential increase in transistor 
+density on a chip, doubling approximately every two years. Continuing at this 
+1013pace the transistor density will reach ~ cm·2 by Z035, that at clock speeds of 
+~10 GHz would result in ~40 MW/cm2 of power dissipated on a chip. Unless the 
+energy dissipation from transistor switching can be reduced dramatically, the 
+thermal load associated with 40 MW/cm2 will exceed that in a rocket nozzle. The 
+failure of thermal management on a chip might end the continued progress of 
+semiconductor industry well before 2035. The International Technology Roadmap 
+for Semiconductors (http://www.itrs.net) has termed this imminent collapse the 
+"Red Brick Wall" where "Red" indicates that there are no "known manufacturable 
+solutions" (of reasonable confidence) for continued scaling in some aspect of the 
+semiconductor technology. 
+The above scenario motivates the search for signal-processing devices that 
+dissipate very little energy when they switch. The emerging spintronic technology 
+might offer such devices where information is carried by spin, in contrast to 
+CMOS transistors where it is carried by charge, since spin has an inherent 
+advantage over charge when it comes to energy dissipation. Therefore if a 
+Page 143

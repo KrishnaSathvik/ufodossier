@@ -1,0 +1,38 @@
+dhistafermaticn-is proprietary: and cannot be-dissegiaated_or_sed—_
+
+bars oa) = Ea —
+
+therefore it is recommended that negotiation toward the establishment of
+such a program be pursued.
+
+SENSORS
+
+Development of an Integrated Sensor Package to Detect Evidence of Advanced
+Aerospace Technology.
+
+There are two separate approaches to development of an autonomous
+sensor package for BAASS: The first approach is being developed as an informal
+collaboration between Earthtech subcontractorf| 843(a)(2) multiple years
+of experience in detecting signatures from advanced aerospace technology) and
+an engineering team located at Bigelow AerospaCe.
+
+The second approach towards developing such a system is being developed
+by a group of Measurement and Signals intelligence (MASINT) and sensor experts
+that are associated with the sponsor. The latter team has multiple years of
+experience in MASINT and associated technologies.
+
+(a) Bigelow Aerospace (BA) Approach: The following is a short summary of the
+terms of reference and initial specification by which the BA engineering
+team began designing an autonomous sensor package. The project began
+at the conceptual stage with a team meeting in late January 2009.
+
+e Overview
+
+o The team met atthe aerospace facility for a kickoff meeting. We
+restated design requirements based on the morning meeting to
+ensure we all understood the scope of the design problem. We then
+discussed possible implementation paths based on COTS hardware
+and software the group has worked with in the past. Where an
+immediate COTS solution was not clear, research topics were
+
+Page 175

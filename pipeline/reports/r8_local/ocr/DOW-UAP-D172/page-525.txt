@@ -1,0 +1,55 @@
+point. For example, if an event is reported as occurring “during the 1970s,” then “1970.79” is input. If
+the event is recurring, the original singte year the event was reported is input.
+
+Column F WHERE? Location Data Type: Text
+The location the event occurred. Indicated by “city, state” or “locality, state” if within the United States.
+International locations are recorded as "city, country” or “locality, country.”
+
+ColumnG WHAT? Summary Description DataType: Text
+A brief description of the event, ideally containing the following content: Number of observed objects;
+Summarized description of object(s); and brief description of object(s’) actions.
+
+KEYWORDS: Ongoing
+1843(a)(2) 1843(a)(2)
+
+slumn'H | Classification Data Type: General
+
+The two letter and single numeric code perthel— Llassification Guide. BAASS management will
+
+1843(a)(2)deter mine Classifications if not previously determined.
+KEYWORDS: FB1, FB2, FB3, FB4, FBS, MA1, MA2, MA3, MA4, MAS, CE1, CE2, CE3, CE4, CES, AN1, AN2,
+AN3, AN4, ANS
+Columnli Time of Day Data Type: Text
+
+The light conditions at the time the object(s) were observed. Input is one of four options: daylight,
+dusk, night, or dawn. If more than one lighting condition exists during the sighting, input al! that apply.
+For example, when an object is first observed at 3:00 AM (night time lighting conditions) and is
+continuously observed until 9:30 AM (through dawn and into full daylight), the text “night, dawn,
+daylight” will be input. In thisexample, “03:00” would be input into column W as the loca! time the
+sighting began, and “390” would be input into columnJ for duration of sighting. tmpacts to lighting
+conditions, such as haze or fog, are not input in this data field. Such conditions are input into column
+AO, Weather.
+
+KEYWORDS: Daylight, Dusk, Night, Dawn
+
+Column J Duration Minutes Data Type: Text
+The duration of time the sighting lasted in numbers of minutes. If a sighting lasted for less than one
+minute, input time in hundredths of minutes. For example, a 15 second sighting is input as “0.25”.
+Sightings that have estimated duration ranges in minutes, are input as a range using a decimal point.
+For example, when a witness reports the event “lasted 15-20 minutes,” then “15.20” is input. Sightings
+that have estimated duration ranges less than one minute are input using the middle of the time range
+in hundredths of a minute. For example, a sighting reported as “lasting 20-30 seconds” is considered as
+if it lasted 25 seconds, and “O@2” is input. The formula for determining durations less than one minute
+is: ie)
+
+Number of Seconds Observed divided by 60, or more simply stated: # Seconds/60
+
+SCREEN 2 WITNESSES AND REFERENCES
+
+Column K Catatogue Entry Data Type: Text
+Repeats the information in column B for easy identification in this screen.
+
+ColumnL WHERE? Location Data Type: Text
+Repeats the information in column F for easy identification in this screen.
+
+Appendix 3

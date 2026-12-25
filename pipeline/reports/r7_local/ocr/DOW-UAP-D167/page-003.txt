@@ -1,0 +1,35 @@
+O· 
+Project CAPELLA: 
+Towards the development ofa data warehouse 
+in support of research on .unusual aerial phenomena and related anomalies 
+IAAP Person 5 
+Documatica Research, LLC 
+How this report is organized 
+This report consists of the present overview proposal and three appendices (two of which 
+summarize previously-published work). Together, these four documents describe a consistent 
+methodology for the capture, processing and retrieval of parameters characterizing unusual 
+aerial phenomena and related anomalies. The appendices address three specific 
+implementation areas, describing the technical choices we have made in each area and the 
+reasons for these choices: 
+- A Classification methodology and reliability measures for reported sightings 
+- B. Modeling ofinfonnation categories, including high-strangeness data elements 
+- C. Data Structures and Software Platforms in support ofAerial Phenomena Research 
+Given the tools described hereafter, some of which have already been implemented and tested 
+in prototype form in the course ofprior research, we examine several scenarios for the long­
+term acquisition, exploitation and maintenance of a comprehensive data warehousing system 
+that could serve the needs ofa geographically diverse research community with a wide variety 
+ofinformation needs. 
+Historical Background 
+As we undertake this work we are building on a series ofprojects developed by many groups 
+around the world, whose experiences contain important lessons. Over the last half century 
+many researchers, both professional and amateurs, have undertaken to build catalogues (either 
+on paper or in computer readable form) or data bases about the range of phenomena that 
+interest us. 
+• As early as 1953, the U. S. Air Force entrusted the Battelle Memorial Institute with the 
+task of analyzing the reports that Project "Blue Book" had accumulated. Battelle used 
+punched cards for this work, developed a coding system, and produced extensive 
+statistics presented in Blue Book "Report 14." Unfortunately this work was not 
+pursued and the cards were not kept. 
+• Following the Battelle study the Air Force never built a computer catalogue ofProject 
+Blue Book files, but the author and his wife compiled their own version of it using 
+IAAP Person 5 CAPEUA Data WarehOU.fe page 2

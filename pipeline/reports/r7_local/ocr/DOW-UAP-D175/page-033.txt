@@ -1,0 +1,33 @@
+The AA V possibly demonstrated a highly advanced capability to operate undersea completely 
+undetectable by our most advanced sensors. The so called "Tic Tac" incident has many physics 
+and engineering aspects that may be studied with regards to understanding the performance 
+capabilities and propulsion mechanisms of the craft. Since there was lit1le hard data, most 
+analyses of the incident had to be made using either parametric studies or assumptions based on 
+eye witness testimony. 
+4.1.1 Analytical Solutions of Velocities and Accelerations Associated with "Tic Tac" 
+Performance 
+An initial starting point consisted ofusing basic physics formulas for the calculation ofvelocities 
+and accelerations based on the distance s the object traveled and the duration time I of the 
+incident. Since no exact duration was known, as the radar operator noted that it occurred in a 
+matter of "seconds," a parametric range from 0.5 seconds to 10 seconds was studied (assuming 
+instantaneous velocities and accelerations). 
+ds v=-dt 
+dv a=-dt 
+Flight is classified in six categories as shown in the table below. 
+Table 1. Mach Regimes 
+Regime Subsonic Transonic Sonic Supersonic Hypersonic High- hypersonic Re-entry Speeds 
+Mach 
+Number < 1.0 0.8 - 1.2 1.0 1.0 - 5.0 5.0 - 10.0 10.0 - 25.0 > 25.0 
+Due to the lack of data, only the instantaneous velocity of the craft v and the instantaneous 
+acceleration a, were computable. For the velocity and deceleration witnessed, a negative sign is 
+implied to represent the direction component ofthe vector. 
+Assumptions: 
+1. Elevation of 60,000 ft to Sea Level - It was reported by radar observation the object 
+descended from approximately 60,000 ft to sea level in a matter ofseconds. 
+2. Matter of Seconds - A range of 0.5 seconds to 10 seconds was used for a parametric 
+study. 
+4.1.2 Summary of Analytical Velocity and Acceleration Solutions 
+Table 2 provides the computed values of instantaneous velocities and decelerations in ft/s and 
+mph and ft/sec2 and g respectively for each chosen .6t. Figure 11 through Figure 14 show 
+Summary Report on BAASS UAP Analysis Capabilities Page 32 
+November 23, 2010

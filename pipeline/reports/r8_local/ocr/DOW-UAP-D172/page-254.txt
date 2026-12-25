@@ -1,0 +1,25 @@
+I his inlonnallon b p,opr ietm} ru,d cmmot be aisserniRatcd Gr used 
+,...j11!011l prier ,..riuen eensefll frem tile Or,ern1ing M:mager of BAASS®. 
+radar at Cinq-Mars-La-Pile tracked an unidentified radar contact within one 
+nautical mile of the airliner for SO seconds. 
+11. Data Warehouse Ongoing Development. The BAASS Data Warehouse is a 
+living, growing product. Details of revisions to included databases and future 
+development of the databases are listed below. 
+a. NIDS Database. The NIDS database is complete and available in final 
+version. The database includes a NIDS Database Summary document, a 
+copy of the CA PELLA Users Guide, and all scanned records associated with 
+the reported sighting events. 
+1843(a)(c......c2)__b. IPilot Database. The Pilot database is complete and .ol--
+available in final version. The database includes a Pilot Database Summary 
+document, a copy of the CA PELLA Users Guide, and all scanned records 
+associated with the reported sighting events. 
+c. Sign/Grudge/Blue Book Database. The Blue Book database has been 
+reformatted from its original structure into the CAPELLA format. Reviewing 
+individual case files to populate the remaining CAPELLA data fields will 
+occur during the next year. BAAS$ will most likely only populate CAPELLA 
+data fields for reports that are considered unidentified. This project is 
+expected to incur 1200-1500 man-hours. 
+d. UFOCAT Database. The UFOCAT database has been reformatted from its 
+original structure into the CAPELLA format. BAAS$ is continuing efforts to 
+obtain original case files from the Center for UFO Studies (CUFOS) in order 
+Page 248

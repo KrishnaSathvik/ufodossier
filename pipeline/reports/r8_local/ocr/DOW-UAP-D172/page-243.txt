@@ -1,0 +1,33 @@
+1843(a)(2)
+
+1843(a)(2).
+
+Records by[ = | Classification:
+AN1: 2565 FB1: 58912
+AN2: 1668 FB2: S468
+AN3: 3717 FB3: 180
+AN4: 569 FB4: O
+ANS: 765 FBS: 51
+IFO: 4550
+
+MA1: 15384
+MA2: 5073
+MA3: 89
+MA4: 28
+MAS: 58
+
+Unknown |Classifications: 60,276
+
+Cé1:
+CE2:
+CE3:
+CE4:
+CES:
+
+17827
+11989
+9122
+3917
+1592
+
+Page 237

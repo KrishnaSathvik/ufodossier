@@ -1,0 +1,28 @@
+Appendix C 
+Data Structures and Software Platforms 
+in support ofAerial Phenomena Research: 
+Proposed Organization, with examples 
+IMP Person 5 I 
+Documatica Research, LLC 
+The implementation ofdata bases for the purpose ofresearch poses unusual challenges for the 
+software analyst. While an industrial database might consist of milJions of items in a rapidly­
+changing transaction environment, the data elements are well-defined and their characteristics 
+are fixed. For example, a database of parts for a car company will consist of elements where 
+composition, size, weight, price and availability are known at any given time. Furthermore, a 
+team of specialists is in charge of maintaining the database and optimizing it for specific 
+corporate departments whose requirements have been taken into account at the time ofdesign. 
+The situation is very different in research: Not all the questions to be posed can be defined at 
+the beginning ofdesign; new elements, or novel ways of characterizing them, may appear in 
+the course of the project; there may be different user communities to be served; and even the , 
+nature of the phenomenon under study may be in question. The problem of unexplained aerial 
+phenomena is of particular complexity, because the database must accommodate not only 
+initial hypotheses or mind frames of the designers, but those of future groups of users with 
+unpredictable requirements. Some of the users may be strong believers in a particular 
+interpretation of the data, or they may look for certain patterns, while researchers with 
+opposing views (,or skeptics) will need to access the same data to creatively challenge their 
+colleagues' conclusions. The design mu~ serve all these needs. 
+In prior work the author and his colleagues have defined a general classification system for 
+reports ba.5ed on the observed behavior of the phenomenon. This three-digit system wa.5 
+adopted years ago by several catalogues, notably by NIDS in the 1990s, by UFOCAT (a 
+catalogue of the CUFOS organization) and by l1843(a)(2) Iin France in support of his 
+IMP Appendix C page 1 Person 5

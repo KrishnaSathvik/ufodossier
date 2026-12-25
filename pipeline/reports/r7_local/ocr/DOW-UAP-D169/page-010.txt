@@ -1,0 +1,31 @@
+Progress on BAASS Database 
+Development-Proiect Capella 
+Data Warehouse 
+Statistical Executive Summary 
+The data warehouse currently includes 234,364 unusual aerial phenomena 
+reports of sightings occurring from 593 B.C. to present time. Some of the 
+sightings in the data warehouse are duplicated reports and some have received 
+classical explanations as natural phenomena . Sighting reports of sufficient intent 
+for further analysis within the warehouse are divided into one of four 
+classifications: 
+• 48% of reports are considered "flyby" (FB) events where the observed 
+object(s) travel without discontinuity 
+• 31% of reports are considered "close encounters" (CE) where object(s) are 
+observed on or near the ground 
+• 15% of reports are considered "maneuver" (MA) events where observed 
+object(s) display a discontinuous trajectory 
+• 6% of reports are considered "anomalies" (AN) events which includes 
+sightings such as amorphous lights, and other unexplained anomalous 
+activity 
+These four classifications are further divided into categories that define whether 
+the events were associated with lasting physical effects, living entities, reality 
+transformation, or physical injuries. BAASS does not believe that the breakdown 
+of reports in the data warehouse accurately reflects the percentage of actual 
+sightings. For example, 31% of sightings are not close encounters. This high 
+percentage reflects the witnesses' increased likelihood to report their sighting 
+when it is a close encounter compared to an unexplained phenomenon far away 
+from the witness. Significant statistics from the BAASS data warehouse include: 
+• Approximately 1.9% of sightings were reported by military personnel 
+8 
+Thi5 information is proprietary and confidential and cannot be disseminated 
+or ,1sed without prior written consent from the Operating Manager of BAAss•.

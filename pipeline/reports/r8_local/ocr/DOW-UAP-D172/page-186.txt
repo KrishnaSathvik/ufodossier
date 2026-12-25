@@ -1,0 +1,19 @@
+This tnfom1ation b propricUtl) and cannot b.: disseminated or IEed 
+without prior wrinca coo,ent from 111c Opcr,;uing M011ager efBA,c\SSJ!.. 
+the power generation system must be sized to allow daylight 
+operation and battery recharging. 
+o The computer system will be responsible for autonomous operation 
+of both mission and maintenance functions. A separate computer for 
+sensor control, data storage, and device maintenance is 
+recommended. Additionally, Ethernet switches and routers will be 
+needed to allow the computer systems to connect back to the 
+mission control office. Data logging will be done within the device 
+with downloads being perform via the connection with the mission 
+control office. 
+o We are looking to using the Cisco Mobile IP routers we have selected 
+for Other BA projects to be used as the primary communications data 
+link. These can be outfitted with a variety of radios to best fit the 
+operational situation. 
+After several months researching optimal COTS equipment, the 
+following series of sensors was decided upon: 
+Page 180

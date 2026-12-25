@@ -1,0 +1,33 @@
+the resulting file is a small one by the standards ofmodem databases, and it does not require a 
+sophisticated software system for editing and searching. 
+This framework, in our estimation, will be useful in supporting the various projects 
+contemplated by BAASS over the first two years. When the size and quality of the available 
+files reaches maturity, the project may wish to revisit the implementation scheme and extend 
+it through a more sophisticated collaboration system that would integrate instant messaging 
+and electronic mail as part of its structure. Another useful extension of CAPELLA would be 
+the implementation of an artificial intelligence screening program (using a rules-based engine) 
+that would simplify the work of the analysts and prioritize assignments to field investigation 
+teams. However, such undertakings are not needed at the beginning and would only distract 
+the staff from the immediate practical objectives ofthe project. It would require the addition 
+ofcomputer resources and personnel that are not needed in the initial stages. 
+3. Priorities in data capture 
+The most direct way to test the proposed system is to implement it using already-available 
+AAP Persondata such as the NIDS catalogue, developed in the 1990s bf,AP Person 7 I !- 58AAP Person EJand their colleagues in Las Vegas. Appendix C contains an example of such 
+58 implementation. Since the original data is still available, converting it into the proposed 
+format could be a straightforward way to train the new staffand test the system. • 
+Another effort that could be started immediately involves the capture ofnew information in 
+raw form. For instance the project could decide that, starting on January lat, 2009, all cases 
+coming to the knowledge ofBAASS would be recorded in the new fonnat by a staff person 
+dedicated to this task. This person (a data analyst) would continue to maintain paper files and 
+folders (to keep newspaper articles, photographs etc.) but would also enter the highlights of 
+the case into a CAPELLA file. 
+These two efforts assume that a basic computer facility will be in place at BAASS. It is 
+expected that it will use the same secure servers already installed for other user groups, and 
+would take advantage of network-attached storage for back-up, etc. thus minimizing initial 
+expense. The data project itself does not require an elevated system of security as long as 
+access can be controlled by the database administrator. 
+In connection with the building of the full data warehouse, a separate effort needs to be 
+initiated towards an extensive literature review, with books and reports available in the major 
+languages. Internet links to selected remote experts need to be in place to facilitate quality 
+assurance, consistency ofdata and access to photographs, videos and other items ofinterest. 
+AAP CAPEi.LA Data Warehouse page 7Person 5

@@ -1,0 +1,27 @@
+RCS in square meters can be converted to dBsm by the following equation. 
+dBsm = l 0log(RCSmi) 
+It can be difficult to directly compare RCS estimates from one object to another since the RCS 
+varies wildly depending on aspect, radar frequency and wavelength, and the fidelity of the 
+receiver. Figure 59 illustrates typical RCS values for aircraft and other objects, ranging from 
+insects and birds up to large ground vehicles and ships. The RCS ofa stealth aircraft is typically 
+multiple orders of magnitude lower than a conventional plane and is often comparable to that of 
+a small bird or large insect. 
+Comparlaon ofTypical Radar c.,,.. 8ectlone In Square M■lira 
+.lllt 
+-
+.tt ., .........•' - --I I I I I I I I I 1 
+MIC1I -UMr---WIICU 
+- ■,-.-11a•1CU
+........ ...,......-,- MBllil\
+..... ..... _ 
+..J.JI f 
+Figure 59. Radar Cross Section Comparison (Aerospaceweb.org , 2010) 
+A one-half symmetry analysis of the radar cross section of a UAP sphere with a dielectric 
+coating was performed. Assuming the bottom limit of an ultrahigh frequency (UHF) very long 
+range radar system is 300 MHz, a full scale RCS full harmonic analysis was performed to study a 
+spherical object of 10 m in air with a 1 m dielectric coating layer. Provided in Figure 64 is a 
+contour plot for the electric field distribution. 
+Figure 60 and Figure 61 show the FEA mesh for 25 elements per wavelength and 50 elements 
+per wavelength for a 300 MHz RCS analysis. 
+Summary Report on BAASS UAP Analysis Capabilities Page 89 
+November 23, 2010

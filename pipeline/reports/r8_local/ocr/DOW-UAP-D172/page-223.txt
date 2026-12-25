@@ -1,0 +1,26 @@
+--n,;s in format ion is proprietary and cannot he dssemiA·1ted Qr ured iw1t1ioui prior w,ine11 co11se1 1t f,0111 the Opefil1i11s; Manager efBAASS®. 
+2C.7 PROGRESS ON PROJECT DATABASE 
+Data Warehouse and Foreign Releases 
+Executive Summary 
+BAASS Data Warehouse. BAASS has developed a Data Warehouse to 
+support research on unidentified aerial phenomena {UAP) and related anomalies. 
+BAASS has titled this Data Warehouse Project CAPELLA. The BAASS Data 
+Warehouse is revolutionary because it includes several new databases developed 
+by BAASS, databases from other sources which have never been collectively 
+analyzed, and incorporates a format that covers all layers of information 
+associated with UAP events. The Data Warehouse currently consists of nine 
+separate databases containing over 237,000 UAP events. The Data Warehouse is 
+designed to facilitate sophisticated analyses and data mining to improve our 
+understanding of the extent, structure, and frequency of unusual aerial 
+phenomena, as well as their potential correlation to known physical, 
+environmental, biological, or socio-political factors. 
+..n.. 1843(a)(2). .n.UAP events within the Data Warehouse are categorized using the._l __ ._ _.....__,····+··... 
+Classification System. The percentage break down of UAP events contained in the 
+Data Warehouse depicts: 
+• 48% of reports are considered "flyby" (FB) events where the observed 
+object(s) travel without discontinuity 
+• 30% of reports are considered "close encounters" (CE) where object(s) are 
+observed on or near the ground 
+• 15% of reports are considered "maneuver" (MA) events where observed 
+object(s) display a discontinuous trajectory 
+Page 2l7

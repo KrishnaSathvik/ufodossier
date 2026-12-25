@@ -1,0 +1,25 @@
+Screen 5: "Layer I: Physics, continued" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen 1) 
+3. Lights, beams or other projections 
+4. Electromagnetic effects 
+5. Ground traces (including vegetation effects) 
+6. Material sample(s) 
+7. Trajectory characteristics 
+8. Radar return characteristics 
+9. Photographs or video? (YIN) 
+Screen 6: "Layer II: anti-physics" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen 1) 
+3. Reported patterns conflicting with conventional physics 
+Screen 7: "Layer ID: Psychological factors" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen 1) 
+3. Witnesses reactions, including disorientation, fear or terror, bliss or ecstasy, etc. 
+4. Social parameters 
+Screen 8: "Layer IV: physiological factors" 
+1. Catalog entry (case) number 
+2. Location (repeated from Screen I) 
+3. Physiological effects 
+4. Pathological effects 
+IAAP AppendixC page 4Person 5

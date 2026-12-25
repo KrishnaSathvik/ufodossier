@@ -1,0 +1,33 @@
+This information is propri<-tary wd rurno• b.: diss.:mi1mteel er 11setl 
+,rithcrnt prior wrillCn eense+! I ff0� !he Ope1111ing Manager of 8 t\ 4 SS® 
+One problem here is that typically you need different "sized" antennae for 
+different frequency ranges, that is, unless the signal is really strong you might 
+miss a signal at 450 MHz (which you would have picked up with a 100MHz - 1GHz 
+antenna installed) if you have the antenna for l0KHz - 30MHz installed. Another 
+problem is that, although rare, the signal might only be "broadcast" with the H 
+component, thus if you have only the E antenna, you might miss the H component 
+of the field. This naturally argues for at least 2 spectrum analyzers, typically one 
+for the H field at one frequency range and the other for the E field at another 
+frequency range. 
+You should also be aware of the how wide a frequency sweep can be 
+covered in a single displayed sweep. Some models can only display a small portion 
+of the full spectrum you might wish to cover. You'd have to look at the SA2600 
+specs for that. Also there is the question of how much data you can handle during 
+one unattended recording session. There is a lot of data that these things can 
+produce - can your computer cache handle the flow if it is "on" 24/7? In addition, 
+you have to make some judgments about the level of detail you wish to record. If 
+the signal of interest is very narrow in frequency range, eg it only spans from 
+145.3 MHz to 145.7 MHz, you may miss it completely if the spectrum analyzer (or 
+radio receiver for that matter) is set to very wide span, eg 1 MHz to 1 GHz. Also 
+the temporal nature of the signal is important - if it is only transitory or repetitive, 
+is your data collection sampling rate able to handle this? 
+I would also recommend a hand-held scanning receiver which can be 
+quickly set to a particu lar frequency that is seen on a spectrum analyzer eg the 
+Yeasu VR 500, see http:ljwww.universal-radio.com/catalog/widerxvr/0500.html. 
+This allows an audible signal to be heard if it is able to be demodulated. 
+Spectrum analyzers do not measure DC signals. These would be measured 
+by magnetometers and electrostatic meters. For DC H field measurements, the 
+total field magnetometer is the best choice if the structure of the field is not 
+known. Typical systems are seen at http://www.gemsys.ca/ and look at the 
+archaeology application area, for instance. These are rugged portable devices 
+Page 183

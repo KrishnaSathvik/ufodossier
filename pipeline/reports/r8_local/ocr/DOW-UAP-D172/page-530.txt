@@ -1,0 +1,42 @@
+Photograph or Video field, and , it should be converted to an electronic audio file and linked in the 
+Hyperlinks field. 
+KEYWORDS: Silent, Hum, Buu, Grind, Whine, Jet Engine, Mechanical, Electronic, Vibration, Doppler 
+Effect 
+SCREEN 5 PHYSICAL LAYER (cont'd) 
+Column AU catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column AV WHERE? location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column AW Light Emissions Data Type: Text 
+This field describes the light an object emits, the light or lights that are on the object(s), or lights or 
+beam that are emitted from an object. Input should be as detailed as possible as to locations, colors, 
+intensity, etc. regarding light emissions. Specifically note if light patterns or variables are associated 
+with other actions, such as movement, sounds, etc. If the object did not emit any light, input "none". If 
+it was not reported whether the witness observed any light emissions, leave the field blank. If BAASS 
+has access to sketches or diagrams indicating light emissions or patterns, it should be scanned and 
+linked in the Hyperlinks field. 
+KEYWORDS: Light(s), Emit, Beam, Glow, Spotlight, Ray, Energy Beam, Doppler Effect 
+Column AX Electromagnetic effects Data Type: Text 
+This field describes all effects (malfunctions, interference, failures, anomalies, etc.) that occur to 
+electronic, magnetic, or mechanical equipment. This includes during the time of observation, and the 
+time preceding or after a sighting. Include duration of effect in minutes. Input in this field should 
+always be preceded by "EME:", then the information about the effect. For example, if a witness reports 
+that their mechanical watch stopped 2 minutes before the sighting, and restarted 30 seconds after they 
+lost sight of the object, the input would be: "EME: mechanical watch stopped 2 minutes before the 
+sighting, and restarted 30 seconds after the witness lost sight of the object. Watch functioned normally 
+prior to and after this event." Input should be as detailed as possible, and may cover effects to various 
+items. If the sighting was not associated with any EME, or if it was not reported whether the witness 
+observed any EME, leave the field blank. 
+KEYWORDS: EME, Electromagnetic, Electric, Magnetic, Mechanical 
+Column AV Ground Traces Data Type: Text 
+This field describes all physical effects or evidence at a site that was associated with a sighting. Input 
+should be as detailed as possible, and may cover multiple effects or physical traces. Input in this field 
+should always be preceded by "yes:", then the information about the ground trace(s). If the sighting 
+was not associated with any ground traces, or if it was not reported whether anyone noted any ground 
+traces, leave the field blank. Examples of ground traces include landing indentations or marks, damage 
+to vegetation, physical materials recovered, radioactive material, chemical traces, abnormal soil 
+samples, etc. - items that can be physically observed or measured. If ground traces are associated with 
+physiological effects to vegetation, input a description of the ground traces, but put the physiological 
+effects to the vegetation in column BM, Physiological Effects. 
+KEYWORDS: Yes, Radiation, Radioactive, Chemical, Biological, Sample, Heat Effect(s), lndent(s), Damage 
+Appendix 3

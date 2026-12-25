@@ -1,0 +1,41 @@
+4.1.4.2 Circular Cylinder Geometry 
+It would seem counter intuitive to have a craft with a flat face pushing through the air due to a 
+major increase in air resistance. However, there have been many reports of objects ofjust the 
+sort seen maneuvering in the skies. A comparison of the detrimental aerodynamic effects was 
+sought in relation to the smoother edged body. 
+At lower speeds, no large differences in values of pressures, temperatures or Mach numbers were 
+observed. There were, however, slight differences in the location and profiles of the values of 
+the "Tic Tac" geometry compared to the cylinder. None of these differences would indicate a 
+drastic difference in conventional lift performance between the two geometries. The same 
+appeared to hold true for higher speed scenarios, indicating no significantly different 
+aerodynamic lift advantages between the two geometries. 
+4.1.4.3 Outcome 
+Success was achieved in implementing the ANSYS Multiphysics and SolidWorks Solid 
+modeling program to create and run input cases for compressible fluid fl ow over both the 
+"Tic Tac" geometry and that of a right circular cylinder to illustrate pressure, temperature and 
+Mach contour profiles over both shapes. Separated shockwaves were witnessed in higher 
+velocity cases indicating that the possibility of a sonic boom or vibration may have been 
+perturbated into the environment. The actual propagation distance of these was not ofinterest in 
+this study and may be looked at in the future. It is doubtful the aircrew would have felt a shock 
+wave in the cockpit unless extremely close to the object while traveling at high rates of speed, 
+which the fighter jets were not. These basic geometries and assumptions helped provide an 
+excellent starting point to create more complex transient cases that possibly incorporate heat 
+generation, electromagnetic effects, and acoustics. This is demonstrated in a basic model that 
+FEA algorithms describing multiphysics can provide to be an invaluable tool in gaining insight 
+into UAP flight characteristics and even possibly rule out improbable scenarios. 
+4.1.5 Numerical Analysis of Incompressible Flow of a UAP Entering Water 
+The problem studied was that of a solid disc shaped object descending through the air into a 
+body ofliquid. The model created, details the descent ofa solid disc shaped UAP into water. It 
+is assumed normal ambient conditions with a solid steel disc moving at a speed of 5 mis in the 
+negative y (downward) direction. The water surface is approximately 10 feet below the bottom 
+of the UAP. Water and air te~eratures are held at constant at 25°C and the gravitational 
+acceleration constant at 9.81 mis . Ambient pressure was a constant 1 atm , buoyancy effects 
+within the water were accounted for and the UAP was taken to be isothermal (no heat transfer 
+between the system and the surroundings). Three distinct phases were created; a gaseous phase 
+(air), the solid phase (UAP) and the liquid phase (water). Figure 26 displays the three 
+dimensional geometry depicting the distinct regions and boundaries. 
+The geometry was completed, and the necessary mesh was created in order to carry out the FEA 
+analysis. Meshing is the discretization ofa continuous domain into a set ofdiscrete sub-domains 
+called elements and is shown Figure 27. The governing equations were then solved for all 
+Summary Report on BAASS UA P Analysis Capabilities Page 47 
+November 23, 20 I 0

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:49:24.710090+00:00",
+  "generated_at": "2026-12-25T08:32:42.228838+00:00",
   "records": [
     {
       "provider": "pursue",
@@ -11722,12 +11722,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D155, Air Intelligence Information Report, Saudi Arabia, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11738,12 +11738,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D156, Air Intelligence Information Report, Guam, 1956",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11754,12 +11754,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D157, Air Intelligence Information Report, Italy, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11770,12 +11770,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D158, Flying Object Report, Canada, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11786,12 +11786,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D159, Air Intelligence Information Report, Germany, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 3,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11802,12 +11802,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D160, Air Intelligence Information Report, Morocco, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11818,12 +11818,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D161, Air Intelligence Information Report, Alaska, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11834,12 +11834,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D162, Air Intelligence Information Report, Alaska, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11850,12 +11850,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D163, Air Intelligence Information Report, Sweden, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11866,12 +11866,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D164, Flying Object Report, Indiana, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "correspondence",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11882,12 +11882,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D166, MUFON Reports Prepared for BAASS, November 2008",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11898,12 +11898,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D167, Project Capella, December 2008",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11914,12 +11914,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D168, BAASS Project Management Plan, December 2008",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "personnel_record",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11930,12 +11930,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D169, BAASS Monthly Report, March 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "research_paper",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11946,12 +11946,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D170, BAASS Monthly Report, April 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "research_paper",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11962,12 +11962,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D171, BAASS Monthly Report, June 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -11978,12 +11978,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D173, BAASS Monthly Report, November 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 24,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11994,12 +11994,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D174, Utah Ranch Investigation Report, April 2010",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 11,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12010,12 +12010,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "analysis",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12026,12 +12026,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "transcript",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12042,12 +12042,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D177, Unresolved UAP Report, Catalina Island, 1955",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12058,12 +12058,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D178, Unresolved UAP Report, Catalina Island, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12074,12 +12074,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D179, Air Intelligence Information Report, Catalina Island, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12090,12 +12090,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D180, Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "personnel_record",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12106,12 +12106,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D181, Unresolved UAP Report, Catalina Island, 1949",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12122,12 +12122,12 @@
       "type": "pdf",
       "status": "active",
       "title": "EOP-UAP-D002, Memorandum on Interagency Coordination for the Recovery of Foreign Materiel, May 1963",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12138,12 +12138,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12154,12 +12154,12 @@
       "type": "pdf",
       "status": "active",
       "title": "USG-UAP-D002, Interagency Correspondence Concerning Space Fragments, 1962-1964",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12170,12 +12170,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D024, Approval in Principle, Research Concerned with UFOs, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12186,12 +12186,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D025, Proposal to Consider Psychological Warfare Implications of UFO-Related Issues, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12202,12 +12202,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D026, Summary Assessment of \u201cFlying Saucers,\u201d 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12218,12 +12218,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D027, Office of Scientific Intelligence Briefing on \u201cFlying Saucers,\u201d 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "analysis",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12234,12 +12234,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D028, Assessment of National Security Issues Relating to \u201cFlying Saucers,\u201d 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12250,12 +12250,12 @@
       "type": "pdf",
       "status": "active",
       "title": "CIA-UAP-D029, Official Diary Entry on \u201cFlying Saucers,\u201d 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12266,12 +12266,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12282,12 +12282,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D172, BAASS Ten-Month Report, July 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12298,12 +12298,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D182, AAWSAP Statement of Work, August 2008",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12314,12 +12314,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D183-Correspondence from Senator Harry Reid, June 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "correspondence",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12330,12 +12330,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D184, AAWSAP Talking Paper for Senator Reid Engagement, May 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12346,12 +12346,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D185, Review of AAWSAP Special Access Program Request, November 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12362,12 +12362,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D186, DIA Information Memorandum on AATIP (AAWSAP), December 2010",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12378,12 +12378,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D187, DIA Talking Paper for Senator Reid Engagement, January 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "contract",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12394,12 +12394,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D188, Review of AAWSAP Contract Deliverables October 2009",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "research_paper",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12410,12 +12410,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D189, Air Intelligence Information Report, Virginia, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12426,12 +12426,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D190, Air Intelligence Information Report, Massachusetts, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12442,12 +12442,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D191, Air Intelligence Information Report, Texas, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 5,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12458,12 +12458,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D192, Air Intelligence Information Report, Nebraska, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12474,12 +12474,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D193, Air Intelligence Information Report, New Mexico, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12490,12 +12490,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D194, Air Intelligence Information Report, New Mexico, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12506,12 +12506,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D195, Air Intelligence Information Report, New Mexico, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12522,12 +12522,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D196, Air Intelligence Information Report, Washington, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12538,12 +12538,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D197, Air Intelligence Information Report, Michigan, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12554,12 +12554,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D198, Air Intelligence Information Report, Japan, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12570,12 +12570,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D199, Air Intelligence Information Report, Iran, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12586,12 +12586,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D200, Air Intelligence Information Report, Peru, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12602,12 +12602,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D201, Air Intelligence Information Report, Iran, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 3,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12618,12 +12618,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D202, Air Intelligence Information Report, Peru, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12634,12 +12634,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D203, Air Intelligence Information Report, California, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12650,12 +12650,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D204, Air Intelligence Information Report, Virginia, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12666,12 +12666,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D205, Air Intelligence Information Report, Japan, 1956",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12682,12 +12682,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D206, Unresolved UAP Report, California, 1953",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "correspondence",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12698,12 +12698,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D207, Unresolved UAP Report, California, 1956",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12714,12 +12714,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D208, Unresolved UAP Report, California, 1965",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12730,12 +12730,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D209, Unresolved UAP Report, California, 1955",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12746,12 +12746,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D210, Unresolved UAP Report, California, 1957",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 4,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12762,12 +12762,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D211, Unresolved UAP Report, California, 1956",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12778,12 +12778,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D212, Unresolved UAP Report, California, 1966",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 3,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12794,12 +12794,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D213, Unresolved UAP Report, California, 1949",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12858,12 +12858,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12874,12 +12874,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12890,12 +12890,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "transcript",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12906,12 +12906,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12922,12 +12922,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D245, Flying Object Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12938,12 +12938,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 5,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12954,12 +12954,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "correspondence",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -12970,12 +12970,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12986,12 +12986,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13002,12 +13002,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13066,12 +13066,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "administrative",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13082,12 +13082,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 7,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13098,12 +13098,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "correspondence",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13114,12 +13114,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13130,12 +13130,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13146,12 +13146,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13162,12 +13162,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13178,12 +13178,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13194,12 +13194,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13210,12 +13210,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 8,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13226,12 +13226,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13242,12 +13242,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13258,12 +13258,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D229, Flying Object Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13274,12 +13274,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13290,12 +13290,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13306,12 +13306,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 9,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13322,12 +13322,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13338,12 +13338,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13354,12 +13354,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D236, Flying Object Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13370,12 +13370,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13386,12 +13386,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13402,12 +13402,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13418,12 +13418,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D240, Flying Object Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13434,12 +13434,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D241, Flying Object Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13450,12 +13450,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13466,12 +13466,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13482,12 +13482,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D244, Flying Object Report, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13498,12 +13498,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13514,12 +13514,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13530,12 +13530,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13546,12 +13546,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13562,12 +13562,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13578,12 +13578,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13594,12 +13594,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13610,12 +13610,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13626,12 +13626,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13642,12 +13642,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13658,12 +13658,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13674,12 +13674,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13690,12 +13690,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     },
     {
       "provider": "pursue",
@@ -13706,12 +13706,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13722,12 +13722,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13738,12 +13738,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 41,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13754,12 +13754,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 30,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13770,12 +13770,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "transcript",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 8,
       "media_only": false,
       "paired_source_count": 3,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13786,12 +13786,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13802,12 +13802,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 1,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13818,12 +13818,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13834,12 +13834,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13850,12 +13850,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13866,12 +13866,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13882,12 +13882,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13898,12 +13898,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13914,12 +13914,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 97,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13930,12 +13930,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13946,12 +13946,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13962,12 +13962,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13978,12 +13978,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13994,12 +13994,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14010,12 +14010,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14026,12 +14026,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14042,12 +14042,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14058,12 +14058,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14074,12 +14074,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D010, SkyWatch Incident Report, California, 2023",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14090,12 +14090,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14106,12 +14106,12 @@
       "type": "pdf",
       "status": "active",
       "title": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
-      "accepted_incident_count": 0,
+      "classification": "incident_report",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14122,12 +14122,12 @@
       "type": "pdf",
       "status": "active",
       "title": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14138,12 +14138,12 @@
       "type": "pdf",
       "status": "active",
       "title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
-      "classification": null,
-      "extract_or_source_only": "unprocessed",
+      "classification": "other",
+      "extract_or_source_only": "source_only",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_pending"
+      "qa_bucket": "pdf_source_only"
     }
   ]
 }

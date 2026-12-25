@@ -1,0 +1,57 @@
+2025-UA P-0003 03
+
+Page Determined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+H, Hazard Time, Local: 2251
+|. Time Zone: R
+J. Condition. NIGHT
+
+2. Data:
+A. Reporting Activity: STRIKE FIGHTER SQUADRON 11 - VFA-11 N09560
+B. Aircraft or UAV:
+B1.
+(1) Aircraft: F/A-18F
+(2) BUNO: 166623
+(3) Reporting Custodian: NO9560 - STRIKE FIGHTER SQUADRON 11 - VFA-11
+(4) Controlling Custodian: COMNAVAIRLANT (CNAL)
+(5) Departure Location:
+(6) Destination:
+(7) # Aircrew: 2
+(8) # Injured Aircrew: 0
+(9) # Passengers: 0
+(10) # Injured Passengers: 0
+(11) TMR: 1A1
+(12) VMC/IMC N
+
+3. Environment:
+A. Hazard Location Description: ATLANTIC OCEAN (GENERAL) W-72 2A
+B. Hazard Country: UNITED STATES
+
+. Hazard State: VIRGINIA
+. Latitude: 36 16 28 N
+
+. Longitude: 075 24 04 W
+. Location: -
+
+nammoQ9
+
+4. Weather:
+A. Briefed By: PILOT
+B. Briefing Utilization; USED
+C. Air Temp: F
+D. Relative Humidity:
+E. Dewpoint: F
+F. Water Temp: F
+G. Wind Direction:
+H. Wind Gust:
+|. Ceiling Ag! (100s ft):
+J. Sky Condition: SKC
+
+FOR CPFICIAD USE ONTY”
+Thus report is for officrat wse'only {FEUG), may contain privacy-aad/or.pawleged sAfamation and is not to be released
+to any other activity or organization. or used for any purpose cther than safety. without the written permission of
+Commander, Naval Salety Center

@@ -1,0 +1,29 @@
+M - molar mass 
+MHD - magnetohydrodynamics 
+p - pressure 
+Pavg - average power transmitted by the radar 
+Pbackscatter - backscattered power 
+Pincidcnt - incident power density 
+Pin1ercep1ed - power intercepted by the target 
+Pisotropic - isotropic power 
+Pscauer - power scattered by the target 
+R - range to the target 
+Rmax - maximum range 
+Ru - gas constant 
+radar - radio detection and ranging 
+RCS - radar cross section 
+RF - radio frequency 
+S - signal energy received by the radar 
+Smin - minimum signal energy 
+T - temperature 
+TB - terabyte 
+t - tirne 
+t01 = time the radar antenna is pointed at the target (time on target) 
+u - x velocity 
+v -y velocity 
+w - z velocity 
+x - x coordinate 
+y - y coordinate 
+z - z coordinate 
+Summary Report on BAASS UAP Analysis Capabilities Page 103 
+November 23, 2010

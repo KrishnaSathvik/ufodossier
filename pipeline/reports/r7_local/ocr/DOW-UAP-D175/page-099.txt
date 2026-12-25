@@ -1,0 +1,42 @@
+5. SUMMARY AND CONCLUSION 
+Compressible and incompressible fluid flow, dynamics, acoustics and radar theory all were 
+provided in this report to give the reader a brief overview and understanding of the numerous 
+physical equations that may be applied to reported UAP and USO behavior. Numerical solutions 
+to these partial differential equation systems (many of which do not posses analytical or closed 
+form solutions) which describe the physics of the event are achieved with millions ofelements to 
+model the object domain and medium. Each element may have numerous sets of coupled 
+physical equations that need be solved by passing through many different computational 
+iterations until convergence is achieved. BAASS is one of the few companies possessing the 
+expertise, computer software and computational platforms to achieve such sophistication in 
+numerical studies of UAP. 
+Compressible fluid fl ow analyses were performed to calculate and visualize the steady state 
+pressure, temperature and Mach number contou rs around two non- conventional craft shapes. A 
+solid disc shaped object descending through the air into a body of liquid was investigated to 
+provide visual simulation of the distmbancc produced on the surface of the water through use of 
+incompressible fluid fl ow. The USO analyses were performed using a full harmonic acoustics 
+simulation and a spherical UAP RCS model was completed using a fu ll harmonic 
+electromagnetic simulation. For the individual summary and conclusions of each analytical and 
+numerical study, see Sections 4.1.2, 4.1.4, 4.1.7, 4.2. 1.1, and 4.2.3.1 ofthis report. 
+From a more general perspective, BAASS was created in 2008 in order to facilitate the long term 
+research and development of novel and emerging future technologies worldwide as they 
+specificall y relate to air and spacecraft.. A large component of the BAASS mission is to study in 
+depth the performance characteristics of UAP and USOs. From the data accrued, it is also 
+BAASS's mission to produce a Threat Assessment of UAP and USO performance and 
+capabilities. As a first step in accomplishing this mission BAASS has I) acquired significant 
+fie ld data collection capabilities, both human and instrumented, 2) bui lt the largest known UAP 
+performance and behavior Data Warehouse in the world and 3) acquired advanced computational 
+ability to analyze the data accrued. 
+Research and development necessary for the procurement of the technology required for 
+advanced space and weapons systems are conducted through use of computational Multiphysics 
+FEA, development of computer code, experimentation, material science testing and 
+manufacturing of prototypes in both BAASS in-house and collaborating faci lities and 
+laboratories. Academic areas of concentration include Computational Fluid Dynamics (CFD), 
+Heat Transfer, Nuclear Engineering, Electromagnetics and Radio Frequencies (RF), Theoretical 
+and Computational Physics, Biological Sciences and Chemistry. 
+Theoretical and computational applications, as well as experimentation on components of 
+non-conventional propulsion systems is under way to provide for future development of vehicles 
+that are capable of operating in the atmosphere, under water and in space. Operation of the 
+vehicle in different mediums, as well as a goal of hypersonic flight would provide superior 
+performance in its abi lity to reach intended targets, faster delivery of weapons, greater effective 
+Summary Report on BAASS UAP Analysis Capabilities Page 98 
+November 23,2010

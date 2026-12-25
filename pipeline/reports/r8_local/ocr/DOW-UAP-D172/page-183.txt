@@ -1,0 +1,22 @@
+Titis infou11atio11 is r,repriet:wj and euunot be di11se111i11<11ed or ti"Sed 
+\\ithout paio, nlittcu cu11sun fhnu the Ope,-ntiug \tlw1ngc1 ofOi\i-\:SS.Jt. 
+o Sensor Suite 
+• Visual, IR, near-lR, and UV spectra 
+• Microwave band detection 
+• Radio band detection 
+• EMI detection in electronics emission band 
+I RADAR 
+• LIDAR (light Detection and Ranging) 
+• Audio 
+• Radiation (gamma, beta, alpha) 
+1843(a)(2) ---
+........... ..................................... ...... • •·· Gravimeter· (perl····· le-mail) 
+• Design Flowdown Charte- This design flowdown is what I have identified as 
+the order of design process. Work can only start on the next level once 
+requirements and design of the previous level have been defined. 
+The following (figure 14), represents a first level iteration of the design of 
+the sensor package. Additional iterations have produced changes and subsequent 
+removal of some hardware items from the package. The initial designs are 
+included here as a good summary of the iterative engineering process. As of July 
+30, the design is nearing completion. 
+Page 177

@@ -1,0 +1,59 @@
+03
+2025-UAP-0003
+
+STRIKE FIGHTER SQUADRON 11 - VFA-11 (NO9560) Page Determined to be Unclassified
+ALL CVN Class Ships and ISICs () Reviewed by Director, DRMD
+
+ALL DDG Class Ships and ISICs () IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+ALL FFG Class Ships and ISICs () Date: 09/24/2025
+
+ALL HORNET AIRCRAFT ACTIVITIES () DUSN(M)
+
+ALL ATC ACTIVITIES () DRMD
+
+Authority: FY 24 NDAA, now codified at 44 U.S.C. 2107
+Date: 09/24/2025
+Released in Part: X
+
+ALL ROTARY WING AIRCRAFT ACTIVITIES ()
+ALL AMPHIBIOUS SHIPS (Aviation Only) ()
+
+ALL TACAIR AIRCRAFT ACTIVITIES () Case Number: 313UAP000003
+ALL UAV COMMANDS () Reason: 44 U.S.C. 2107 § 1843(a)(3)
+ALL CG Class Ships and ISICs () UAP Records Collection (44 U.S.C. 2107 note), 2025 Release
+
+Classification: UNELASSIFIED-FOR OFFICIAL USE ONE (FOUC)
+
+From: STRIKE FIGHTER SQUADRON 11 - VFA-11 NO9560
+Subject: HAZARD REPORT OF, Unidentified aerial vehicles operating in W-72 without coordinating with controlling
+agencies., Class HAZARD FLIGHT, General Hazard HAZARD - GENERAL
+
+This report is for-effieiat-use-only({FOUG), may contain privaey-and/er-privileged: information and is not to be released
+to any other activity or organization, or used for any purpose other than safety, without the written permission of
+the Commander, Naval Safety Center.
+References:
+A. OPNAVINST 3750.6 SERIES
+B. JAGINST 5800.7 SERIES
+
+1. General Information:
+A. Hazard Severity: HAZARD. Classification: FLIGHT HAZARD - GENERAL
+B. WESS Serial Number: 1398374727732
+C. Local Serial Number: 09-14
+D. RAC: 03e MODERATE RISK
+E. Endorser:
+F. Event: Operating in exclusive-use W-72 Ait 2A and 2B, Hazard aircrew (HAC) noticed two radar trackfiles
+in 2A that were not communicating with the controlling agency or other aircraft. Radar indicated Hazard
+Unidentified Aerial Device (HUAD) 1 at 0.0 Mach and 15 thousand feel. HUAD2 indicated 12 thousand feet
+traveling at 0.0 Mach. HAC used multiple on-board sensors to verify that HUAD1 and HUAD2 were small IR
+significant objects and not false radar track files. While tracking HUAD2 on radar and forward looking
+infrared (FLIR,) two additional, non radar-significant objects, HUAD3 and HUAD4, were seen flying through
+the FLIR field-of-view at a high speed at a distance between the HAC and HUAD2., approximately 5 NM
+away.
+
+G. Hazard Dale. Local: April 23, 2014
+2062S -UAP- 6003
+
+FOR OFPRICIAL USE'ONTY™~
+This report 1s fer officzatuse only (FOU); may contain-privecy-encor-prmieged information and ts not to be released
+to any other activity or organization. or used for any purpose other than safety without the writlen permission of
+Commander. Navat Safety Center

@@ -1,0 +1,30 @@
+to populate the remaining CAPELLA data fields. BAASS will most likely only
+populate CAPELLA data fields for reports that are considered unidentified
+and of high strangeness. This project is expected to incur over 5,000 man-
+hours.
+
+. MUFON Case Management System Database. BAASS is currently working
+only with MUFON’s web-based CMS. BAASS is continuing efforts to acquire
+MUFON’s root database associated with their CMS. As part of the BAASS-
+MUFON Purchase Agreement, MUFON is in work entering their pre-CMS
+case files into an electronic database format. Once that is complete, BAASS
+anticipates acquiring the electronic database and then will restructure it to
+the CAPELLA format. This project is expected to incur 1000-1200 man-
+hours.
+
+Project Colares Database. BAASS is continuing research associated with
+Project Colares. As UAP events are identified they are input into the Project
+Colares database. This will continue until] BAASS completes Project Colares
+research.
+
+. Canadian Release Database. BAASS is continuing to analyze the
+information released by the Canadian government. As UAP case reports
+are identified they are input into the database. This will continue until
+BAASS completes analyzing the Canadian files.
+
+. United Kingdom Release Database. BAASS is continuing to analyze the
+information released by the United Kingdom. As UAP case reports are
+identified they are input into the database. This will continue until BAASS
+completes analyzing the United Kingdom files.
+
+Page 249

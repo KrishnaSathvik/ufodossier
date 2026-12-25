@@ -1,0 +1,48 @@
+Figure 53. Steady State Imaginary Component ofPressure (Pa) as a Function 
+ofRadial Distance (m) Plot for 10,000 Hz with 25 Elements per Wavelength 
+in Water....................................................................................................................... 80 
+Figure 54. Steady State Magnitude ofPressure (Pa) as a Function ofRadial Distance (m) 
+Plot for 10,000 Hz with 25 Elements per Wavelength in Water ................................ 81 
+Figure 55. Factors that Determine the Energy Returned by a Target... ........................................ 83 
+Figure 56. Effect of Distance from the radar to the Target on the· Power Density ....................... 84 
+Figure 57. Reduction in the Strength ofTarget Echoes with Range ............................................ 87 
+Figure 58. Geometry, Description and Maximum RCS .............................................................. 88 
+Figure 59. Radar Cross Section Comparison ............................................................................... 89 
+Figure 60. Mesh of½ Symmetry UFO Sphere with 25 Elements per Wavelength ..................... 90 
+Figure 61. Mesh of ½ Symmetry UFO Sphere with 50 Elements per Wavelength ..................... 91 
+Figure 62. Normalized radar Cross Section Plot for a ½ Symmetry IO m Metallic 
+Sphere with a 1 m Dielectric Coating in Decibels for 300 MHz and 25 
+Elements per Wavelength ........................................................................................... 93 
+Figure 63. Normalized radar Cross Section Plot for a½ Symmetry 10 m Metallic 
+Sphere with a 1 m Dielectric Coating in Decibels for 300 MHz and 
+Figure 64. Electric Filed Contour in V/m for a½ Symmetry 10 m Metallic Sphere 
+50 Elements per Wavelength ...................................................................................... 95 
+with a I m Dielectric Coating in Decibels for 300 MHz and 25 Elements 
+per Wavelength ........................................................................................................... 96 
+Figure 65. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 66. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 67. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 100 mph 
+Figure 68. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 69. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 70. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 200 mph 
+Figure 71. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 300 mph 
+Figure 72. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 300 mph 
+Figure 73. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 300 mph 
+Figure 74. Tic Tac Pressure at 1/6 Scale, Air Temperature 223K and 400 mph 
+Figure 75. Tic Tac Temperature at 1/6 Scale, Air Temperature 223K and 400 mph 
+Figure 76. Tic Tac Mach Number at 1/6 Scale, Air Temperature 223K and 400 mph 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 116 
+with Subsonic Inlet and Subsonic Outlet .................................................................. 116 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 11 7 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 117 
+with Subsonic Inlet and Subsonic Outlet .................................................................. 11 8 
+with Subsonic Inlet and Subsonic Outlet.................................................................. 118 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 119 
+with Subsonic Inlet and Subsonic Outlet .................................................................. 11 9 
+with Subsonic Inlet and Subsonic Outlet.. ................................................................ 120 
+with Mixed Inlet and Subsonic Outlet ...................................................................... 120 
+with Mixed Inlet and Subsonic Outlet ...................................................................... 121 
+with Mixed Inlet and Subsonic Outlet ...................................................................... 121 
+.. 
+Summary Report on BAASS UAP Analysis Capabilities Page 6 
+November 23, 2010

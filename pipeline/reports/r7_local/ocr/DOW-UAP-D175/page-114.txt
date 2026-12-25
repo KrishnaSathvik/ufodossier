@@ -1,0 +1,40 @@
+et,2,HF119,1,,,1
+mp,murx,1,1.
+mp,perx, | ,epsr
+mp,murx,2,1.
+
+mp,perx,2,1.
+
+| --- set up the geometry ---
+sphere,ra,rb,0,180
+sphere,rb,a,0,180
+
+vsel,all
+
+cm,vequi,volu
+block,-b,b,0,b,-b,b
+block,-c,c,0,c,-c,c
+vsbv,4,3,,delete,keep
+vsbv,3,vequi,,delete,keep
+csys,2
+
+vsel,s,loc,x,0,ra/2
+vdel,all
+
+alls
+
+csys,0
+
+vglue,all
+
+| --- meshing ---
+csys,0
+smrtsize,4
+
+! meshing
+esize,hl
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+Page 113

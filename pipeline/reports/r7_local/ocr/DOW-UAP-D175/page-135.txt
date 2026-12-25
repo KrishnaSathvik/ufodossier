@@ -1,0 +1,19 @@
+a,,..,.. 
+2.111,,.. 
+U18et004 
+2.07letOOI 
+1,m,,004 
+19NetOCM 
+(Pa) 
+Figure 101 . Cylinder Pressure at 1/6 Scale, Air Temperature 223K and 500 mph with Mixed Inlet and 
+Subsonic Outlet 
+....... 
+2.411..aDI 
+2Anet002 
+2.414etG02 
+2.3lle+002 
+2.317et002 
+Figure 102. Cylinder Temperature at 1/6 Scale, Air Temperature 223K and 500 mph with Mixed Inlet and 
+Subsonic Outlet 
+Summary Report on BAI\~S ll/\P Analysis C apabilitics Page 13-1 
+November 23. :?010

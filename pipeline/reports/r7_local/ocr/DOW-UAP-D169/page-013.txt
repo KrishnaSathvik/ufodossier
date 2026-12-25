@@ -1,0 +1,35 @@
+5 
+AAP Person ______Re.p-o.rtsb~-------- IClassification: 
+AN1: 51 FB1: 490 MA1: 383 CE1: 498 
+AN2 : 2 FB2: 5 MA2: 16 CE2: 44 
+AN3: 2 FB3: 0 MA3: 0 CE3: 20 
+AN4: 0 FB4: 0 MA4: 1 CE4: 20 
+ANS: 2 FBS: 2 MAS: 0 CES: 8 
+Multiple Witness Events: 819 Electro-Magnetic Effects Events: 99 
+Ground Traces Events: 36 Landing Events: 74 + 8 Possibles 
+Physiological Events: 81 Radar Events: 2 
+Lifeform Events: 42 Animal Reaction Events: 91 
+Memory Loss Events: 70 +4 Possibles 
+~1843(a)(2) IPilot Database 
+Summary: Database of international reports of anomalous activity observed by 
+pilots. Database was filtered to contain only unexplained phenomena. 
+Format: Capella 11-Screen 
+Total Reports: 485 
+Event Time line: 1942-2007 
+Statistics: 
+f P Pers __on___Repor.:tsbvj- !Classification: 
+AN: 40 FB: 198 MA: 245 CE: 0 
+Multiple Witness Events: 335 Military Events: 230 
+Electro-Magnetic Effects Events: 69 Radar Events: 152 
+Interacted with Aircraft Events: 174 Flight Safety Events: 185 
+Physiological Events: 14 
+3. Sign/ Grudge/Blue Book Database 
+Summary: Database of all cases reported as part of U.S. Air Force Operations 
+Sign, Grudge, and Blue Book. 
+Format: Capella 10-Screen 
+Total Reports: 13,123 
+Event Timeline: 1942-1969 
+Statistics: 
+11 
+This Information Is proprietary and confidential and ca1111ot be disse111i11ated 
+or used without prior written consent from the Operating Manager of 8AASS".

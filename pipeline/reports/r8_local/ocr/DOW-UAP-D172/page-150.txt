@@ -1,0 +1,34 @@
+17,is iAfermatieA is proprietary 8:flEI eMfl8! be Elissemiftll!CEI er used 
+without p1 i01 WI itteu co11se11t fion, the Ope1atiug MaHage, of BA ASS®.
+reliable way can be found to control and manipulate spins, spintronic devices 
+could offer higher data processing speeds, lower electric consumption, and many 
+other advantages over conventional chips including, perhaps, the ability to carry 
+out radically new quantum computations. 
+A spintronic device calls for efficient methods to generate, conduct, 
+process, and detect spin-encoded signals. We have reviewed the physics and 
+emerging applications of two principal spintronic phenomena - Giant 
+magnetoresistance (GMR) and Spin-Transfer-Torque (STT)o-which provide means 
+to detect (GMR) and manipulate (STT) the spin signals. GMR has already spawned 
+major technological change in the information storage industry with the usage of 
+GMR sensors and read heads and, along with Tunneling Magnetoresistance 
+(TMR), is expected to continue its domination in the detection of spin-encoded 
+signals. STT is a more recent development in spintronics, which provide an 
+efficient means to control and manipulate spin distributions on the nanometer 
+length scale as well as the picosecond time scale, thus positioning STT as the 
+method of choice for fast processing of spin signals in nano-devices. 
+What is the future of spintronic applications? A number of new spintronic 
+devices based on GMR and STT have been proposed. These include high­
+frequency (GHz) oscillators, sources, and detectors, and magnetic field sensors, 
+e.g., in non-volatile memories like Racetrack and STT Magnetic Random Access 
+Memory (STT-MRAM). In the foreseeable future, a great deal of fundamental 
+work remains to be done before we see commercial applications of these devices. 
+For memory industry, development of these spintronic applications may lead to a 
+universal memory which would combine cost benefits of DRAM, speed of SRAM, 
+and non-volatility of Flash RAM. Potentially all logic operations on a chip can be 
+carried out by manipulating spins in metallic systems instead of manipulating 
+charges in semiconductor transistors, as in conventional microchips, and, 
+moreover, could be combined on-chip with a universal memory. This would 
+result in a new sca lable and radiation resistant electronics, computers, etc. The 
+resistance to radiation would be of particular interest for aerospace applications, 
+because the radiation in space is known to severely damage conventional 
+Page 144

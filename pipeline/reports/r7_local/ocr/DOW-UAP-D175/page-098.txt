@@ -1,0 +1,16 @@
+4.2.3.1 Summary and Conclusions of RCS Analysis 
+A successful analysis of a spherical UAP RCS was conducted using a full harmonic 
+electromagnetic simulation. Upon inspection of the values of normalized RCS at 90°, the dB 
+shown in Table 4 and Table 5, it is apparent the FEA model solution was mesh independent with 
+a pressure of -0.64801 E+0l dB for the 25 element per wavelength model and -0.66390E+0l dB 
+for the 50 element per wavelength model. In the runs performed, the 25 element per wavelength 
+model showed sufficient accuracy and reasonable computation times. The normalized RCS plots 
+and electric field contour illustrate the variation of RCS dB and V /m values over a range of0 to 
+180°. As one would expect, the values are largest at the point of incident of the radar wave and 
+some reflection and also decrease in magnitude were witnessed around the sphere. Various 
+shapes of UAPs may be evaluated for RCS and the resulting electric field due to an incidental 
+radar wave is also attainable. This information may be used in the future for cases reported to 
+determine the prominence of an object's expected RCS and whether similar radar returns were 
+received. 
+Summary Report on BAASS UAP Analysis Capabilities Page 97 
+November 23, 2010

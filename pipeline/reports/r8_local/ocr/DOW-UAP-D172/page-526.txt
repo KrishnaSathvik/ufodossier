@@ -1,0 +1,39 @@
+Column M WHO SAW IT? Witnesses Data Type: Text 
+The full name (las1, firs1 middle) of the primary witness observing or reporting the event. If the las1 or 
+first name is not known, input a question mark "?". If middle name or initial is not known, do not input 
+anything. For example, if a witness' name i input If witness is 
+1 843(a)(2)onlyr.eported asl- ·- -· - L input "?J :=-t-'- _---- ---- -- -- - 1843(a)(2) - ····-
+Column N WHO says so? Data Type: Text 
+The source of information used to input data. The source may be an investigator or other person, a 
+website report, etc. Sources are usually not witnesses. 
+ColumnoO Other sources Data Type: Text 
+List number of additional witnesses other than the primary witness listed in column M. Use the same 
+naming convention as in column M. Al.so input additional sources of information not indicated in 
+column N, such as newspaper or internet articles. Provide amplifying information as required. 
+SCREEN 3 QUALITY CONTROL 
+Column P Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column Q WHERf? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column R Region code Data Ty pe: Text 
+The three character identifier for the region of the world in which the event occurred. Identifiers 
+include: 
+AFR Africa ASP A.sia -South Pacific CAM Cenil:ral America 
+EEU Eastern Europe MDE Middle East NAF North Africa 
+NAM North America NEU Northern Europe SAF South Africa 
+SAM South America SEA Southeast Asia SEU Southern Europe 
+WEU Western Europe 
+Column S Country code Data Type: Text 
+The two character identifier for the country in which the event occurred. Country codes are per ISO 
+-3166-1 and the corresponding ISO 3166-1oalpha-2 code elements. 
+Column T State or Province DataType: Text 
+The two character identifier for the state or province in which the event occurred. 
+Column U Julian date Data Type: Number 
+The seven digit numerical code which identifies and distinguishes the particular date (by date, month, 
+and year) the event occurred. If date of event is not known, this field is left blank. If the date of 
+occurrence falls within a date range, the first date of occurrence, or the first date in the range is input. 
+Decimal points are not used in the Julian date to indicate time. 
+Column V Time zone Data Type: Number 
+The positive or negative numerical code that identifies the local time zone where the event occurred 
+from Greenwich Mean Time (GMT). 
+Appendix 3

@@ -1,0 +1,44 @@
+‘This Gibran is Proprictaly and tannotbe disseminated ottused
+
+The specifications for the above sensor suite are summarized in Table IV:
+
+Sensing Capabilities
+
+EM Spectrum Analyzer
+
+Gyroscope - 3-axis_
+
+m+l- 150 deg/sec F in each
+axis
+
+aiaal
+
+Aub Microphone _ \ ~_20Hz to 20KH2
+
+Day/Night Cameras for 360P | 80 feet w/IR illumination
+self observation
+
+Table IV: Specifications of the sensor suite
+
+1 843(a)(2) an Earthtech subcontractor and engineer offered the
+
+following suggestions, critique and discussion on the BA team COTS instruments.
+1843(a)(2)
+
+thinking about and designing sensor packages for capturing data from these
+events. As such, MezaeleeB1@aniscussion is included as an example of the thinking
+necessary behind the design of instrumentation for capturing fleeting and
+
+ephemeral performances of advanced aerospace technologies:
+
+in addition to being an accomplished engineer, also has spent decades
+
+Magnetic/electric fields: The Tek SA2600 appears to fill the requirements
+for a wide-band electric and magnetic field meter. | say electric >and< magnetic
+because depending on the design of the antenna, you can measure primarily the
+electric field "E" using one type of antenna (eg an electric dipole field using a
+simple dipole or whip appropriately sized for the frequency range of interest), and
+magnetic "H" using another type of antenna (eg an electrostatically-shielded loop
+antenna of appropriate dimension for the frequency band of interest).
+
+Page 182

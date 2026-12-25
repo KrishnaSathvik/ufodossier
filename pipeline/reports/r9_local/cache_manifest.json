@@ -1,0 +1,634 @@
+{
+  "generated_at": "2026-12-25T08:32:35.053638+00:00",
+  "release": 9,
+  "ok": 78,
+  "err": 0,
+  "total_bytes": 389164555,
+  "results": [
+    {
+      "external_id": "DOW-UAP-D215",
+      "status": "exists",
+      "byte_size": 1861494,
+      "sha256": "8d7f2dc4826d74ab7b83a19a44e458311a006055d278a716293073c4aee96b80",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D215-Air_Intelligence_Information_Report_Washington_D.C-1952.pdf",
+      "title": "DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D218",
+      "status": "exists",
+      "byte_size": 248151,
+      "sha256": "02e06cf63809e557eeb2b93072f5ab415f578e01d62d5b0d8d38d4fb88db4bc1",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D218-Air_Intelligence_Information_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D226",
+      "status": "exists",
+      "byte_size": 1671685,
+      "sha256": "392953c63f37a220c87ec96d251bca3f708bccf35588dbbeb6c3e85a83dcfc93",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D226-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D233",
+      "status": "exists",
+      "byte_size": 495020,
+      "sha256": "c811e22e4fe1a2abc55570a6199b6c2eb0349e2f29323457c3ca9f58b21a66fb",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D233-Excerpt_from_USAF_UFO_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D245",
+      "status": "exists",
+      "byte_size": 636150,
+      "sha256": "588f60dbb0cda122196a30e8fb9e52bfd4b1e77ef038d75042ee5e38df0e4656",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D245-Flying_Object_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D245, Flying Object Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D250",
+      "status": "exists",
+      "byte_size": 6240949,
+      "sha256": "0e0f19177915bde0d6bd71630fe413a5457bdfc735c3642183e3967c61aa600f",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D250-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D251",
+      "status": "exists",
+      "byte_size": 1306946,
+      "sha256": "6d97a1f5dcc182eab126e32f022bc49ac77b33c74f716ee04d33e2def9677ede",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D251-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D258",
+      "status": "exists",
+      "byte_size": 743641,
+      "sha256": "2513f749fba8ed9d4110e16f60f1d44e9135e62207a606a6339799192362b382",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D258-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D261",
+      "status": "exists",
+      "byte_size": 3080736,
+      "sha256": "1cc91540e551bbe59900317a48457b80911869bee39abcefad45d92d01a8ac3c",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D261-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D276",
+      "status": "exists",
+      "byte_size": 935922,
+      "sha256": "5fbe4d7d9b71cc847cfcc916b7bf95fed6c27880379917c60ed530713d239dce",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D276-MFR_Reviewed_UAP_Smoke.pdf",
+      "title": "DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026"
+    },
+    {
+      "external_id": "DOW-UAP-D214",
+      "status": "exists",
+      "byte_size": 107056367,
+      "sha256": "f910ee9ef3a49215f30b03cf3b0947ac293f6775e1b4930b237f36383d47aeb7",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D214-US_Air_Force_Flying_Discs_File-1952.pdf",
+      "title": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D216",
+      "status": "exists",
+      "byte_size": 1165604,
+      "sha256": "25347be573c26bce89d41140bb4b03a7ac5a3972b5097bd1f96ab50688e8b6c6",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D216-%20Air_Intelligence_Information_Report_Washington_%20DC-1952.pdf",
+      "title": "DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D217",
+      "status": "exists",
+      "byte_size": 927010,
+      "sha256": "0a8abba4c15346fbdcd79b1a0ca8077b3d1bf79f189b0626499a5697fc524bfd",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D217-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D219",
+      "status": "exists",
+      "byte_size": 1086994,
+      "sha256": "2aec9f780c7990fd0cab4aa082b7fa50405b536858f4fe88c81dd28239c612f0",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D219-%20Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D220",
+      "status": "exists",
+      "byte_size": 1455831,
+      "sha256": "fba3d122edc3f175d607489cd068c2d6ea803923fb63569c64fd5d371483e02f",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D220-Air_Intelligence_Information_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D221",
+      "status": "exists",
+      "byte_size": 25467579,
+      "sha256": "b4a933eea0c29a1c3e0f5cb6c0478bbc053911fc0f5c88158fc8fd1b0aadd10e",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D221-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D222",
+      "status": "exists",
+      "byte_size": 781337,
+      "sha256": "ef512270fb5b4141bbd34615d1ce7c7560871f9b25a81ed0444e2f5073db32b7",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D222-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D223",
+      "status": "exists",
+      "byte_size": 637743,
+      "sha256": "775883456a385e1e8635c384e908e4ec31bcf0a26c7b3c7f16e21d42e335d7b5",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D223-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D224",
+      "status": "exists",
+      "byte_size": 822546,
+      "sha256": "44bd83c40d387d97c8e30134cd0a7cec92896881df5b6f5452d3929b59b6e8f3",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D224-Air_Intelligence_Information_Report_%20Virginia-1952.pdf",
+      "title": "DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D225",
+      "status": "exists",
+      "byte_size": 2204220,
+      "sha256": "deaadd136ab547b9978494af6added51fe2e55671111e0de7a078cd286bd518b",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D225-Air_Intelligence_Information_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D227",
+      "status": "exists",
+      "byte_size": 3811315,
+      "sha256": "6102f70bd6b13a75d43a428753e977ab0aef9e9a57b8dd4da37ae41dc3eaf35a",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D227-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D228",
+      "status": "exists",
+      "byte_size": 5659783,
+      "sha256": "7a26707375e7d1021e463830114444f372d7d22994c81ce3d36cb01dab10825d",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D228-Air_Intelligence_Information_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D229",
+      "status": "exists",
+      "byte_size": 730989,
+      "sha256": "30fd5188df68040f333924d04f9734b788bbc582aaac44ef984e5c31fa17d785",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D229-Flying_Object_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D229, Flying Object Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D230",
+      "status": "exists",
+      "byte_size": 711780,
+      "sha256": "be6de5db6f32b63619af9c5c1e444d04cc6787c004bb061131cbeb8076521d68",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D230-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D231",
+      "status": "exists",
+      "byte_size": 830542,
+      "sha256": "ebc59234455584cc39dc5ea8d7eff300c1d754afc259466e6b88bdeed32382d6",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D231-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D232",
+      "status": "exists",
+      "byte_size": 4678927,
+      "sha256": "dd4ce28e0489c989660daca87c859ad35376c682ca6efd6d7f71381e918b7846",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D232-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D234",
+      "status": "exists",
+      "byte_size": 753390,
+      "sha256": "9f9638c1666cf27d059ff25912502da9cfc570512ba16112f80a0eb61a4137db",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D234-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D235",
+      "status": "exists",
+      "byte_size": 483674,
+      "sha256": "8b062703c65ac4f4707cea2a050e91dd72ff5e4123dcc94cf04b92f417e2bb57",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D235-Flying_Object_Report_Virginia_and_West_Virginia-1952.pdf",
+      "title": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D236",
+      "status": "exists",
+      "byte_size": 596825,
+      "sha256": "61a1b0df6a23f419231043265b7a2c91fe25e9e6c9a6bd68a848784dfc8a15f6",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D236-Flying_Object_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D236, Flying Object Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D237",
+      "status": "exists",
+      "byte_size": 528621,
+      "sha256": "f06d7e88e5dcb83f8e9b2c7a333209b09a3d24b892f0b273d2e0195b3bca0135",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D237-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D238",
+      "status": "exists",
+      "byte_size": 427367,
+      "sha256": "ce9c0d59d004abc754b8b29ef82a6528e40d0d964f55c3c815da47bf3ac186d5",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D238-%20Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D239",
+      "status": "exists",
+      "byte_size": 463440,
+      "sha256": "7c9e21468deac99eb40ed13d64615c4a3977cc56e4653b89ba13750ac32131f1",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D239-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D240",
+      "status": "exists",
+      "byte_size": 529947,
+      "sha256": "ad325f2d883eb02b60b85ecd32ff9ee94bc4fd0bc4dac569ba61d7952323c6d0",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D240-Flying_Object_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D240, Flying Object Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D241",
+      "status": "exists",
+      "byte_size": 535625,
+      "sha256": "646a8dfe1f0ef28a488243c2f098c18648b2583e699c6b7386fd1a3e8358a1a9",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D241-Flying_Object_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D241, Flying Object Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D242",
+      "status": "exists",
+      "byte_size": 698964,
+      "sha256": "4a362e425aa0af4924087569da777cfb7989435ff1b45f001554a11f87a3d45d",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D242-Flying_Object_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D243",
+      "status": "exists",
+      "byte_size": 512132,
+      "sha256": "cb235060b437ac82b6f0c16da1b99c8ce1b572aabcc0cd298087922df5f74a0c",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D243-Flying_Object_Report_Maryland-1952.pdf",
+      "title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D244",
+      "status": "exists",
+      "byte_size": 542264,
+      "sha256": "7aa1679737651ec3fdcdf8b7883c3e8ea73ee100214318ad6812b6c0a3b621fc",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D244-Flying_Object_Report_Virginia-1952.pdf",
+      "title": "DOW-UAP-D244, Flying Object Report, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D246",
+      "status": "exists",
+      "byte_size": 486502,
+      "sha256": "f7dc80a623b92d1e593def383a1aeb7f0e7e8647610c18b66c77350d9d65c663",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D246-Flying_Object_Report_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D247",
+      "status": "exists",
+      "byte_size": 312289,
+      "sha256": "2aa001266e45f4f22686d6ad137fc655898bc3ac94524ee899ef9dbee0b49358",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D247-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D248",
+      "status": "exists",
+      "byte_size": 602013,
+      "sha256": "4d62e3a39324aac8e72f0727d32e03d068d9b4e9be3e24961a200635ce3478bf",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D248-Project_Blue_Book_Case_File_Maryland-1952.pdf",
+      "title": "DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D249",
+      "status": "exists",
+      "byte_size": 5201119,
+      "sha256": "cf1c9295e9649c9ac7175fbcbbc0046ad5cb987019a60cc6895e63d826e1a78e",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D249-Project_Blue_Book_Case_File_Maryland-1952.pdf",
+      "title": "DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D252",
+      "status": "exists",
+      "byte_size": 349338,
+      "sha256": "093ba11b5ee9beb5427afc025308bed80fef87b94ee95fe36c36e9073df0ab5d",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D252-Project_Blue_Book_Case_File_Washington_%20DC-1952.pdf",
+      "title": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D253",
+      "status": "exists",
+      "byte_size": 402799,
+      "sha256": "7dd0383cbad8373ee454e0a8142138439b7c337db71aab7494d60804ffb405d6",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D253-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D254",
+      "status": "exists",
+      "byte_size": 514467,
+      "sha256": "dcf360c838ba12bb18e064e1eb064aeaa572e6c45dea9dd484970cbc1e07cf87",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D254-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D255",
+      "status": "exists",
+      "byte_size": 119833,
+      "sha256": "a7d8a5e4264e71dd97f39d5ed3e77ab6f70dec3e45545a5f4f3b948a60a756eb",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D255-Project_Blue_Book_Case_File_Washington_%20DC-1952.pdf",
+      "title": "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D256",
+      "status": "exists",
+      "byte_size": 262682,
+      "sha256": "893088398eb09c0cfcfc923ca2f65f5862ac5c67f3903be84ebdad63a7b7bce2",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D256-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D257",
+      "status": "exists",
+      "byte_size": 1241748,
+      "sha256": "631ddcfaf6c4933df5e8ecd8186b668d8c581ad38422f164927bd8cd4f8aa1f8",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D257-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D259",
+      "status": "exists",
+      "byte_size": 449943,
+      "sha256": "6e23a6708ccd51886659401014d2dd1595f065e3957c1d68f7d9339cf9bcfe5a",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D259-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D260",
+      "status": "exists",
+      "byte_size": 981991,
+      "sha256": "57bf9bf27581e0df8f21a438da3cb2e2b9639497c2f227a33ee3b896641fc603",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D260-Project_Blue_Book_Case_File_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D262",
+      "status": "exists",
+      "byte_size": 412283,
+      "sha256": "8a36a0e644e7651c2f759d791050f5a22c7b3912d3714388989ac8bbb9604e79",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D262-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D263",
+      "status": "exists",
+      "byte_size": 425512,
+      "sha256": "a0b5377c1f0832709c28d96a1b5e509d2dab71abdf0612b11fd951145a5d20de",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D263-Project_Blue_Book_Case_File_Virginia-1952.pdf",
+      "title": "DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D264",
+      "status": "exists",
+      "byte_size": 1594430,
+      "sha256": "536a5ecadf244767f3943be53ae1fa09fe2ce65aaf83c737cff270562aee56ea",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D264-Project_Blue_Book_Case_File_Washington_%20DC-1952.pdf",
+      "title": "DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D265",
+      "status": "exists",
+      "byte_size": 66918110,
+      "sha256": "e1a178f07e1eb82333fee5bcbcf41fc93f79d2fd38ba0d480ff01fd18bbddd28",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D265-Project_Blue_Book_July_1952_File_Folder_1_%20Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D266",
+      "status": "exists",
+      "byte_size": 36815989,
+      "sha256": "9bcc0e7ce16424969228bd5b03ef545829e03bcc5406d028418bdfc675bc55dc",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D266-%20Project_Blue_Book_July_1952_File_Folder_2_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D267",
+      "status": "exists",
+      "byte_size": 340096,
+      "sha256": "7ca0c7a9d675597ff66d228df7318c7de5106d612122f668491691e7abbb2db7",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D267-General_Samford_Press_Conference_Transcript_Washington_DC-1952.pdf",
+      "title": "DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D268",
+      "status": "exists",
+      "byte_size": 296310,
+      "sha256": "b84d5ba1a5c2d0b4d052387b193d47088eaf3d1c7be87e33b382c34fe1e86f01",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D268-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
+      "title": "DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013"
+    },
+    {
+      "external_id": "DOW-UAP-D269",
+      "status": "exists",
+      "byte_size": 253240,
+      "sha256": "68862d656d7fab849e34e64a38588b06231829bfa1f40d4220e5afe326db1dec",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D269-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
+      "title": "DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013"
+    },
+    {
+      "external_id": "DOW-UAP-D270",
+      "status": "exists",
+      "byte_size": 316567,
+      "sha256": "98e041ef2859863db2ef83b8eb21d562604177a81e0162e8e4feabbf060fb35d",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D270-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
+      "title": "DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014"
+    },
+    {
+      "external_id": "DOW-UAP-D271",
+      "status": "exists",
+      "byte_size": 240713,
+      "sha256": "0219dad0c0d3e75bd31e638d9e5d0d670040b96cf72236ff24c925105e9e311e",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D271-US-Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
+      "title": "DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013"
+    },
+    {
+      "external_id": "DOW-UAP-D272",
+      "status": "exists",
+      "byte_size": 255785,
+      "sha256": "903abb5ac33b943d514a2f92ef625c87e7907136e4109c06d4d97284ee0805e1",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272-%20US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
+      "title": "DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014"
+    },
+    {
+      "external_id": "DOW-UAP-D273",
+      "status": "exists",
+      "byte_size": 321356,
+      "sha256": "a23d5887aefe89e9e29b1e220234828dffc83eb2cf4ca6eae188d860fa0367c0",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
+      "title": "DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014"
+    },
+    {
+      "external_id": "DOW-UAP-D274",
+      "status": "exists",
+      "byte_size": 186771,
+      "sha256": "df279eb59d1a57e62dd8817b748371768b50f3290a34bd245b6e3149da4baa7f",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D274-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2019.pdf",
+      "title": "DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019"
+    },
+    {
+      "external_id": "DOW-UAP-D275",
+      "status": "exists",
+      "byte_size": 203441,
+      "sha256": "168f927d0a316059e5548adb5903e2f3304657868c59a9e9fc7d6d1d6983bd15",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D275-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
+      "title": "DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014"
+    },
+    {
+      "external_id": "DOW-UAP-D277",
+      "status": "exists",
+      "byte_size": 87529605,
+      "sha256": "9503509c9a195915f58d6510c0d58f568eb871a00482be688db7ed92fe4f6ade",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D277-Flying_Sacuers_March_1948_to_July_1952.pdf",
+      "title": "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952"
+    },
+    {
+      "external_id": "FAA-UAP-D001",
+      "status": "exists",
+      "byte_size": 42046,
+      "sha256": "83be26d5e24c8b0e4d6015754c1bfcdfef404efa382fc1839996be9879ea7da7",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D001-SkyWatch_Incident_Report_Atlantic_Ocean-2015.pdf",
+      "title": "FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015"
+    },
+    {
+      "external_id": "FAA-UAP-D002",
+      "status": "exists",
+      "byte_size": 134172,
+      "sha256": "877bcdb6f06da55a30f44ab302b1717daab9ae6cbcc9cee053a5b5e048467e06",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D002-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
+      "title": "FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016"
+    },
+    {
+      "external_id": "FAA-UAP-D003",
+      "status": "exists",
+      "byte_size": 37179,
+      "sha256": "d89f479465e82fa928366159fca7abfdc70f6d5c2b36b5bb061135a76a71fe89",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D003-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
+      "title": "FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016"
+    },
+    {
+      "external_id": "FAA-UAP-D004",
+      "status": "exists",
+      "byte_size": 36640,
+      "sha256": "f9e2e45ed144741fffd082f6a56183824cc6e97fd117a0a8b4c9797b96e8bddd",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D004-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
+      "title": "FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016"
+    },
+    {
+      "external_id": "FAA-UAP-D005",
+      "status": "exists",
+      "byte_size": 31427,
+      "sha256": "bad1c2ea8514352d74468a4ca6fdaf8db2db15d64d30c46856720d0a1be3abc0",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D005-SkyWatch_Incident_Report_Atlantic_Ocean-2020.pdf",
+      "title": "FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020"
+    },
+    {
+      "external_id": "FAA-UAP-D006",
+      "status": "exists",
+      "byte_size": 36049,
+      "sha256": "adc524f76d0752104b7de33f00818bbc4d5859866751d1e356e15ac0910eda0c",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D006-SkyWatch_Incident_Report_Pacific_Ocean-2022.pdf",
+      "title": "FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022"
+    },
+    {
+      "external_id": "FAA-UAP-D007",
+      "status": "exists",
+      "byte_size": 109996,
+      "sha256": "b0c89c841cc35b2882660c6be912b5d4284042c83a3537596273ae33fa2dd430",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D007-SkyWatch_Incident_Report_Virginia-2023.pdf",
+      "title": "FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023"
+    },
+    {
+      "external_id": "FAA-UAP-D008",
+      "status": "exists",
+      "byte_size": 30751,
+      "sha256": "c806cf137625c535a0f8afe6e9c013594abe1fcb37e7b11ac490e012533e50c2",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D008-SkyWatch_Incident_Report_Vermont-2023.pdf",
+      "title": "FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023"
+    },
+    {
+      "external_id": "FAA-UAP-D009",
+      "status": "exists",
+      "byte_size": 36379,
+      "sha256": "f4e32ad8b05c42585cd8c281e00eb5823e007c4139a62dc3ad0e595477fa5c5e",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D009-SkyWatch_Incident_Report_Arizona-2023.pdf",
+      "title": "FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023"
+    },
+    {
+      "external_id": "FAA-UAP-D010",
+      "status": "exists",
+      "byte_size": 32906,
+      "sha256": "1ae5f177db6ecca39f3960b7f6f65cc2e97bbbba0a7bca2a0091a6902908c515",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D010-SkyWatch_Incident_Report_California-2023.pdf",
+      "title": "FAA-UAP-D010, SkyWatch Incident Report, California, 2023"
+    },
+    {
+      "external_id": "FAA-UAP-D011",
+      "status": "exists",
+      "byte_size": 29533,
+      "sha256": "1c47e3578396b739c99755972c81de70f06d3166bd3e937b70a09a383ffb06b3",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D011-SkyWatch_Incident_Report_Florida-2024.pdf",
+      "title": "FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024"
+    },
+    {
+      "external_id": "FAA-UAP-D012",
+      "status": "exists",
+      "byte_size": 106000,
+      "sha256": "60e640a9d1bf40d8b9f4eaccbb22a1b3a8b16bda278f52b7bc4047b612931faa",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D012-SkyWatch_Incident_Report_California-2024.pdf",
+      "title": "FAA-UAP-D012, SkyWatch Incident Report, California, 2024"
+    },
+    {
+      "external_id": "NARA-UAP-D001",
+      "status": "exists",
+      "byte_size": 72909,
+      "sha256": "753962c11478655fa71591a656d9f7e1c7f33fe799a0401dedad879a03ce3499",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D001-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_UFO_Recovery_2006.pdf",
+      "title": "NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006"
+    },
+    {
+      "external_id": "NARA-UAP-D002",
+      "status": "exists",
+      "byte_size": 72126,
+      "sha256": "9247249ff6bc55c63df41484f72c4475939c9ce179918b9f665cea827a60cd23",
+      "url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D002-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_a_Flying_Disk_Observation_2004.pdf",
+      "title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004"
+    }
+  ],
+  "errors": []
+}

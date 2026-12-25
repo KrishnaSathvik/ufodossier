@@ -1,0 +1,35 @@
+Physiological Events: 740 Animal Reaction Events: 570 
+Electro-Magnetic Effects Events: 1121 
+5. MUFON Case Management System Database 
+Summary: Database of cases reported to MUFON via their web-based reporting 
+system initiated in mid-2003. Does not contain MUFON's 13,000 reports received 
+from 1969 through mid-2003. 
+Format: Web-based Database 
+Total Reports: 15,381 (as of February 23, 2009) 
+Event Timeline: 1890 - 2009 
+Statistics: 
+A.AP Person 
+"''''""'" -- ..... ' Reports b,~5 Flassification: 
+ANl: =544 FBl: =2980 MAl: :::1606 CEl: =1691 
+AN2: 87 FB2: 78 MA2: 70 CE2: 135 
+AN3: 62 FB3: 46 MA3: 20 CE3: 156 
+AN4: 33 FB4: 53 MA4: 31 CE4: 145 
+ANS: 12 FBS: 6 MAS: 12 CES: 10 
+Hoax Events: :::800 
+Identified Natural Phenomena Events: ==396 
+Identified Man-made Object Events: :::640 
+Identified (Other) Events: ==836 
+Insufficient Data Events: :::2850 
+Entity Events: :::3828 
+Events within 500 feet of Witness: :::3816 
+Events within 20 feet of Witness: :::817 
+Reports in 2008: 5969 
+6. BAASS Database 
+Summary: The BAASS database will contain all documentation associated with 
+current and future BAASS case studies. 
+Format: Capella 11-Screen 
+Total Reports: 0 
+Event Timeline: 2009 - TBD 
+13 
+This information 1s proprietary and confldentlal and ca1111ot be disse11,i,;ated 
+01 used without prior written consent from the Operating Manager of BAASS8 .

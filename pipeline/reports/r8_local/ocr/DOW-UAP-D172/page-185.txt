@@ -1,0 +1,33 @@
+I his information is proprictaq nod cannot he disseminated or 11scd 
+,� itl,out p, io, ,11 ittcn co11:sc11t ltom the Oper,tli.ig Mftllttt;er of BA,\SSs. 
+• LIDAR - Commercial packages are becoming increasingly 
+available. This would be an alternative to RADAR that would 
+not need government approval and can range any type of 
+object, metallic or otherwise. 
+• Audio - Omni-directional and directional microphones can be 
+fully supported. Omni-directional microphones paired with 
+steerable cameras can provide cleaner data for a particular 
+area of interest. 
+• Radiation - Dose rate counters can be had as COTS products. 
+This would not provide wide area coverage, but could be used 
+to trigger other sensors active. Steerability is an option as well. 
+o We are researching microwave band, RADAR, and gravimeter 
+sensing. Microwave band may be supportable in a first gen device. 
+RADAR will take considerable time to get approvals and certainly at 
+this early stage, is not considered practical. We are looking into the 
+details of this effort. LIDAR may still be an acceptable substitute; 
+however, it will not be able to distinguish metallic from non-metallic 
+objects and there are potential problems with the range. 
+Gravimeters do not appear to be available as COTS products, tlhough 
+we are continuing to research this. Building our own would not be 
+possible in the short term. Commercially available digital 
+accelerometers could be substituted, but would not have the same 
+fidelity. 
+o Power is going to be a major concern for this device. Our battery 
+supplier for Other BA projects, K2 Energy, builds a commercial 12.8V, 
+16AHr battery and charger pack. There is a packaged ruggedized 
+version of this available as well by a third-party company. We are 
+looking to this as well as other battery vendors as a power option. 
+The battery must be sized to provide adequate power for all 
+operations throughout night-time observation. This also implies that 
+Page 179

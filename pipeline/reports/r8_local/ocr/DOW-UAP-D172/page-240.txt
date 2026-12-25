@@ -1,0 +1,32 @@
+—-Fhis infermaties 45-preprictan-and_cannor be «Jisseminated or used __
+
+|
+
+[Psa Pilot Database Records
+1843(a)(2) a at —— |Cate gories
+
+Close Encounter Anomaly (AN)
+
+(ce) if ae
+
+Figure 17/ B43{a}{2) JPilot Database Records-|__—-]€ategories.._.1..___ 1843(a)(2)
+Multiple Witness Events: 335 Military Events: 230
+Electro-Magnetic Effects Events: 51 Radar Events: 150
+Interacted with Aircraft Events: 174 Flight Safety Events: 185
+
+Physiological Events: 13
+c. Sign/Grudge/Blue Book Database
+
+Summary: Database of ali cases reported as part of U.S. Air Force Operations
+Sign, Grudge, and Blue Book. This database has been transformed to CAPELLA
+format, but only contains data that was populated into the original database data
+fields. Reviewing individual case files to populate the remaining CAPELLA data
+fields is an ongoing project.
+
+Format: CAPELLA 10-Screen
+
+Total Records: 13,123
+Event Timeline: 1942-1969
+Statistics:
+
+Pape 234

@@ -1,0 +1,22 @@
+·nib i11f01 mation is propriettt.")' aml e:urngt lw dissemiaated or med 
+\\IChoui prior wii1cc11 cm.se11t fio111 the OpeffiliH!l, Mu1ager gf J:l IIASS® 
+AN EASY INTRODUCTION TO THE STATISTICAL DRAKE EQUATION 
+Abstract 
+In the field of SETI (Search for Extraterrestrial Intelligence) the standard 
+metric for the estimation of the likely number of intelligent civilizations in, say, 
+our galaxy is the classical Drake Equation first proposed by experimental radio 
+astronomer Frank Drake. The Drake equation consists of a product of seven 
+numbers, each an estimate of a key factor such as the number of stars in the 
+galaxy under consideration, the fraction of stars that have planetary systems, the 
+number of planets i1n a given system that are ecologically suitable for life, the 
+fraction of otherwis,e suitable planets on which life actually exists, etc. A corollary 
+issue for which the Drake equation finds application is an estimate of the distance 
+to the nearest ET civilization. 
+Here we provide a statistical generalization of the Drake equation. From a 
+simple product of seven numbers, the Drake equation is now turned into the 
+product of seven random variables. The key advantage of the generalization is 
+that a distribution and an error bar can now be associated with each variable in 
+the classical Drake equation. Statistical analysis then provides estimates for 
+questions of interest (such as mean distance to a signaling civilization) on the 
+basis of such statistical distributions with associated error bars. For the Milky 
+Page 133

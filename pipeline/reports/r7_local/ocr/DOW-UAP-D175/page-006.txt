@@ -1,0 +1,47 @@
+Figure 29. User Generated Cut Analysis Plane ............................................................................ 53 
+Figure 30. Animated Result, Fluid 2 Volume Fraction................................................................ 54 
+Figure 31. Total Pressure Around UAP ....................................................................................... 55 
+Figure 32. Water Surface Effects From Solid Impact.. ................................................................ 56 
+Figure 33. Water Surface Effects From Solid Impact (Side View) .............................................. 57 
+Figure 34. Mesh Plot for 1,000 Hz with 25 Elements per Wavelength in Water ......................... 61 
+Figure 35. Mesh Plot for 1,000 Hz with 50 Elements per Wavelength in Water ......................... 62 
+Figure 36. Contour Plot ofReal Component ofPressure (Pa) for t ,000 Hz 
+with 50 Elements per Wavelength in Water ............................................................... 63 
+Figure 37. Contour Plot ofReal Component ofPressure (Pa) for 1,000 Hz 
+Figure 38. Contour Plot of Imaginary Component ofPressure (Pa) for 1,000 Hz 
+Figure 39. Contour Plot of the Magnitude ofPressure (Pa) for 1,000 Hz 
+Figure 40. Steady State Real Component of Pressure (Pa) as a Function of Radial 
+Figure 41 . Steady State Imaginary Component of Pressure (Pa) as a Function 
+with 50 Elements per Wavelength in Water ............................................................... 64 
+with 25 Elements per Wavelength in Water ............................................................... 65 
+with 25 Elements per Wavelength in Water ............................................................... 66 
+Distance (m) Plot for 1,000 Hz with 25 Elements per Wavelength in Water. ............ 67 
+of Radial Distance (m) Plot for 1,000 Hz with 25 Elements per Wavelength 
+in Water ....................................................................................................................... 68 
+Figure 42. Steady State Magnitude ofPressure (Pa) as a Function ofRadial 
+Figure 43. Contour Plot ofReal Component ofPressure (Pa) for 5,000 Hz 
+Figure 44. Contour Plot of Imaginary Component ofPressure (Pa) for 5,000 Hz 
+Figure 45. Contour Plot of the Magnitude ofPressure (Pa) for 5,000 Hz 
+Figure 46. Steady State Real Component of Pressure (Pa) as a Function 
+Distance (m) Plot for 1,000 Hz with 25 Elements per Wavelength in Water. ... ......... 69 
+with 25 Elements per Wavelength in Water ............................................................... 70 
+with 25 Elements per Wavelength in Water ............................................................... 71 
+with 25 Elements per Wavelength in Water ............................................................... 72 
+of Radial Distance (m) Plot for 5,000 Hz with 25 Elements per Wavelength 
+in Water....................................................................................................................... 73 
+Figure 47. Steady State Imaginary Component ofPressure (Pa) as a Function 
+of Radial Distance (m) Plot for 5,000 Hz with 25 Elements per Wavelength 
+in Water ....................................................................................................................... 74 
+Figure 48. Steady State Magnitude of Pressure (Pa) as a Function ofRadial 
+Distance (m) Plot for 5,000 Hz with 25 Elements per Wavelength in Water. ............ 75 
+Figure 49. Contour Plot ofReal Component ofPressure (Pa) for 10,000 Hz 
+Figure 50. Contour Plot ofImaginary Component of Pressure (Pa) for 10,000 Hz 
+Figure 51. Contour Plot ofthe Magnitude ofPressure (Pa) for I 0,000 Hz 
+Figure 52. Steady State Real Component of Pressure (Pa) as a Function 
+with 25 Elements per Wavelength in Water ............................................................... 76 
+with 25 Elements per Wavelength in Water ............................................................... 77 
+with 25 Elements per Wavelength in Water .................. .. .. ....................... .................. 78 
+ofRadial Distance (m) Plot for 10,000 Hz with 25 Elements per Wavelength 
+in Water....................................................................................................................... 79 
+Summary Report on BAASS UAP Analysis Capabilities Page 5 
+November 23, 2010

@@ -1,0 +1,29 @@
+This information is prnprietary and cannol be Gisscmma«id er HSGd 
+,, ilhellt f)rier wri1tee ee115eet from the Operat.ieg M&AageT ef BA ASS®.
+A. Computer Aided Dispatch (CAD) 
+1. The CAD system contains two sets of tables. One set is 
+dedicated to live calls to insure the smallest dataset possible 
+for quick data response. The other set contains the historical 
+closed call information allowing for closed case recall. 
+2. It contains an extensive system journaling that records and 
+saves all modifications to a case or call. 
+B. Record Management System {RMS) 
+1. The records management section contains a master name 
+index. 
+2. The master name system will automatically search for an 
+existing record when any new (person) information is added. 
+This allows for a comprehensive data base of witness 
+information, involved parties, and known associations. 
+C. Electronic Report Writing 
+1. The electronic report gives the capability of remote report 
+writing in the field. The investigator is able to conduct the field 
+investigation and complete the report in the field giving the 
+approving party the opportunity to review and approve in real 
+time. 
+2. The system creates a permanent record of every report and is 
+viewable through Microsoft Office. 
+3. The reports can be set for "RESTRICTED ACCESS" only allowing 
+authorized viewing. 
+4. Incident factors can be customized in order to track items of 
+specific interests. 
+Page 14

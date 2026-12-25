@@ -1,0 +1,70 @@
+{
+  "filename": "DOW-UAP-D160.pdf",
+  "generated_at": "2026-12-25T07:17:09.624718+00:00",
+  "page_count": 3,
+  "usable_text_chars": 5613,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 1,
+    "needs_ocr": 2,
+    "ocr_failed": 0,
+    "ocr_succeeded": 2,
+    "pages_ocrd": 2,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 2076,
+        "printable_ratio": 0.995,
+        "alpha_ratio": 0.667,
+        "word_count": 272,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.14, clean=0.59))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1860,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 1773,
+        "printable_ratio": 0.999,
+        "alpha_ratio": 0.671,
+        "word_count": 236,
+        "replacement_char_count": 0,
+        "category": "native_thin",
+        "reason": "thin but printable native text (caption/short page)"
+      },
+      "final_category": "native_thin",
+      "text_method": "native",
+      "char_count": 1773,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 1918,
+        "printable_ratio": 0.998,
+        "alpha_ratio": 0.705,
+        "word_count": 259,
+        "replacement_char_count": 0,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (garbled OCR tokens (ratio=0.14, clean=0.64))"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 1931,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D160/combined.txt",
+  "production_writes": false
+}

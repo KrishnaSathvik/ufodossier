@@ -1,0 +1,39 @@
+4. Access to Foreign and Private Catalogues 
+Apart from capturing new data and converting the existing NIOS files, there is a need for 
+integrating as many of the available catalogues as possible under the CAPELLA framework 
+Some of these files are publicly available, or are likely to be made available by authors 
+interested in collaborating with BAASS, but other catalogues are jealously guarded or covered 
+by intellectual property agreements restricting their use. In such cases it will be necessary to 
+review the legal rules governing access and data conversion. These catalogues usually contain 
+information obtained from published sources and cannot claim ownership of each case, only 
+its representation in a computer fonnat. To the extent that the same information can be 
+converted by BAASS into a new format, and is not used in any commercial operation, any 
+claims restricting the use of such data is debatable. This question should be examined on a 
+case-by-case basis with the owners ofthe catalogues. 
+A major decision to be made by BAASS concerns the external visibility ofthe CAPELLA 
+effort. While it is entirely conceivable to keep it as an in-house effort, ifonly to prevent leaks 
+of private information such as the names of witnesses or the conclusions reached by BAASS 
+AAP Personabout certain cases, one can also argue for releasing the data structure used by CAPELLA and 5 
+inviting other groups to use it in their own work. (Similarly our system of codification and / 
+reliability indicators was published in several languages years ago, and thel -- I ···· f: . ~~Person 
+model in six layers bas also been widely reviewed and translated). It woul!d be a service to the 
+field in general to, publish our standards and to stimulate others to bring data to the surface in 
+a fonnat that was easily usable by everyone. 
+In connection with this phase ofthe work we would undertake two trips to present the project 
+and its methods to knowledgeable researchers with their own databases in Western Europe, 
+with initial emphasis on France, Switzerland, Spain and Italy where such catalogues are 
+known to exist. This could later be extended to Scandinavia, Germany, Russia and the U.K 
+and (in a later stage) to other continents. We would expect the CAPELLA project to facilitate 
+access to and serious discussion with responsible managers at the level ofindustry and foreign 
+governments. 
+5. Personnel 
+In the above presentation we have identified three important roles, namely: 
+(i) A database administrator whose job is to decide which catalogues need to be 
+integrated into the data warehousing structure, to maintain the consistency of the 
+information, to insure the security and integrity of the files, to verify that regular 
+backups are properly executed and kept, and to make the information easily 
+accessible by the user community, including over the Internet. This person also needs 
+to be in charge of access priorities, permissions and passwords. He or she will be 
+expected to have a sound background in data processing with knowledge of 
+networking standards and notions ofprogramming, but he or she does not need to be a 
+CAPELLA Data Warehowe page 8

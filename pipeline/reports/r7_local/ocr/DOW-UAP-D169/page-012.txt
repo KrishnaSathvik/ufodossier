@@ -1,0 +1,29 @@
+5 
+A.AP Person J:= I------Add~tional-Re-peFts-a-s-s-igner::: Classifications without category 
+number: 
+AN : 40 FB: 198 MA: 245 CE: 0 
+f P Person ___,J.otal-Reports-in eac~ ....__lclassification: 
+AN: 10123 6.5% FB: 73601 47.6% MA: 23460 15.2% CE: 47413 30.7% 
+• Approximately 1.9% of cases were reported by military personnel 
+• Approximately 0.6% of cases were reported by police officers 
+• Approximately 0.3% of cases were reported by pilots 
+• Approximately 0.8% of cases reported physical traces 
+• Approximately 0.5% of cases reported physiological reactions by 
+witnesses 
+• Approximately 2.1% of cases reported entities or lifeforms 
+• Approximately 0.6% of cases reported sightings with correlated radar 
+data 
+• Approximately 0.6% of cases reported electro-magnetic effects 
+SUBSECTIONS OF BAASS DATA WAREHOUSE 
+Note: Events statistics may change as reports are analyzed and input in Capella 
+format. 
+1. NIDS Database 
+Summary: Database developed by National Institute for Discovery Science 
+containing reports on the full spectrum of anomalous activity. 
+Format: Capella 11-Screen 
+Total Reports: 1570 
+Event Timeline: 1946-2004 
+Statistics: 
+10 
+This information is proprietary aAd coAfidential and eannot be disseminated 
+or used without prior written eonsent frem the Operating Manager of BAAss•.

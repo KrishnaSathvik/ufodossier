@@ -1,0 +1,11 @@
+LIST OFTABLES 
+pg. 
+Table 1. Mach Regimes ................................................................................................................ 32 
+Table 4. Normalized radar Cross Section for a 10 m Metallic Sphere with a 1 m 
+Table 5. Normalized radar Cross Section for a 10 m Metallic Sphere withal m 
+Table 2. Velocities and Accelerations ofTic Tac for Parametric Time Durations ofEvent.. ...... 34 
+Table 3. Properties ofWater Used for ANSYS Hannonic Analyses ........................................... 60 
+Dielectric Coating in Decibels for 300 MHz and 25 Elements per Wavelength ............ 92 
+Dielectric Coating in Decibels for 300 MHz and 50 Elements per Wavelength ............ 94 
+Summary Report on BAASS UAP Analysis Capabilities Page 9 
+November 23, 2010

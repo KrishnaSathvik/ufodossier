@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-25T08:32:34.459180+00:00",
+  "documents": [
+    {
+      "filename": "DOW-UAP-D155.pdf",
+      "page_count": 5,
+      "usable_text_chars": 5264,
+      "native_good_pages": 1,
+      "native_thin_pages": 0,
+      "pages_ocrd": 4,
+      "ocr_succeeded": 4,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D156.pdf",
+      "page_count": 5,
+      "usable_text_chars": 10411,
+      "native_good_pages": 1,
+      "native_thin_pages": 2,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D157.pdf",
+      "page_count": 5,
+      "usable_text_chars": 14190,
+      "native_good_pages": 3,
+      "native_thin_pages": 0,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D158.pdf",
+      "page_count": 4,
+      "usable_text_chars": 1452,
+      "native_good_pages": 0,
+      "native_thin_pages": 0,
+      "pages_ocrd": 4,
+      "ocr_succeeded": 1,
+      "ocr_failed": 3
+    },
+    {
+      "filename": "DOW-UAP-D159.pdf",
+      "page_count": 2,
+      "usable_text_chars": 3620,
+      "native_good_pages": 0,
+      "native_thin_pages": 1,
+      "pages_ocrd": 1,
+      "ocr_succeeded": 1,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D160.pdf",
+      "page_count": 3,
+      "usable_text_chars": 5613,
+      "native_good_pages": 0,
+      "native_thin_pages": 1,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D161.pdf",
+      "page_count": 4,
+      "usable_text_chars": 7038,
+      "native_good_pages": 2,
+      "native_thin_pages": 0,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D162.pdf",
+      "page_count": 4,
+      "usable_text_chars": 7401,
+      "native_good_pages": 3,
+      "native_thin_pages": 1,
+      "pages_ocrd": 0,
+      "ocr_succeeded": 0,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D163.pdf",
+      "page_count": 3,
+      "usable_text_chars": 7579,
+      "native_good_pages": 0,
+      "native_thin_pages": 1,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D164.pdf",
+      "page_count": 6,
+      "usable_text_chars": 5321,
+      "native_good_pages": 2,
+      "native_thin_pages": 0,
+      "pages_ocrd": 4,
+      "ocr_succeeded": 2,
+      "ocr_failed": 2
+    },
+    {
+      "filename": "DOW-UAP-D166.pdf",
+      "page_count": 26,
+      "usable_text_chars": 58800,
+      "native_good_pages": 21,
+      "native_thin_pages": 3,
+      "pages_ocrd": 2,
+      "ocr_succeeded": 2,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D167.pdf",
+      "page_count": 42,
+      "usable_text_chars": 81025,
+      "native_good_pages": 36,
+      "native_thin_pages": 2,
+      "pages_ocrd": 4,
+      "ocr_succeeded": 4,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D168.pdf",
+      "page_count": 49,
+      "usable_text_chars": 65757,
+      "native_good_pages": 41,
+      "native_thin_pages": 2,
+      "pages_ocrd": 6,
+      "ocr_succeeded": 6,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D169.pdf",
+      "page_count": 42,
+      "usable_text_chars": 59084,
+      "native_good_pages": 38,
+      "native_thin_pages": 1,
+      "pages_ocrd": 3,
+      "ocr_succeeded": 3,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D170.pdf",
+      "page_count": 50,
+      "usable_text_chars": 80927,
+      "native_good_pages": 41,
+      "native_thin_pages": 2,
+      "pages_ocrd": 7,
+      "ocr_succeeded": 7,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D171.pdf",
+      "page_count": 134,
+      "usable_text_chars": 207201,
+      "native_good_pages": 117,
+      "native_thin_pages": 8,
+      "pages_ocrd": 9,
+      "ocr_succeeded": 9,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D173.pdf",
+      "page_count": 155,
+      "usable_text_chars": 167536,
+      "native_good_pages": 112,
+      "native_thin_pages": 18,
+      "pages_ocrd": 25,
+      "ocr_succeeded": 25,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D174.pdf",
+      "page_count": 60,
+      "usable_text_chars": 71327,
+      "native_good_pages": 46,
+      "native_thin_pages": 9,
+      "pages_ocrd": 5,
+      "ocr_succeeded": 5,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D175.pdf",
+      "page_count": 141,
+      "usable_text_chars": 154282,
+      "native_good_pages": 79,
+      "native_thin_pages": 40,
+      "pages_ocrd": 22,
+      "ocr_succeeded": 22,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D176.pdf",
+      "page_count": 3,
+      "usable_text_chars": 9414,
+      "native_good_pages": 3,
+      "native_thin_pages": 0,
+      "pages_ocrd": 0,
+      "ocr_succeeded": 0,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D177.pdf",
+      "page_count": 4,
+      "usable_text_chars": 2047,
+      "native_good_pages": 0,
+      "native_thin_pages": 1,
+      "pages_ocrd": 3,
+      "ocr_succeeded": 3,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D178.pdf",
+      "page_count": 5,
+      "usable_text_chars": 2465,
+      "native_good_pages": 1,
+      "native_thin_pages": 0,
+      "pages_ocrd": 4,
+      "ocr_succeeded": 3,
+      "ocr_failed": 1
+    },
+    {
+      "filename": "DOW-UAP-D179.pdf",
+      "page_count": 2,
+      "usable_text_chars": 2711,
+      "native_good_pages": 0,
+      "native_thin_pages": 1,
+      "pages_ocrd": 1,
+      "ocr_succeeded": 1,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "DOW-UAP-D180.pdf",
+      "page_count": 298,
+      "usable_text_chars": 632901,
+      "native_good_pages": 83,
+      "native_thin_pages": 41,
+      "pages_ocrd": 173,
+      "ocr_succeeded": 168,
+      "ocr_failed": 6
+    },
+    {
+      "filename": "DOW-UAP-D181.pdf",
+      "page_count": 3,
+      "usable_text_chars": 890,
+      "native_good_pages": 1,
+      "native_thin_pages": 1,
+      "pages_ocrd": 1,
+      "ocr_succeeded": 1,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "EOP-UAP-D002.pdf",
+      "page_count": 1,
+      "usable_text_chars": 1267,
+      "native_good_pages": 1,
+      "native_thin_pages": 0,
+      "pages_ocrd": 0,
+      "ocr_succeeded": 0,
+      "ocr_failed": 0
+    },
+    {
+      "filename": "FBI-UAP-D043.pdf",
+      "page_count": 11,
+      "usable_text_chars": 2583,
+      "native_good_pages": 1,
+      "native_thin_pages": 1,
+      "pages_ocrd": 9,
+      "ocr_succeeded": 0,
+      "ocr_failed": 9
+    },
+    {
+      "filename": "USG-UAP-D002.pdf",
+      "page_count": 72,
+      "usable_text_chars": 63822,
+      "native_good_pages": 27,
+      "native_thin_pages": 12,
+      "pages_ocrd": 33,
+      "ocr_succeeded": 31,
+      "ocr_failed": 2
+    }
+  ]
+}

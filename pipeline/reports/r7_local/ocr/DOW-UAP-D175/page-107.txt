@@ -1,0 +1,61 @@
+! Graphics settings
+
+! Set title and subtitles
+
+! Make sure the legend is always on (/plopt,info,on)
+
+! Put global triad at right top corner (/triad,rtop)
+
+! Turn on Full Graphics because of DDTSREP#16215
+
+/title, Uniformly Radiating Sphere, EPW=”%EPW%
+
+/stitle,1,Sphere radius of “SPHRRADS%m
+
+/stitle,2,Frequency at %“FREQUENC%Hz
+
+/stitle,3,Uniform velocity of %YVELOCITY%m/s
+
+/stitle,4,Infinite Boundary of %INFIRADS%m at (YINFIXOFF%,%INFIYOFF%)
+/plopt,info,on
+
+/triad,rtop
+
+/graphics,full
+
+! Define elements
+
+! 1 = fluid w/ structure
+
+! 2= fluid no structure
+
+! 3 = infinite fluid
+
+! Define elements and keyopts (et) (keyopt)
+! Define real constants (r)
+
+! Define material properties (mp)
+
+et,1,fluid29
+keyopt,1,2,0
+keyopt,1,3,1
+
+et,2,fluid29
+
+keyopt,2,2,1
+keyopt,2,3,1
+et,3,fluid129
+keyopt,3,3,1
+
+r,1,REFEPRES
+r,2,REFEPRES
+1,3, INFIRADS,0,0,
+
+mp,dens, 1, VATRDENS
+mp,sonc,1, WATRSONC
+mp,dens,2, WATRDENS
+
+Summary Report on BAASS UAP Analysis Capabilities
+November 23, 2010
+
+Page 106

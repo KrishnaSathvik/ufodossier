@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-12-25T08:32:34.288027+00:00",
+  "release": 7,
+  "ok": 28,
+  "err": 0,
+  "total_bytes": 325875400,
+  "results": [
+    {
+      "external_id": "DOW-UAP-D155",
+      "status": "exists",
+      "byte_size": 1007345,
+      "sha256": "c7b784b889f0b4597445a8a134ca5ce11c4a142cae74ae15c45e3e4042bbc9fc",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D155-Air_Intelligence_Information_Report_Saudi_Arabia-1957.pdf",
+      "title": "DOW-UAP-D155, Air Intelligence Information Report, Saudi Arabia, 1957"
+    },
+    {
+      "external_id": "DOW-UAP-D156",
+      "status": "exists",
+      "byte_size": 6437398,
+      "sha256": "7ae61c0cb7793b05f4a51ff36a2c93f1b0e5d3d6c80abcdc8883138f549ecaf3",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D156-Air_Intelligence_Information_Report_Guam-1956.pdf",
+      "title": "DOW-UAP-D156, Air Intelligence Information Report, Guam, 1956"
+    },
+    {
+      "external_id": "DOW-UAP-D157",
+      "status": "exists",
+      "byte_size": 9593789,
+      "sha256": "7bc569a26129217a43e068fee909baaaae4f7e88a0dc2509b08bafc9688bcd0f",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D157-Air-Intelligence_Information-Report-Italy-1953.pdf",
+      "title": "DOW-UAP-D157, Air Intelligence Information Report, Italy, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D158",
+      "status": "exists",
+      "byte_size": 432779,
+      "sha256": "b6cf5228f8978e6bf2482aec642c6bf0e30729b255fce5bd9646c159d28f89f5",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D158-Flying_Object_Report_Canada-1953.pdf",
+      "title": "DOW-UAP-D158, Flying Object Report, Canada, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D159",
+      "status": "exists",
+      "byte_size": 446929,
+      "sha256": "b41c3592aaf9e333394cedc72af497496524856126360400f54e385836f482b0",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D159-Air_Intelligence_Information_Report_Germany-1953.pdf",
+      "title": "DOW-UAP-D159, Air Intelligence Information Report, Germany, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D160",
+      "status": "exists",
+      "byte_size": 867067,
+      "sha256": "788be6ef914b583a94b183ef2cc5e87a31400d7e68217e123045117f79641c52",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D160-Air_Intelligence_Information_Report_Morocco-1953.pdf",
+      "title": "DOW-UAP-D160, Air Intelligence Information Report, Morocco, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D161",
+      "status": "exists",
+      "byte_size": 923088,
+      "sha256": "361fda5c1e66a49141e1dedd1e20d4362b2d91a603e38bb2efc8877b2a74f1b1",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D161-Air_Intelligence_Information_Report_Alaska-1953.pdf",
+      "title": "DOW-UAP-D161, Air Intelligence Information Report, Alaska, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D162",
+      "status": "exists",
+      "byte_size": 1162905,
+      "sha256": "57a508ffada8103a2a00c5525d8ed56866e550636d05fb667aeb138d9e1eab7e",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D162-Air_Intelligence_Information_Report_Alaska-1953.pdf",
+      "title": "DOW-UAP-D162, Air Intelligence Information Report, Alaska, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D163",
+      "status": "exists",
+      "byte_size": 799883,
+      "sha256": "cacc091d94b893c88a59f3bcc8c828bf83f21ec995fe2bddfce1a52b204a7534",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D163-Air_Intelligence_Information_Report_Sweden-1953.pdf",
+      "title": "DOW-UAP-D163, Air Intelligence Information Report, Sweden, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D164",
+      "status": "exists",
+      "byte_size": 952569,
+      "sha256": "54875a9017040b50fe42e4869e5d6ceefd4e78d88edd5a70c7aa5c75066d6fdf",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D164-Flying_Object_Report_Indiana-1954.pdf",
+      "title": "DOW-UAP-D164, Flying Object Report, Indiana, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D166",
+      "status": "exists",
+      "byte_size": 9494587,
+      "sha256": "c7263ab15946e6b5407db19dc4e2abda7e11a670adb83c722a2f78d4c6650675",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D166-MUFON-Reports_Prepared_for_BAASS-November_2008.pdf",
+      "title": "DOW-UAP-D166, MUFON Reports Prepared for BAASS, November 2008"
+    },
+    {
+      "external_id": "DOW-UAP-D167",
+      "status": "exists",
+      "byte_size": 6732899,
+      "sha256": "695cd30d0925365d06e065210d2b94e2684839e8d1ea9a0c0a8773d160aadab5",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D167-Project_Capella-December-2008.pdf",
+      "title": "DOW-UAP-D167, Project Capella, December 2008"
+    },
+    {
+      "external_id": "DOW-UAP-D168",
+      "status": "exists",
+      "byte_size": 6670895,
+      "sha256": "f72a51b4199db2d1758ac9796a4c1b669ba6013a7fae10a609150eaf0293eefd",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D168-BAASS_Project_Management_Plan-December_2008.pdf",
+      "title": "DOW-UAP-D168, BAASS Project Management Plan, December 2008"
+    },
+    {
+      "external_id": "DOW-UAP-D169",
+      "status": "exists",
+      "byte_size": 5559966,
+      "sha256": "dc159ac90f0cc0f2e990bac1253840d78584c08bc8fbcf96c777cf30dfcae5f8",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D169-BAASS_Monthly_Report-March_2009.pdf",
+      "title": "DOW-UAP-D169, BAASS Monthly Report, March 2009"
+    },
+    {
+      "external_id": "DOW-UAP-D170",
+      "status": "exists",
+      "byte_size": 7877622,
+      "sha256": "9e6d09b5b5559a11119f8e69634ccaeb02b62d079a3f294686dded2da8b56523",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D170-BAASS_Montly_Report_April_2009.pdf",
+      "title": "DOW-UAP-D170, BAASS Monthly Report, April 2009"
+    },
+    {
+      "external_id": "DOW-UAP-D171",
+      "status": "exists",
+      "byte_size": 19315646,
+      "sha256": "f3a602858ee185380d6d5c985fa1bd8e89350336d8871842029eeacbdd683f20",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D171-BAASS_Monthly_Report_June_2009.pdf",
+      "title": "DOW-UAP-D171, BAASS Monthly Report, June 2009"
+    },
+    {
+      "external_id": "DOW-UAP-D173",
+      "status": "exists",
+      "byte_size": 80416296,
+      "sha256": "2b895fa7bf2d714e09964595f0977f622002f442c7f5365dbaad579343d9dcfb",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D173-BAASS_Monthly_Report_November_2009.pdf",
+      "title": "DOW-UAP-D173, BAASS Monthly Report, November 2009"
+    },
+    {
+      "external_id": "DOW-UAP-D174",
+      "status": "exists",
+      "byte_size": 7530234,
+      "sha256": "dbf49c096d63a44c4514179cd8305177dd725978072d598bc50228f1b6b97dd1",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D174-Utah_Ranch_Investigation_Report_April_2010.pdf",
+      "title": "DOW-UAP-D174, Utah Ranch Investigation Report, April 2010"
+    },
+    {
+      "external_id": "DOW-UAP-D175",
+      "status": "exists",
+      "byte_size": 17324871,
+      "sha256": "ac7ee03104afa6db5f2a247c35896f21b4a496cdcdd5b1c8604e4a58e8eeaacb",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D175-BAASS_Self-Assessment_of_UAP_Analysis_Capabilities_November_2010.pdf",
+      "title": "DOW-UAP-D175, BAASS Self-Assessment of UAP Analysis Capabilities, November 2010"
+    },
+    {
+      "external_id": "DOW-UAP-D176",
+      "status": "exists",
+      "byte_size": 995806,
+      "sha256": "9c093e0985018e197b6c92c43d9c7a83455d4a2e7bc2365cc641774d32e48c31",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D176-Triangular_UAP_AARO_MFR_2026.pdf",
+      "title": "DOW-UAP-D176, Triangular UAP AARO Memorandum for Record, 2026"
+    },
+    {
+      "external_id": "DOW-UAP-D177",
+      "status": "exists",
+      "byte_size": 594417,
+      "sha256": "dde62683bf5957c1c79890d352600c1c56518b6f0092f15b1b7fe56fbd143321",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D177_Unresolved_UAP_Report_Catalina_Island-1955.pdf",
+      "title": "DOW-UAP-D177, Unresolved UAP Report, Catalina Island, 1955"
+    },
+    {
+      "external_id": "DOW-UAP-D178",
+      "status": "exists",
+      "byte_size": 798058,
+      "sha256": "30163aa0db350a0216a9662573af4ccf8fe1c130cac3f01b0ed8769c8d71186e",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D178_Unresolved_UAP_Report_Catalina_Island-1953.pdf",
+      "title": "DOW-UAP-D178, Unresolved UAP Report, Catalina Island, 1953"
+    },
+    {
+      "external_id": "DOW-UAP-D179",
+      "status": "exists",
+      "byte_size": 371801,
+      "sha256": "51d174e00df3ac5b62c86bed61b7a22b487a39f777f081093ed1db83b614473f",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D179_Unresolved_UAP_Report_Catalina_Island-1952.pdf",
+      "title": "DOW-UAP-D179, Air Intelligence Information Report, Catalina Island, 1952"
+    },
+    {
+      "external_id": "DOW-UAP-D180",
+      "status": "exists",
+      "byte_size": 94425425,
+      "sha256": "4d999697347279bdc4738d2e5b2d56d8730eb1afed798d2a6ca3d6bf0ff9fc40",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D180_Final-Personnel-Record-for-McCoy-Howard-M-US-Air-Force-1954.pdf",
+      "title": "DOW-UAP-D180, Final Personnel Record for McCoy, Howard M., U.S. Air Force, 1954"
+    },
+    {
+      "external_id": "DOW-UAP-D181",
+      "status": "exists",
+      "byte_size": 369193,
+      "sha256": "ef776d6b24b64d878ff3c3d2637e87121bfc1dcc152092ab81fc0f3391be6515",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/DOW-UAP-D181_Unresolved_UAP_Report_Catalina_Island-1949.pdf",
+      "title": "DOW-UAP-D181, Unresolved UAP Report, Catalina Island, 1949"
+    },
+    {
+      "external_id": "EOP-UAP-D002",
+      "status": "exists",
+      "byte_size": 146335,
+      "sha256": "11e232f70bf9544372420107c603bf86cd3ad5d58d09bd6e5e56d6479c068d45",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/EOP-UAP-D002-Memo_on_Interagency_Coordination_for_the_Recovery_of_Foreign_Materiel-May_1963.pdf",
+      "title": "EOP-UAP-D002, Memorandum on Interagency Coordination for the Recovery of Foreign Materiel, May 1963"
+    },
+    {
+      "external_id": "FBI-UAP-D043",
+      "status": "exists",
+      "byte_size": 5999698,
+      "sha256": "0c7430d1f1da11cecbcf476c4cdaf16c8ed5bceb4fce6e56b51ed93b4d386298",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/FBI-UAP-D043-FD_302_Unidentified_Aerial_Object_Observation_Report-2026.pdf",
+      "title": "FBI-UAP-D043, FD-302, Unidentified Aerial Object Observation Report, 2026"
+    },
+    {
+      "external_id": "USG-UAP-D002",
+      "status": "exists",
+      "byte_size": 38627899,
+      "sha256": "f34e073230ac81d460efcd7f45f04d0b21a81d61cd8e8a9a9b7a89088da88819",
+      "url": "https://www.war.gov/medialink/ufo/release-07/documents/USG-UAP-D002-Interagency_Correspondence_Concerning_Space_Fragments-1962_1964.pdf",
+      "title": "USG-UAP-D002, Interagency Correspondence Concerning Space Fragments, 1962-1964"
+    }
+  ],
+  "errors": []
+}

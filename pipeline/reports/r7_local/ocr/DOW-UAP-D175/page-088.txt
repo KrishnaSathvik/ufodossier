@@ -1,0 +1,17 @@
+, 0 
+a: w 
+~ 0 
+Q. 
+o 05 w 
+>w 
+CJ w 
+a: 
+Q4-.....;:=--------...----------,~----
+o 10 20 30 40 50 
+RANGE (M ILES) 
+Figure 57. Reduction in the Strength of Target Echoes with Range (Aerospaceweb.org , 2010) 
+Furthermore, every radar system has a minimum signal energy it can detect, a quantity called 
+Smin• This minimum signal energy along with antenna design and scan rate determine the 
+maximum range (Rmax) at which a given radar can detect a given target. 
+Summary Report on BAASS UAP Analysis Capabilities Page 87 
+November 23, 2010

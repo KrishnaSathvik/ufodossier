@@ -1,0 +1,50 @@
+06
+
+G. Hazard Date, Local: March 26, 2014 2025-UAP-0006
+H. Hazard Time, Local: 1630 Page Determined to be Unclassified
+
+|. Time Zone: Q IAW EY 2€NDAASS eae (a)(1)(C)
+, , section a
+J, Condition; DAY Date: 09/24/2025
+
+2. Data:
+A. Reporting Activity STRIKE FIGHTER SQUADRON 106 - VFA-106 N0O9679
+B. Aircraft or UAV:
+Bi.
+(1) Aircraft! UNKNOWN
+(2) BUNO:
+(3) Reporting Custodian: -
+(4) Controlling Custodian: NOT APPLICABLE
+(5) Departure Location:
+(6) Destination:
+(7) # Aircrew:
+(8) # Injured Aircrew:
+(9) # Passengers:
+(10) # Injured Passengers:
+(11) TMR: 1A1
+(12) VMC/IMC N
+B2.
+(13) Aircraft: F/A-18E
+(14) BUNO: 168482
+(15) Reporting Custodian: N4544Aa STRIKE FIGHTER SQUADRON 106 - VFA-106 DET A
+(16) Controlling Custodian: COMNAVAIRLANT (CNAL)
+(17) Departure Location: OCEANA NAS
+(18) Destination: OCEANA NAS, UNITED STATES
+(19) # Aircrew: 0
+(20) # Injured Aircrew: 0
+(21) # Passengers: 0
+(22) # Injured Passengers: 0
+(23) TMR: 1A6
+(24) VMC/IMC N
+
+3. Environment:
+A. Hazard Location Description: ATLANTIC OCEAN (MID - MIDLANT) W-72 AIR 2B (EXCLUSIVE USE
+AIRSPACE DURING THE TIME OF INCIDENT)
+B. Hazard Country:
+C. Hazard State:
+D. Latitude: XX XX XX N
+
+ae
+This report is fer offteiat use omy {F CUO), may contain pevecy-and/or-prvieged mformaton and is not to be released
+to any other activity or organization. or used for any purpose Cther than safety, without the mitten permission of
+Commander Navai Safety Center

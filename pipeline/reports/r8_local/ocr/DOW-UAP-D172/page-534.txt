@@ -1,0 +1,25 @@
+field should always be preceded by "yes:", followed by the information. If the sighting was not 
+associated with any lifeforms, or if it was not reported whether any lifeforms existed, leave the field 
+blank. If BAASS has access to sketches or diagrams depicting the lifeforms, it should be scanned and 
+linked in the Hyperlinks field. 
+KEYWORDS: Yes 
+SCREEN 10 NOTES & HYPERLINKS 
+Column BU Catalogue Entry Data Type: Text 
+Repeats the information in column B for easy identification in this screen. 
+Column BV WHERE? Location Data Type: Text 
+Repeats the information in column F for easy identification in this screen. 
+Column BW Hyperlinks Data Type: Text 
+This field contains hyperlinks to electronic files in the data warehouse that have pertinent information 
+on the case. Input file names as the hyperlink. File names include the case number and a description of 
+the information in the file. 
+Column BX Special comments Data Type: Text 
+This field contains all amplifying information that does not apply within the previous data fields. This 
+field is the place to input whether an object has been identified or has been determined as a hoax. 
+Additionally, input any investigator's comments as to the credibility of the witness(es). 
+KEYWORDS: Credible, Not Credible, Suspect, Identified Object, Hoax 
+SCREEN 11 SUPPLEMENTAL INFORMATION When Required 
+This screen does not exist in all spreadsheets. This screen contains all data fields captured in the original 
+database that do not directly apply to information captured in the first 10 screens. It is loosely 
+segmented into sections associated with the first 10 screens of information. For example, information 
+associated with the Physical Layer would be listed in screen 11·4. 
+Appendix 3

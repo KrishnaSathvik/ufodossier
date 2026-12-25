@@ -1,0 +1,26 @@
+This information j� proprietary aod caooo• be dissemiRat@d or 1Jsea 
+wid,out I" io, 1,·1itle11 eensent ffem tile O1')ef8tiAg Mai1.ag0r ofB/\ASS®. 
+1. Radiation 
+The Colibri TTC handheld dose rate meter allows for the detection and 
+quantification of alpha, beta and gamma radiation. The instrument is 
+connected to a hand held probe which the user can toggle between three 
+detection modes: Alpha only, Beta only, and Alpha + Beta + Gamma. The 
+dose rate meter by itself (no external probe) can measure gamma radiation 
+only. 
+2. Electromagnetic Fields 
+Specific details are in the process of being developed. 
+3. Radiofrequency 
+Specific details are in the process of being developed. 
+4. X-Ray Fluorescence 
+The XRF instrument allows for the rapid (15-30 sec) elemental analysis of 
+soils and alloys at the PPM (mg/Kg) level. The device analyses the emission 
+of characteristic "secondary" (or fluorescent) X-rays from a material that 
+has been excite·d by bombarding with high-energy X-rays. 
+Specific details are in the process of bein,g developed. 
+Sampling Protocols: 
+1. Soil 
+All soil samples should be maintained as discrete samples and not 
+combined (composited). This will allow for more precise determinations of 
+potential variations at the site. As opposed to the sampling procedures for 
+non-UAP analyses (i.e. environmental and agricultural), the upper layer (~ 
+Page 27

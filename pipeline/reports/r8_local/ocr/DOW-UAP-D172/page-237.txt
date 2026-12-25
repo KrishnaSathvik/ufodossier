@@ -1,0 +1,52 @@
+“This infurmation is propricwary and cannot be disseminated ased —
+—without priee-werilten-consent-frem the Operating Manager of BAASSS.
+
+Summary: Database developed by National Institute for Discovery Science
+
+containing reports on the full spectrum of anomalous activity. This database is
+
+complete and fully integrated and populated with all pertinent information
+
+captured in the CAPELLA format. Only cases considered possessing high
+
+strangeness were input in full CAPELLA format. The other cases only include
+
+original NiDS database information. The cases that were not fully input in
+CAPELLA format are FB1, MA1, and AN1 cases that were not determined to be of
+
+1843(a)(2)
+
+effects.
+
+Format: CAPELLA 11-Screen
+Total Records: 1570
+Event Timeline: 1946-2004
+
+Statistics:
+1843(a}(2) sua Records-by|_ Classification:
+AN1: 50 FB1: 499
+AN2: 2 FB2: 4
+AN3: 2 FB3: O
+AN4: 0 FB4: 1
+ANS: 2 FBS: 0
+
+and did not contain evidence of electromagnetic
+
+MA1: 393
+MA2: 10
+MA3: 0
+MA4: 1
+MAS: 0
+
+CE1:
+CE2:
+CE3:
+CE4:
+CES:
+
+488
+46
+24
+23
+
+Page 231

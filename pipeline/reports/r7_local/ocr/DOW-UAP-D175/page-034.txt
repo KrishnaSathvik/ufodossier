@@ -1,0 +1,11 @@
+non-continuous plots for velocity and acceleration in each unit for a specific 6t event duration. 
+As one may observe from the table and graphs, extremely small and small duration times 
+specifically between 0.5 and 5 seconds provide high velocities and accelerations. Most of the 
+values in the table represent extraordinary velocities and all fall between lhypersonic and re-entry 
+speed Mach regimes. Acceleration values also show a very high number ofg. 
+An examination of Table 2 at a 6t of5.0 sec reveals the average velocity of the craft was 12,000 
+ft/sec (8,182 mph or Mach 10. 7). A very high deceleration value is also witnessed at 2400 ft/sec2 
+or 75 g. These are extraordinarily high values and would require some form of acceleration 
+manipulation to limit what a human pilot would experience and be able to survive. 
+Summary Report on BAASS UAP Analysis Capabilities Page 33 
+November 23, 2010

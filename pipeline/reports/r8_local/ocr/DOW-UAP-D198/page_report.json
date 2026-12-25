@@ -1,0 +1,87 @@
+{
+  "filename": "DOW-UAP-D198.pdf",
+  "generated_at": "2026-12-25T07:16:35.895605+00:00",
+  "page_count": 4,
+  "usable_text_chars": 5063,
+  "stats": {
+    "native_good": 0,
+    "native_thin": 0,
+    "needs_ocr": 4,
+    "ocr_failed": 0,
+    "ocr_succeeded": 4,
+    "pages_ocrd": 4,
+    "ocr_unrecoverable_thumbnail": 0
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "native_quality": {
+        "page_number": 1,
+        "native_char_count": 342,
+        "printable_ratio": 0.95,
+        "alpha_ratio": 0.398,
+        "word_count": 25,
+        "replacement_char_count": 20,
+        "category": "native_thin",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_thin",
+      "text_method": "tesseract",
+      "char_count": 288,
+      "text": ""
+    },
+    {
+      "page_number": 2,
+      "native_quality": {
+        "page_number": 2,
+        "native_char_count": 600,
+        "printable_ratio": 0.938,
+        "alpha_ratio": 0.352,
+        "word_count": 37,
+        "replacement_char_count": 16,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 247,
+      "text": ""
+    },
+    {
+      "page_number": 3,
+      "native_quality": {
+        "page_number": 3,
+        "native_char_count": 2189,
+        "printable_ratio": 0.987,
+        "alpha_ratio": 0.646,
+        "word_count": 296,
+        "replacement_char_count": 12,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (high replacement/mojibake density)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2081,
+      "text": ""
+    },
+    {
+      "page_number": 4,
+      "native_quality": {
+        "page_number": 4,
+        "native_char_count": 2424,
+        "printable_ratio": 0.996,
+        "alpha_ratio": 0.744,
+        "word_count": 380,
+        "replacement_char_count": 8,
+        "category": "native_good",
+        "reason": "ocr_replaced_native (soft-hyphen density (3) suggests scanned text layer)"
+      },
+      "final_category": "native_good",
+      "text_method": "tesseract",
+      "char_count": 2381,
+      "text": ""
+    }
+  ],
+  "combined_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D198/combined.txt",
+  "production_writes": false
+}

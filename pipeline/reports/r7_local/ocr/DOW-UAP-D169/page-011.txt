@@ -1,0 +1,32 @@
+• Approximately 0.6% of sightings were reported by police officers 
+• Approximately 0.3% of sightings were reported by pilots 
+• Approximately 0.8% of sightings reported physical traces 
+• Approximately 0.5% of sightings reported physiological reactions by 
+witnesses 
+• Approximately 2.1% of sightings reported entities or lifeforms 
+• Approximately 0.6% of sightings reported sightings with correlated radar 
+data 
+• Approximately 0.6% of sightings reported electro-magnetic effects 
+Data Warehouse - Statistical Summary 
+BAASS DATA WAREHOUSE 
+Summary: The BAASS Data Warehouse consists of six databases and associated 
+supporting documentation. Five of the databases contain historical reporting 
+information [NIDSJ1843(a)(2) !Blue Book, UFOCAT, and MUFON). The 
+MUFON database is continuously updated with current reports. The sixth 
+component is the BAASS database which will contain all documentation 
+associated with current and future BAASS case studies. 
+Total Reports: 234,364 
+Event Timeline: 593 B.C. - Present 
+Statistics: 
+AAP Person __Reports notyeta.ss,ignecj.........._..... _ _,!Classification: 67,5805 
+AAP Person 
+5 -ReportsbvElclassification (total number in category, percentage of 
+assigned reports) : 
+AN1: 3161 2.1% FB1: 67258 43.6% MA1: 17445 11.3% CE1: 20187 13.1% 
+AN2: 1760 1.1% FB2: 5807 3.8% MA2: 5530 3.6% CE2: 12220 7.9% 
+AN3: 3781 2.5% FB3: 226 0.1% MA3: 109 <0.1% CE3: 9308 6.0% 
+AN4: 602 0.4% FB4: 53 <0.1% MA4: 60 <0.1% CE4: 4087 2.7% 
+ANS: 779 0.5% FBS: 59 <0.1% MAS: 71 <0.1% CES: 1611 1.0% 
+9 
+This lnfor111atio11 is proplietary and confidential ar,d earu,et ee disseMiAated 
+or used witl,out prior written consent f10111 tlie Operating Manager of BAASS•.

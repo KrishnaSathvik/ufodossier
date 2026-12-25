@@ -1,0 +1,2 @@
+Figure 40. Steady State Real Component of Pressure (Pa) as a Function of Radial Distance (m) Plot for 1,000 Hz with 25 Elements per
+Wavelength in Water

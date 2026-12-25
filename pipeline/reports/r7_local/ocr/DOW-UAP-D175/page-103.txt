@@ -1,0 +1,28 @@
+SYMBOLS AND ACRONYMS 
+A - Area 
+AAV - anomalous aerial vehicle 
+~ - effective area of the radar antenna, or "aperture efficiency" 
+B - magnetic induction field 
+BAASS - Bigelow Aerospace Advanced Space Studies 
+Ba - adiabatic bulk modulus 
+c - speed ofsound in medium 
+CFO - computational fluid dynamics 
+CSG - Carrier Strike Group 
+D - displacement field 
+DIA - Defense Intelligence Agency 
+E - electric field 
+FEA - Finite Element Analysis 
+FLIR - forward looking infrared 
+fluid structure interaction 
+g - gravitational acceleration 
+G - gain ofthe radar antenna 
+GB - gigabyte 
+gx - x directional component ofgravitational acceleration 
+gy - y directional component ofgravitational acceleration 
+gz - z directional component ofgravitational acceleration 
+H - magnetic field 
+HOV - High Definition Video 
+J - current density 
+k - wave number 
+Summary Report on BAASS UAP Analysis Capabilities Page 102 
+November 23,2010

@@ -1,0 +1,26 @@
+This mfom,:uion is prnpr:ict:11) aaEI romie1 be tlissemiflated or used 
+"id,001 piio1 "'iucn ,;ulbcul fiom d,.,Opcnrung Mwwg"' of 8/v\SSx . 
+assigned. An overall group task assignment list was also created. 
+Individual progress reports are scheduled to be submitted to the 
+program manager by 10am Friday, January 30th. 
+• Design Goals - These are the design goals as we listed them based on the 
+discussion at the 9am meeting. 
+o Device will operate unattended 
+■ Autonomous data collection 
+■ Survivability - weather, vandalism, critters 
+o Portable - "Two men and a truck." 
+o Limited power 
+• No reliance on AC power 
+■ Must be sized for full nighttime operations 
+o Sufficient communications 
+■ May use WiFi, satellite phone, cellular phone transmissions as 
+situation warrants. 
+o Internet appliance for remote connection 
+o Short range sensing (<20ft.) 
+o Long range sensing (up to 5 mile planar radius, indeterminate 
+altitude) 
+o Internal clock - GPS or network time based 
+o COTS or very near COTS components only 
+o Reduce on-site maintenance to minimum possible 
+o Camouflage based on geographic location 
+Page 176

@@ -1,0 +1,35 @@
+The BAASS Data Warehouse is an electronic repository for historical, ongoing, and future UAP 
+reporting and investigations. The Data Warehouse is designed to facilitate sophisticated analyses 
+and data mining to improve our understanding ofthe extent, structure, and frequency of UAP, as 
+well as their potential correlation to known physical, environmental, biological, or socio-political 
+factors. 
+2.3.4.1 CAPELLA Format AAP Person 
+5, AAP 
+The CAPELLA database format is based upon the "Six Layer Model for Ano alous Person 58 
+0Phenomena" developed by !AAP Person 5 Iand .,..fA....,...P_P_e_rs_...,n,...s..,.a ..... 1i.....-................................. ·~_ ...--·_---_.. ....................1 
+1 
+This six layer model encapsulates all of the potential characteristics o UAP events that can e 
+studied. The six layers are: 
+1. The Physical Layer - those physical characteristics associated with a UAP event 
+2. The Anti-Physical Layer - the patterns that conflict with those predicted in modem physics 
+3. The Psychological Layer - the psychological impacts to the witness(es) and the social 
+conditions that surround them 
+4. The Physiological Layer - the effects perceived by humans 
+5. The Psychic Layer - the effects commonly found in parapsychology literature 
+6. The Cultural Layer - the primary and secondary effects upon society. 
+Additionally, the CAPELLA format captures administrative details associated with the UAP 
+event, such as witness information, location, date, time, duration, etc. 
+2.3.4.2 Data Warehouse Upgrade 
+BAASS is undergoing a database upgrade project to further enhance data security and integrity, 
+and increase processing power for greater analytical capability. The CAPELLA framework and 
+methodologies will be preserved in the upgraded system. This upgrade w ill increase efficiency 
+and effectiveness, and will allow databases to be analyzed individually or collectively. 
+2.3.4.3 Statistical Analysis 
+BAASS h u~OJ21$.1S::a....LimL:.1S:~ l, yet comprehensive statistical analyses for three of the 
+databases: !i:-"TT':=c:-T~=~--,r,:1 Pilot Database, Pro·ect Si n/Grudge/Blue Book Database, 
+and the U anc a ase. e analyses on th 1843(a)(2) and Blue Book databases are 
+focused on identifying patterns of technical information om e case reports. The Utah Ranch 
+analysis delves into patterns and aspects of when anomalous activity is reported in an attempt to 
+identify potential times and improve the means of future detection methods. 
+Summary Report on BA.ASS UAP Analysis Capabilities Page 20 
+November 23,2010

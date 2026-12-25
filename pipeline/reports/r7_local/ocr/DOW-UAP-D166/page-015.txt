@@ -1,0 +1,33 @@
+u Consider the control system that could be used to control a Superconducting Toroid craft: 
+u 
+The proposed Toroid craft is comprised of an inner ring and an outer ring. The inner ring 
+contains the occupant compartment, power generation system compartment, controls 
+compartment and navigational system. 
+The inner ring would consist ofmultiple sections ofsuperconducting material and a supporting 
+section. This supporting section would interlodc with the corresponding outer ring's channel. 
+The inner ring would not have to rotate. 
+The outer ring bas to contain a channel for an interlocking section of the comspondiog inner 
+ring. There are many possible fonnats for each ring. The principal idea of this design is to 
+maintain the stability ofthe outer ring and the integrity betMcn the inner and outer rings. The 
+primary purpoec ofsections 1and 2 would be to rotate the ring. while section 3 oftho ring would 
+control the speed and direction ofmotion ofthe craft. 
+A For initial startup. we need to impart the energy necessary to bring the outer ring up to 
+superconductivity. This would most libly be by means of direct contact to the outer ring from 
+the vehicle's power souroe. 
+B. After initial startup~ we could use microwave hearning techniques to add power to the outer 
+ring as needed to maintain supcrconductivity. 
+C. The outer ring would be rotated by controlling the inner ring's sections using a push-pull 
+control effect as accompliabed by maglev train systems. Instead of moving in a straight line; 
+however, this system would operate in a closed loop. 
+In order for the craft to have control in a maguetic field, M 'd have.to be able to alter the 
+PSM/PWM/FM in sections which are opposed by 180 degrees - one side pushing agaimt the 
+magnetic field and one side pulling towards the magnetic field. This would be computer 
+controlled allowing for ,changes onthree different axes so as to affect the rol~ yaw aod pitch. 
+The stxaigth of the magnetic field produced by the superconductors would allow you to 
+acc:elerate and decelerate the craft in the desired direction within the earth's magnetic field. The 
+limits would have to be controlled to protect the occupants ofthe craft from exces.,ive G forces. 
+Veldde Coatrol SIUlunuy 
+The functional controls for the superconducting vehicle would consist offive primary systems: 
+System I would control rotation ofthe outer ring. 
+u 
+Page2of3 MASS CONABEN'llAl Ne

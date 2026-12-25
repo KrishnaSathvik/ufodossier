@@ -1,0 +1,78 @@
+C.Air Temp: F
+
+D. Relative Humidity:
+
+E. Dewpoint: F
+
+F. Water Temp: F
+
+G. Wind Direction:
+
+H. Wind Gust:
+
+1, Ceiling Agi (100s ft):
+
+J. Sky Condition:
+
+K. Horizon: VISIBLE
+
+L. Visibility Statute Miles:
+M. Altimeter Setting:
+
+N. Icing: N
+
+O. Obstruction of Vision:
+P. Precipitation:
+
+Q. Extreme Wx:
+
+R. Briefing Accuracy: SUBSTANTIALLY CORRECT
+
+5. Damage and Hazard Cost:
+
+A. Non-DoD Damaged/Destroyed Property: $0.00
+B. DoD Damaged/Destroyed Property: $0.00
+C. Total Hazard Cost: $0.00
+
+6. Factors:
+6A. ACCEPTED CAUSE FACTORS
+
+2025-UAP-0002 02
+
+Page Determined to be Unclassified
+Reviewed by Director, DRMD
+
+IAW FY 24 NDAA, Section 1841 (a)(1)(C)
+Date: 09/24/2025
+
+A. HumanFactor - Unknown agency failed to notify controlling agency of UAS operations
+
+(1) Analysis: The airspace controlling agency was unaware of a UAS operating in their area. Post flight
+
+investigation indicated that the range space was not scheduled for UAS operations, nor was any attempt
+
+made by a UAS operator to contact the airspace controlling agency.
+
+(a) Act: -.
+
+7. Recommendations:
+
+A, Recommendation: #1
+(1) Description: Brief to all aircrew.
+(2) Remarks:
+
+(3) Action Agency: ALL TACAIR AIRCRAFT ACTIVITIES
+
+(4) Applies To:
+(a) Type: HUMAN FACTOR
+
+(b) Statement: Unknown agency failed to notify controlling agency of UAS operations
+
+B. Recommendation: #2
+(1) Description: Brief to all UAS operators.
+(2) Remarks:
+
+This report is foruffictalase only (FOUO). may contain pausey-and/or prvile ged safemnatian.and 's nol to be released
+to any othe’ actmty or organization. or used for any purpose siFer than safety. without the written permission of
+
+Commander. Naval Safety Center

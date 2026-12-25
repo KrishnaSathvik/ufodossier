@@ -1,0 +1,36 @@
+The amount of power that is reflected back to the radar depends largely on a quantity called the 
+radar cross section (RCS). RCS (cr) is technically an area and typically expressed in square 
+meters (rn2) and depends on the following three factors: 
+Geometric cross section: 
+The area of the object presented to the antenna or projected area is known as the geometric cross 
+section. The area varies depending on the angle, or aspect, seen by the radar. The geometric 
+cross section (A) determines how much power transmitted by the radar (Pincident) is intercepted by 
+the target (Pintercepted) according to the following equation: 
+Pintercepted =APincident 
+Reflectivity: 
+The reflectivity is the fraction of the intercepted power that is reflected by the target, regardless 
+ofdirection. An object doesn' t always reflect equally from all directions as some parts are flat or 
+curved producing varying radar reflection and some of the power is absorbed by the object. 
+Objects that have radar Absorbent Materials (RAM) and radar Absorbent Structures (RAS) are 
+designed using internal reflectors to trap incoming radar waves. The power received by the 
+antenna after scattering or reflecting off the target is equal to the intercepted power less whatever 
+portion ofthat power is absorbed by the target. The reflectivity is the ratio ofpower scattered by 
+the target (Pscattcr) to the power intercepted by the target (Pintcrccptcd), 
+t . ·t pscatterReflec LVL y = 
+A Pintercepted 
+Directivity: 
+The directivity is related to reflectivity but refers to the power scattered back in the direction of 
+the receiving antenna. The power that is reflected toward the antenna is called the backscattered 
+power (Pbackscancr), Directivity is the ratio of the power that is backscattered in the direction of 
+the antenna to the power that would have been scattered in that direction ifthe scattering were in 
+fact uniform in all directions. Isotropic power cPisotropic) is the power scattered in a perfect sphere 
+over a unit solid angle ofthat sphere. 
+D. t. ·t Pbackscatter Pbackscatter irec LVL y = p = l 
+isotropic 4rr Pscatter 
+The reflected power will be much greater or much smaller than the isotropic power depending on 
+how the target is oriented to the transmitting antenna. The directivity, therefore, will be much 
+greater than l when the target returns a strong backscatter in the direction of the receiving 
+antenna and much less than I when the backscatter is small. 
+These three factors can be combined to determine the complete RCS (cr) for a target. 
+Summary Report on BAASS UAP Analysis Capabilities Page 85 
+November 23, 2010
