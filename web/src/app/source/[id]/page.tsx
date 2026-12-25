@@ -90,7 +90,7 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
           {fragments.length === 0 ? (
             <p className="text-ink-dim">No case is written up from this file.</p>
           ) : (
-            <ul className="related-records space-y-3">
+            <ul className="related-records space-y-3 lg:space-y-0">
               {fragments.map((fragment) => (
                 <li key={fragment.caseId}>
                   <Link href={`/incident/${fragment.slug}`} className="hover:text-accent">
@@ -108,7 +108,7 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
           {events.length === 0 ? (
             <p className="text-ink-dim">This file is not tied to a sighting.</p>
           ) : (
-            <ul className="related-records space-y-4">
+            <ul className="related-records space-y-4 lg:space-y-0">
               {events.map((event) => (
                 <li key={event.eventId} className="border-l-2 border-accent pl-4">
                   <p className="font-serif">{sightingLabel(event.label)}</p>

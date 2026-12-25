@@ -42,18 +42,16 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
   }
 
   const filtered = useMemo(() => {
-    if (!query.trim()) return incidents;
-    const q = query.toLowerCase();
-    return incidents.filter(
-      (inc) =>
-        inc.title?.toLowerCase().includes(q) ||
-        inc.location_text?.toLowerCase().includes(q) ||
-        inc.country?.toLowerCase().includes(q) ||
-        inc.branch?.toLowerCase().includes(q) ||
-        inc.source_agency?.toLowerCase().includes(q) ||
-        inc.case_id?.toLowerCase().includes(q) ||
-        inc.summary?.toLowerCase().includes(q)
-    );
+    // Every word has to appear, in any order and any field: "levelland texas 1957".
+    const words = query.toLowerCase().split(/[\s,]+/).filter(Boolean);
+    if (words.length === 0) return incidents;
+    return incidents.filter((inc) => {
+      const text = [
+        inc.title, inc.location_text, inc.country, inc.branch, inc.source_agency,
+        inc.case_id, inc.occurred_at, inc.occurred_at_text, inc.summary,
+      ].join(" ").toLowerCase();
+      return words.every((word) => text.includes(word));
+    });
   }, [incidents, query]);
 
   if (incidents.length === 0) {
