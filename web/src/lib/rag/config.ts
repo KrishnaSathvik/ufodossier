@@ -12,7 +12,7 @@ export type RagAttempt = {
  * there cannot change which model answers.
  */
 export const RAG_ATTEMPTS: RagAttempt[] = [
-  { role: "primary", model: "claude-opus-5-6", effort: "medium" },
+  { role: "primary", model: "claude-opus-unavailable-test", effort: "medium" },
   { role: "backup", model: "claude-sonnet-5-6", effort: "medium" },
 ];
 
