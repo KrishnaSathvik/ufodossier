@@ -86,7 +86,7 @@ async function getSimilar(id: string) {
     .single();
 
   if (!inc?.embedding) {
-    const { data } = await sb.from("incidents").select("id, slug, case_id, occurred_at, title, branch").neq("id", id).limit(4);
+    const { data } = await sb.from("incidents").select("id, slug, case_id, occurred_at, title, branch").eq("flagged", false).neq("id", id).limit(4);
     return data ?? [];
   }
 
@@ -122,6 +122,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: incident.title,
     description: incident.summary,
     alternates: { canonical },
+    // Duplicate excerpts keep their links but stay out of search results.
+    ...(incident.flagged ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: incident.title,
       description: incident.summary,

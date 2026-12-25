@@ -1,6 +1,7 @@
 import { createHash, randomBytes } from "crypto";
 import { NextRequest } from "next/server";
 import { buildUserMessage } from "@/lib/rag/context";
+import { isFollowUp, parseHistory } from "@/lib/rag/conversation";
 import { getCachedExample } from "@/lib/rag/exampleCache";
 import { generateGroundedAnswer } from "@/lib/rag/generate";
 import { isOffTopic, OFF_TOPIC_TEXT } from "@/lib/rag/guard";
@@ -102,6 +103,8 @@ export async function POST(req: NextRequest) {
   if (!question || typeof question !== "string" || question.length > 500) {
     return new Response("invalid question", { status: 400 });
   }
+  const history = parseHistory(body?.history);
+  const followUp = isFollowUp(question, history);
 
   const forwarded = req.headers.get("x-forwarded-for");
   const ip = forwarded?.split(",")[0]?.trim() ?? "unknown";
@@ -132,7 +135,7 @@ export async function POST(req: NextRequest) {
           return;
         }
 
-        if (isOffTopic(question)) {
+        if (!followUp && isOffTopic(question)) {
           send({ type: "replace", text: OFF_TOPIC_TEXT });
           send({ type: "citations", citations: [] });
           send({ type: "citation_status", status: "abstained", invalid: [] });
@@ -140,7 +143,7 @@ export async function POST(req: NextRequest) {
           return;
         }
 
-        const retrieved = await retrieveEvidence(question);
+        const retrieved = await retrieveEvidence(question, followUp ? history : []);
         const generated = await generateGroundedAnswer({
           user: buildUserMessage(
             question,
@@ -149,6 +152,7 @@ export async function POST(req: NextRequest) {
             retrieved.facts,
             retrieved.scopedFiles,
             retrieved.note,
+            history,
           ),
           allowedCaseIds: retrieved.allowedCaseIds,
           sourceOnlyIds: retrieved.sourceOnlyIds,
@@ -165,6 +169,11 @@ export async function POST(req: NextRequest) {
           invalid: generated.invalid,
         });
 
+        console.info(
+          `[ask] ${generated.result.provider} ${generated.result.model} ${generated.result.reasoningEffort ?? "default"} ` +
+            `(${generated.result.attemptRole}), ${generated.result.usage.inputTokens ?? "?"} in, ` +
+            `${generated.result.usage.outputTokens ?? "?"} out, ${generated.status}`,
+        );
         const config = getRagConfig();
         const slug = randomBytes(5).toString("hex").slice(0, 8);
         const citedIds = retrieved.incidents

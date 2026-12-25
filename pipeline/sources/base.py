@@ -108,16 +108,31 @@ RELEASE_DATE_TO_NUMBER: dict[str, int] = {
     "7/10/26": 4,
     "8/7/26": 5,
     "9/18/26": 6,
+    "10/23/26": 7,
+    "11/20/26": 8,
+    "12/11/26": 9,
 }
 
 RELEASE_NUMBER_TO_LABEL: dict[int, str] = {
-    1: "Release 01",
-    2: "Release 02",
-    3: "Release 03",
-    4: "Release 04",
-    5: "Release 05",
-    6: "Release 06",
+    number: f"Release {number:02d}" for number in RELEASE_DATE_TO_NUMBER.values()
 }
+
+
+def clean_incident_date(raw: str | None, title: str | None = None) -> str | None:
+    """
+    Undo a spreadsheet slip in the official CSV: a bare year typed into a date
+    column is stored as a day in 1905 (2023 becomes 7/15/05, 1957 becomes
+    5/10/05). The title carries the same year, so it has to agree.
+    """
+    text = normalize_ws(raw)
+    if not text:
+        return None
+    parsed = parse_us_short_date(text)
+    if parsed and parsed.year % 100 == 5 and re.fullmatch(r"\d{1,2}/\d{1,2}/\d{2}", text):
+        year = (date(1905, parsed.month, parsed.day) - date(1899, 12, 30)).days
+        if str(year) in (title or ""):
+            return str(year)
+    return text
 
 
 def release_number_for_date(raw: str | None) -> int | None:

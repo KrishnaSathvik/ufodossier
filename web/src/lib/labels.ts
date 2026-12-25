@@ -1,5 +1,6 @@
 const PROCESSING_STATE_LABELS: Record<string, string> = {
   pdf_processed: "Text read",
+  pdf_pending: "File listed, not read yet",
   pdf_source_only: "File only, no case written up",
   video_metadata_only: "Video listed, no transcript",
   audio_metadata_only: "Audio listed, no transcript",

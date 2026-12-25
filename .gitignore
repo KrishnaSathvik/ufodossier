@@ -56,7 +56,7 @@ web/out/
 # index the site reads at build time
 pipeline/snapshots/**/uap-data.csv
 pipeline/snapshots/**/records.json
-!pipeline/snapshots/pursue/2026-09-18-official/records.json
+!pipeline/snapshots/pursue/*-official/records.json
 pipeline/snapshots/**/manifest.csv
 
 # local-only pipeline artifacts

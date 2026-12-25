@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getSupabaseServer } from "@/lib/supabase";
+import { visibleOnly } from "@/lib/visibility";
 import { listFragments, listReleases, listSources } from "@/lib/corpus/catalog";
 
 export const revalidate = 3600; // regenerate hourly
@@ -14,9 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let from = 0;
   const batchSize = 200;
   while (true) {
-    const { data, error } = await sb
-      .from("incidents")
-      .select("slug, extracted_at")
+    const { data, error } = await visibleOnly(sb.from("incidents").select("slug, extracted_at"))
       .not("slug", "is", null)
       .order("id")
       .range(from, from + batchSize - 1);

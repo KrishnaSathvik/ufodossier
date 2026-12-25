@@ -49,6 +49,7 @@ export function VideoCard({ video }: VideoCardProps) {
               <img
                 src={video.thumbnail_url}
                 alt=""
+                loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover"
               />
             )}

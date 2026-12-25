@@ -21,6 +21,7 @@ from urllib.parse import unquote, urlparse
 from .base import (
     RELEASE_NUMBER_TO_LABEL,
     SourceRecord,
+    clean_incident_date,
     identity_key,
     normalize_ws,
     parse_us_short_date,
@@ -63,6 +64,10 @@ AGENCY_MAP = {
     "u.s. government": "USG",
     "eop": "EOP",
     "executive office of the president": "EOP",
+    "faa": "FAA",
+    "federal aviation administration": "FAA",
+    "nara": "NARA",
+    "national archives and records administration": "NARA",
 }
 
 
@@ -172,7 +177,7 @@ def parse_manifest_csv(text: str) -> list[SourceRecord]:
                 description=desc or None,
                 agency=agency_norm,
                 agency_raw=agency_raw,
-                incident_date_hint=incident_date or None,
+                incident_date_hint=clean_incident_date(incident_date, title),
                 incident_location_hint=incident_loc or None,
                 original_url=original_url,
                 download_url=download_url,

@@ -10,7 +10,8 @@ UFO Dossier is a searchable, source-grounded archive of publicly released U.S. g
 - **DB**: Supabase (Postgres + pgvector + Storage). Schema in `db/schema.sql`
 - **Pipeline**: Python 3. `pipeline/ingest_manifest.py` -> `pipeline/import_converted.py` -> `pipeline/extract.py` -> `pipeline/embed.py`
 - **Extraction model**: Claude Haiku (`claude-haiku-4-5`) for structured extraction
-- **RAG**: environment-selected. Historical production baseline is `claude-sonnet-4-5-20250929`. The evaluated V2 chain, applied only after `RAG_PROVIDER=openai`, is `gpt-6-sol` at medium, then the same model at low, then `claude-sonnet-5-5` if OpenAI fails. The unset default remains the historical Anthropic model so a process start does not flip production. See `docs/V2_RAG_MODEL_EVAL.md`.
+- **RAG**: environment-selected. With `RAG_PROVIDER=openai` the chain is `gpt-6.2-sol` at medium, the same model at low, then `claude-sonnet-5-5` if OpenAI fails. Unset, it uses `claude-opus-5-6`. Model names replaced since the eval in `docs/V2_RAG_MODEL_EVAL.md` are mapped in `web/src/lib/rag/config.ts`.
+- **New releases**: save the official list as `pipeline/snapshots/pursue/<date>-official/records.json`, add the release date in `pipeline/sources/base.py`, then run `python -m pipeline.release_import prepare`, `load` and `publish` (see the notes at the top of that file). `load` keeps cases hidden from the live site until `publish`.
 - **Embeddings**: Voyage AI (`voyage-3`, 1024-d zero-padded to 1536). `EMBEDDING_PROVIDER=voyage` and `EMBEDDING_MODEL=voyage-3`. A Voyage failure does not switch to OpenAI embeddings.
 
 ## The non-negotiable

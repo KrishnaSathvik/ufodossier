@@ -1,4 +1,5 @@
 import type { FragmentRecord, SourceRecord } from "@/lib/corpus/catalog";
+import type { ConversationTurn } from "./conversation";
 import type { CanonicalContext, RetrievedFile, RetrievedIncident } from "./types";
 
 export function formatFacts(cases: FragmentRecord[], files: SourceRecord[], mapPoints: number): string {
@@ -29,6 +30,7 @@ export function buildUserMessage(
   facts = "",
   scopedFiles = "",
   note = "",
+  history: ConversationTurn[] = [],
 ): string {
   const cases = incidents.length
     ? incidents.map((incident) => formatIncident(incident)).join("\n\n---\n\n")
@@ -40,7 +42,13 @@ export function buildUserMessage(
     ? `\nFiles of the kind this question asks about:\n${scopedFiles}\n`
     : "";
 
-  return `Question: ${question}
+  const earlier = history.length
+    ? `Earlier in this conversation:\n${history
+        .map((turn) => `Reader: ${turn.question}\nYou: ${turn.answer.replace(/\s*\[[A-Za-z0-9-]+\]/g, "")}`)
+        .join("\n\n")}\n\n`
+    : "";
+
+  return `${earlier}Question: ${question}
 
 Archive counts:
 ${facts || "None."}

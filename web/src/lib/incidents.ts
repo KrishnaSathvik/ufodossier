@@ -1,11 +1,24 @@
+import { listSources } from "./corpus/catalog";
 import { getSupabaseServer } from "./supabase";
+import thumbnails from "./video-thumbnails.json";
+import { visibleOnly } from "./visibility";
+
+/** First frame of the recording, from DVIDS. All-black first frames are left out of the list. */
+function videoThumbnail(dvidsId: string | null): string | null {
+  const frame = dvidsId ? (thumbnails as Record<string, string>)[dvidsId] : undefined;
+  return frame ? `https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/${frame}/486x274_q95.jpg` : null;
+}
+
+function shorten(text: string | null): string | null {
+  if (!text) return null;
+  return text.length > 150 ? `${text.slice(0, 147)}...` : text;
+}
 
 export async function getMapIncidents() {
   const sb = getSupabaseServer();
-  const { data } = await sb
-    .from("v_incident_full")
-    .select("id, slug, title, occurred_at, occurred_at_text, branch, location_text, country, lat, lon, resolution_status, case_id, sensor_types, summary, raw_excerpt, image_url, video_url, cover_image_url, source_cover_image_url")
-    .eq("flagged", false)
+  const { data } = await visibleOnly(
+    sb.from("v_incident_full").select("id, slug, title, occurred_at, occurred_at_text, branch, location_text, country, lat, lon, resolution_status, case_id, sensor_types, summary, raw_excerpt, image_url, video_url, cover_image_url, source_cover_image_url"),
+  )
     .not("lat", "is", null)
     .not("lon", "is", null);
   return data ?? [];
@@ -21,10 +34,7 @@ export async function getTotalIncidentCount() {
 
 export async function getGeocodePendingCount() {
   const sb = getSupabaseServer();
-  const { count } = await sb
-    .from("incidents")
-    .select("id", { count: "exact", head: true })
-    .eq("flagged", false)
+  const { count } = await visibleOnly(sb.from("incidents").select("id", { count: "exact", head: true }))
     .not("location_text", "is", null)
     .is("lat", null);
   return count ?? 0;
@@ -140,7 +150,7 @@ export async function getVideosForMedia() {
       filename: d.filename,
       url: d.url,
       embed_url: embedUrl,
-      thumbnail_url: d.cover_image_url ?? null,
+      thumbnail_url: d.cover_image_url ?? videoThumbnail(dvidsId),
       agency: d.agency,
       blurb,
       release: null as number | null,
@@ -164,21 +174,33 @@ export async function getVideosForMedia() {
     if (record.release_number) releaseByDvids.set(dvidsId, record.release_number);
     if (seen.has(dvidsId)) continue;
     seen.add(dvidsId);
-    const blurb = record.description
-      ? record.description.length > 150
-        ? record.description.slice(0, 147) + "..."
-        : record.description
-      : null;
     extras.push({
       id: record.id,
       filename: metadata.video_title || record.title || record.external_id || dvidsId,
       url: `https://www.dvidshub.net/video/${dvidsId}`,
       embed_url: `https://www.dvidshub.net/video/embed/${dvidsId}`,
-      thumbnail_url: null,
+      thumbnail_url: videoThumbnail(dvidsId),
       agency: record.agency,
-      blurb,
+      blurb: shorten(record.description),
       release: record.release_number as number | null,
       dvidsId,
+    });
+  }
+
+  // Videos on the official list that the database does not have yet.
+  for (const source of listSources({ type: "video" })) {
+    if (!source.dvidsId || seen.has(source.dvidsId)) continue;
+    seen.add(source.dvidsId);
+    extras.push({
+      id: source.slug,
+      filename: source.title,
+      url: `https://www.dvidshub.net/video/${source.dvidsId}`,
+      embed_url: `https://www.dvidshub.net/video/embed/${source.dvidsId}`,
+      thumbnail_url: videoThumbnail(source.dvidsId),
+      agency: source.agency,
+      blurb: shorten(source.description),
+      release: source.release as number | null,
+      dvidsId: source.dvidsId,
     });
   }
 
@@ -243,8 +265,32 @@ export async function getDocumentsForMedia() {
     }
   }
 
-  return withCovers.map((d) => ({
-    ...d,
-    incident_slug: slugBySourceFileId[d.id] ?? null,
+  const fromDatabase = withCovers.map((d) => ({
+    id: d.id as string,
+    filename: d.filename as string,
+    url: d.url as string,
+    cover_image_url: d.cover_image_url as string,
+    page_count: d.page_count as number | null,
+    agency: d.agency as string | null,
+    release: d.release as number | null,
+    incident_slug: (slugBySourceFileId[d.id] ?? null) as string | null,
   }));
+
+  // Documents from releases the database does not have yet.
+  const known = new Set(fromDatabase.map((d) => d.release));
+  const newDocuments = listSources({ type: "pdf" })
+    .filter((source) => source.thumbnailUrl && source.originalUrl && !known.has(source.release))
+    .map((source) => ({
+      id: source.slug,
+      filename: source.title,
+      url: source.originalUrl!,
+      cover_image_url: source.thumbnailUrl!,
+      page_count: source.pageCount,
+      agency: source.agency as string | null,
+      release: source.release as number | null,
+      incident_slug: null as string | null,
+    }))
+    .sort((a, b) => (b.release ?? 0) - (a.release ?? 0) || a.filename.localeCompare(b.filename));
+
+  return [...newDocuments, ...fromDatabase];
 }

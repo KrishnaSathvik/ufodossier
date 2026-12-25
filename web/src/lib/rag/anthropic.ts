@@ -11,7 +11,8 @@ export async function generateAnthropic(args: {
   const started = Date.now();
   const stream = client.messages.stream({
     model: args.model,
-    max_tokens: 1024,
+    // Thinking counts toward this cap.
+    max_tokens: 4000,
     system: args.system,
     messages: [{ role: "user", content: args.user }],
   });

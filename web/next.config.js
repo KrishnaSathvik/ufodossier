@@ -1,3 +1,13 @@
+const fs = require("fs");
+const path = require("path");
+
+// Only the newest official file list ships with the site.
+const latestSnapshot = fs
+  .readdirSync(path.join(__dirname, "../pipeline/snapshots/pursue"))
+  .filter((name) => /^\d{4}-\d{2}-\d{2}-official$/.test(name))
+  .sort()
+  .at(-1);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   experimental: {
@@ -8,14 +18,12 @@ const nextConfig = {
   outputFileTracingIncludes: {
     "/*": [
       "../pipeline/reports/corpus_qa/**/*",
-      "../pipeline/snapshots/pursue/2026-09-18-official/records.json",
+      `../pipeline/snapshots/pursue/${latestSnapshot}/records.json`,
       "../pipeline/reports/r2_smoke/extractions.json",
       "../pipeline/reports/r2_complete/odni_extraction.json",
       "../pipeline/reports/r3_full/extractions.json",
       "../pipeline/reports/r3_truncation_fix/results.json",
-      "../pipeline/reports/r4_local/extractions.json",
-      "../pipeline/reports/r5_local/extractions.json",
-      "../pipeline/reports/r6_local/extractions.json",
+      "../pipeline/reports/r*_local/extractions.json",
     ],
   },
   images: {

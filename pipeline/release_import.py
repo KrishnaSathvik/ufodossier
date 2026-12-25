@@ -1,0 +1,592 @@
+"""
+Import one or more PURSUE releases, end to end.
+
+This is the R4-R6 process with the release number as an argument, so a new
+release no longer needs its own runner. The parts that decide what counts as a
+case are the frozen ones: classifier, page router, Haiku extraction, quote
+check, evidence check and Linker V1.
+
+  python -m pipeline.release_import add --releases 7 8 9
+      prepare, then load. Stops before load if anything in prepare failed.
+
+  python -m pipeline.release_import prepare --releases 7 8 9
+      Download the PDFs, read them, extract and check cases, link them, and
+      update the JSON the site reads. Local files only. Safe to run again:
+      finished downloads, OCR and extractions are reused.
+
+  python -m pipeline.release_import load --releases 7 8 9
+      Copy the result to Supabase as HIDDEN rows. The live site skips them.
+
+  python -m pipeline.release_import publish --releases 7 8 9
+      Make those rows public. Run only after the preview is approved.
+
+Keys come from pipeline/.env, as before.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+import re
+import sys
+import time
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+logger = logging.getLogger(__name__)
+
+ROOT = Path(__file__).resolve().parents[1]
+SNAPSHOTS = ROOT / "pipeline" / "snapshots" / "pursue"
+REPORTS = ROOT / "pipeline" / "reports"
+CORPUS = REPORTS / "corpus_qa"
+COVERAGE = CORPUS / "source_coverage.json"
+GRAPH = CORPUS / "linker" / "full_graph.json"
+
+CALL_COST = 0.02  # USD, the conservative per-call figure used for R3-R6
+DEFAULT_MAX_USD = 5.0
+FIRST_RELEASE = 7  # Releases 1-6 were loaded by their own runners
+
+# Columns the incidents table accepts from an extracted case.
+INCIDENT_COLUMNS = (
+    "case_id", "slug", "source_page", "occurred_at", "occurred_at_precision",
+    "occurred_at_text", "location_text", "country", "region", "branch",
+    "reporting_unit", "sensor_types", "duration_seconds", "altitude_feet",
+    "shape_description", "size_description", "title", "summary", "raw_excerpt",
+    "resolution_status", "resolution_notes", "extracted_at",
+    "extraction_model", "extraction_version",
+)
+
+
+def staged_reason(release: int) -> str:
+    """Marks rows that are loaded but not approved. The web preview reads it."""
+    return f"staged_release_{release:02d}"
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _load_env() -> None:
+    env_path = Path(__file__).parent / ".env"
+    if not env_path.exists():
+        return
+    for line in env_path.read_text().splitlines():
+        if "=" in line and not line.strip().startswith("#"):
+            key, value = line.split("=", 1)
+            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+def _read(path: Path) -> Any:
+    return json.loads(path.read_text())
+
+
+def _write(path: Path, payload: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2, default=str) + "\n")
+
+
+def report_dir(release: int) -> Path:
+    return REPORTS / f"r{release}_local"
+
+
+def cache_dir(release: int) -> Path:
+    return ROOT / ".cache" / "files" / "pursue" / f"r{release}"
+
+
+def latest_snapshot() -> Path:
+    found = sorted(SNAPSHOTS.glob("*-official/records.json"))
+    if not found:
+        raise FileNotFoundError(f"no official snapshot under {SNAPSHOTS}")
+    return found[-1]
+
+
+def official_records() -> list[dict[str, Any]]:
+    return _read(latest_snapshot())
+
+
+def release_records(release: int) -> list[dict[str, Any]]:
+    rows = [row for row in official_records() if row["release_number"] == release]
+    if not rows:
+        raise SystemExit(f"Release {release:02d} is not in {latest_snapshot().parent.name}.")
+    return rows
+
+
+def pdf_records(release: int) -> list[dict[str, Any]]:
+    return [r for r in release_records(release) if r["source_type"] == "pdf" and r["external_id"]]
+
+
+# --------------------------------------------------------------------------
+# prepare
+# --------------------------------------------------------------------------
+
+
+def fetch(release: int) -> dict[str, Any]:
+    from pipeline.cache_local_pdfs import cache_one
+    from pipeline.sources.http import OfficialSourceClient
+
+    client = OfficialSourceClient()
+    results, errors = [], []
+    for rec in pdf_records(release):
+        # The official list has spaces in some links.
+        url = (rec["original_url"] or "").replace(" ", "%20")
+        try:
+            results.append(
+                cache_one(
+                    client,
+                    {"external_id": rec["external_id"], "title": rec["title"], "url": url},
+                    cache_dir(release),
+                )
+            )
+        except Exception as exc:  # noqa: BLE001
+            logger.error("download failed: %s (%s)", rec["external_id"], exc)
+            errors.append({"external_id": rec["external_id"], "url": url, "error": str(exc)})
+    for row in results:
+        row.pop("path", None)
+    manifest = {
+        "generated_at": _now(),
+        "release": release,
+        "ok": len(results),
+        "err": len(errors),
+        "total_bytes": sum(row.get("byte_size") or 0 for row in results),
+        "results": results,
+        "errors": errors,
+    }
+    _write(report_dir(release) / "cache_manifest.json", manifest)
+    return manifest
+
+
+def classify(release: int) -> dict[str, Any]:
+    from pipeline.local_readiness import run_stage_a
+
+    return run_stage_a(cache_dir(release), report_dir(release), reuse_ocr=True)
+
+
+def _text_for(row: dict[str, Any]) -> str:
+    if not row.get("text_path"):
+        return ""
+    path = ROOT / row["text_path"]
+    return path.read_text() if path.is_file() else ""
+
+
+def _to_extract(release: int) -> list[dict[str, Any]]:
+    """Classified documents that hold cases and have not been extracted yet."""
+    out = report_dir(release)
+    done: set[str] = set()
+    if (out / "extractions.json").exists():
+        done = set(_read(out / "extractions.json").get("completed") or [])
+    rows = _read(out / "classifications.json")["results"]
+    return [r for r in rows if r["extraction_action"] == "extract" and r["filename"] not in done]
+
+
+def estimate(releases: list[int]) -> dict[str, Any]:
+    from pipeline.section_router import select_chunks
+
+    documents = sections = 0
+    for release in releases:
+        for row in _to_extract(release):
+            _, chunks = select_chunks(_text_for(row), strategy="auto")
+            documents += 1
+            sections += len(chunks)
+    return {
+        "documents": documents,
+        "haiku_calls": sections,
+        "estimated_usd": round(sections * CALL_COST, 2),
+    }
+
+
+def extract(release: int) -> dict[str, Any]:
+    from pipeline.extract import JSON_STATS, reset_json_stats
+    from pipeline.smoke_r2_extract import extract_local, reset_chunk_plan
+
+    out = report_dir(release)
+    path = out / "extractions.json"
+    payload = (
+        _read(path)
+        if path.exists()
+        else {
+            "release": f"{release:02d}",
+            "completed": [],
+            "validated_incidents": [],
+            "rejected_incidents": [],
+            "evidence_insufficient_incidents": [],
+            "haiku_calls": 0,
+        }
+    )
+    for row in _to_extract(release):
+        reset_json_stats()
+        reset_chunk_plan()
+        stub = {
+            "filename": row["filename"],
+            "agency": row.get("agency"),
+            "file_type": "pdf",
+            "id": f"local:{row['filename']}",
+        }
+        accepted, rejected, insufficient = extract_local(stub, _text_for(row))
+        for inc in accepted:
+            inc["source_external_id"] = row.get("external_id")
+            inc["document_class"] = row["classification"]["document_class"]
+            inc["release"] = f"{release:02d}"
+        payload["validated_incidents"].extend(accepted)
+        payload["rejected_incidents"].extend(rejected)
+        payload["evidence_insufficient_incidents"].extend(insufficient)
+        payload["completed"].append(row["filename"])
+        payload["haiku_calls"] += JSON_STATS.get("haiku_calls") or 0
+        payload["generated_at"] = _now()
+        # Save after every document so a stop never pays for the same one twice.
+        _write(path, payload)
+        logger.info(
+            "%s: %d cases kept, %d failed the quote check, %d too thin",
+            row["filename"], len(accepted), len(rejected), len(insufficient),
+        )
+    if not path.exists():
+        _write(path, payload)
+    return payload
+
+
+def _event_number(event_id: str) -> int:
+    match = re.fullmatch(r"evt-(\d+)", event_id)
+    return int(match.group(1)) if match else 0
+
+
+def _linker_catalog() -> dict[str, dict[str, Any]]:
+    """Same shape as linker.run_v1.load_catalog, read from the committed snapshot."""
+    catalog: dict[str, dict[str, Any]] = {}
+    for rec in official_records():
+        if not rec["external_id"] or rec["external_id"] in catalog and rec["source_type"] != "pdf":
+            continue
+        meta = rec.get("metadata") or {}
+        catalog[rec["external_id"]] = {
+            "title": rec["title"] or "",
+            "type": (rec["source_type"] or "").upper(),
+            "pdf_pairing": meta.get("pdf_pairing") or "",
+            "incident_location": rec["incident_location_hint"] or "",
+            "incident_date": rec["incident_date_hint"] or "",
+            "description": rec["description"] or "",
+            "agency": rec["agency_raw"] or "",
+        }
+    return catalog
+
+
+def link(releases: list[int]) -> dict[str, Any]:
+    """
+    Run Linker V1 over the new releases and add the result to the site graph.
+
+    Existing events keep their ids. Places that overlap across files are saved
+    for review, never merged, which is the rule R1-R6 followed.
+    """
+    from pipeline.linker.candidate_generation import generate_candidates
+    from pipeline.linker.relationship_rules import apply_rules
+
+    incidents: list[dict[str, Any]] = []
+    classifications: list[dict[str, Any]] = []
+    for release in releases:
+        incidents += _read(report_dir(release) / "extractions.json")["validated_incidents"]
+        classifications += _read(report_dir(release) / "classifications.json")["results"]
+    texts = {
+        row["filename"]: _text_for(row)
+        for row in classifications
+        if not (row.get("classification") or {}).get("contains_incidents")
+    }
+    catalog = _linker_catalog()
+    candidates = generate_candidates(
+        incidents=incidents, classifications=classifications, catalog=catalog, texts=texts
+    )
+    payload = apply_rules(
+        incidents=incidents,
+        classifications=classifications,
+        catalog=catalog,
+        candidates=candidates,
+        texts=texts,
+    )
+
+    graph = _read(GRAPH)
+    new_files = {row["filename"] for row in classifications}
+    replaced = {
+        member["event_id"] for member in graph["event_members"] if member["source_filename"] in new_files
+    }
+    for key in ("canonical_events", "event_members", "event_sources"):
+        graph[key] = [row for row in graph[key] if row["event_id"] not in replaced]
+
+    start = max((_event_number(e["event_id"]) for e in graph["canonical_events"]), default=0)
+    renamed = {
+        event["event_id"]: f"evt-{start + index:04d}"
+        for index, event in enumerate(payload["canonical_events"], start=1)
+    }
+    for key in ("canonical_events", "event_members", "event_sources"):
+        for row in payload[key]:
+            row["event_id"] = renamed[row["event_id"]]
+            graph[key].append(row)
+    _write(GRAPH, graph)
+
+    review = [d for d in payload["decisions"] if d["status"] in {"review_supported", "needs_review"}]
+    for row in review:
+        row["left"] = renamed.get(row["left"], row["left"])
+        row["right"] = renamed.get(row["right"], row["right"])
+    name = "_".join(f"r{release}" for release in releases)
+    _write(CORPUS / "linker" / f"review_{name}.json", review)
+    return {"events": len(payload["canonical_events"]), "for_review": len(review)}
+
+
+def _pairings(rec: dict[str, Any]) -> int:
+    meta = rec.get("metadata") or {}
+    raw = f"{meta.get('pdf_pairing') or ''}|{meta.get('video_pairing') or ''}"
+    return len([part for part in raw.split("|") if part.strip()])
+
+
+def coverage(releases: list[int]) -> dict[str, Any]:
+    """Update the per-file list behind /sources, /releases, /audio and Ask."""
+    payload = _read(COVERAGE)
+    rows = [row for row in payload["records"] if row["release"] not in releases]
+    for release in releases:
+        out = report_dir(release)
+        classified = {}
+        if (out / "classifications.json").exists():
+            classified = {r["external_id"]: r for r in _read(out / "classifications.json")["results"]}
+        accepted: Counter[str] = Counter()
+        if (out / "extractions.json").exists():
+            accepted.update(
+                i["source_external_id"] for i in _read(out / "extractions.json")["validated_incidents"]
+            )
+        failed: set[str] = set()
+        if (out / "cache_manifest.json").exists():
+            failed = {e["external_id"] for e in _read(out / "cache_manifest.json")["errors"]}
+        for rec in release_records(release):
+            kind, eid = rec["source_type"], rec["external_id"]
+            media = kind in {"image", "video", "audio"}
+            row = classified.get(eid) if kind == "pdf" else None
+            action = (row or {}).get("extraction_action")
+            if media:
+                bucket = f"{kind}_metadata_only"
+            elif action == "extract":
+                bucket = "pdf_processed"
+            elif action == "source_only":
+                bucket = "pdf_source_only"
+            elif eid in failed:
+                bucket = "unrecoverable"
+            else:
+                bucket = "pdf_pending"
+            rows.append(
+                {
+                    "provider": rec["provider"],
+                    "release": release,
+                    "external_id": eid,
+                    "identity_key": rec["identity_key"],
+                    "agency": rec["agency"],
+                    "type": kind,
+                    "status": rec["status"],
+                    "title": rec["title"],
+                    "classification": ((row or {}).get("classification") or {}).get("document_class"),
+                    "extract_or_source_only": "metadata_only" if media else action or "unprocessed",
+                    "accepted_incident_count": accepted[eid] if kind == "pdf" else 0,
+                    "media_only": media,
+                    "paired_source_count": _pairings(rec),
+                    "qa_bucket": bucket,
+                }
+            )
+    payload["generated_at"] = _now()
+    payload["records"] = rows
+    _write(COVERAGE, payload)
+    return {"files": len(rows), "by_state": dict(Counter(r["qa_bucket"] for r in rows if r["release"] in releases))}
+
+
+def prepare(releases: list[int], max_usd: float) -> int:
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        raise SystemExit("ANTHROPIC_API_KEY is missing from pipeline/.env.")
+    failed = 0
+    for release in releases:
+        got = fetch(release)
+        failed += got["err"]
+        print(f"Release {release:02d}: {got['ok']} PDFs ready, {got['err']} failed")
+        classify(release)
+    cost = estimate(releases)
+    print(f"To extract: {cost['documents']} documents, about ${cost['estimated_usd']:.2f}")
+    if cost["estimated_usd"] > max_usd:
+        print(f"Stopped: that is over the ${max_usd:.2f} limit. Nothing was spent.")
+        return 2
+    for release in releases:
+        extract(release)
+    print("Linked:", link(releases))
+    print("Site list:", coverage(releases))
+    if failed:
+        print(f"{failed} PDFs did not download. Run the same command again to retry them.")
+    return 1 if failed else 0
+
+
+# --------------------------------------------------------------------------
+# load and publish
+# --------------------------------------------------------------------------
+
+
+def _one(sb: Any, table: str, columns: str = "*", **match: Any) -> dict[str, Any] | None:
+    query = sb.table(table).select(columns)
+    for column, value in match.items():
+        query = query.eq(column, value)
+    rows = query.limit(1).execute().data or []
+    return rows[0] if rows else None
+
+
+def _release_row(sb: Any, release: int) -> str:
+    row = _one(sb, "releases", "id", tranche_number=release)
+    if row:
+        return row["id"]
+    records = release_records(release)
+    row = {
+        "tranche_number": release,
+        "captured_at": _now(),
+        "released_at": records[0]["release_date"],
+        "file_count": len(records),
+        "provider": "pursue",
+        "release_label": f"Release {release:02d}",
+        "is_public": False,
+    }
+    return sb.table("releases").insert(row).execute().data[0]["id"]
+
+
+def _source_records(sb: Any, release: int, classified: dict[str, dict]) -> dict[str, str]:
+    """Insert missing registry rows as pending. Rows that exist are not touched."""
+    ids: dict[str, str] = {}
+    for rec in release_records(release):
+        existing = _one(sb, "source_records", "id", provider="pursue", identity_key=rec["identity_key"])
+        if existing:
+            ids[rec["identity_key"]] = existing["id"]
+            continue
+        clf = (classified.get(rec["external_id"]) or {}).get("classification") or {}
+        row = {
+            **rec,
+            "status": "pending",
+            "document_class": clf.get("document_class"),
+            "contains_incidents": clf.get("contains_incidents"),
+        }
+        ids[rec["identity_key"]] = sb.table("source_records").insert(row).execute().data[0]["id"]
+    return ids
+
+
+def load(release: int) -> dict[str, int]:
+    from pipeline.db import get_supabase
+    from pipeline.embed import embed_batch
+    from pipeline.geocode import MIN_DELAY, confidence_from_importance, geocode_location
+
+    out = report_dir(release)
+    classified = {r["external_id"]: r for r in _read(out / "classifications.json")["results"]}
+    downloads = {r["external_id"]: r for r in _read(out / "cache_manifest.json")["results"]}
+    incidents = _read(out / "extractions.json")["validated_incidents"]
+
+    sb = get_supabase()
+    release_id = _release_row(sb, release)
+    record_ids = _source_records(sb, release, classified)
+
+    files: dict[str, str] = {}
+    by_id = {r["external_id"]: r for r in pdf_records(release)}
+    for eid, got in downloads.items():
+        existing = _one(sb, "source_files", "id", url=got["url"])
+        if existing:
+            files[eid] = existing["id"]
+            continue
+        rec = by_id[eid]
+        row = {
+            "release_id": release_id,
+            "url": got["url"],
+            "filename": f"{eid}.pdf",
+            "file_type": "pdf",
+            "agency": rec["agency"],
+            "released_at": rec["release_date"],
+            "sha256": got["sha256"],
+            "byte_size": got["byte_size"],
+            "page_count": (classified.get(eid) or {}).get("page_count"),
+            "processed_at": _now(),
+            "source_record_id": record_ids[rec["identity_key"]],
+        }
+        files[eid] = sb.table("source_files").insert(row).execute().data[0]["id"]
+
+    pending = [i for i in incidents if not _one(sb, "incidents", "id", case_id=i["case_id"])]
+    vectors = embed_batch([f"{i['title']}\n{i['summary']}\n{i['raw_excerpt']}" for i in pending])
+    places: dict[str, dict | None] = {}
+    for inc, vector in zip(pending, vectors):
+        eid = inc["source_external_id"]
+        row = {key: inc[key] for key in INCIDENT_COLUMNS if inc.get(key) is not None}
+        row["source_file_id"] = files[eid]
+        row["embedding"] = "[" + ",".join(str(x) for x in vector) + "]"
+        row["flagged"] = True
+        row["flag_reason"] = staged_reason(release)
+        place = (inc.get("location_text") or "").strip()
+        if place and place not in places:
+            places[place] = geocode_location(place)
+            time.sleep(MIN_DELAY)
+        hit = places.get(place)
+        if hit:
+            row.update(
+                lat=hit["lat"],
+                lon=hit["lon"],
+                geocode_method="nominatim",
+                geocode_confidence=confidence_from_importance(hit["importance"]),
+            )
+        saved = sb.table("incidents").insert(row).execute().data[0]
+        sb.table("incident_sources").insert(
+            {
+                "incident_id": saved["id"],
+                "source_record_id": record_ids[by_id[eid]["identity_key"]],
+                "source_file_id": files[eid],
+                "role": "primary",
+            }
+        ).execute()
+    return {"files": len(files), "cases_added_hidden": len(pending), "already_there": len(incidents) - len(pending)}
+
+
+def publish(release: int) -> dict[str, int]:
+    from pipeline.db import get_supabase
+
+    sb = get_supabase()
+    shown = (
+        sb.table("incidents")
+        .update({"flagged": False, "flag_reason": None})
+        .eq("flag_reason", staged_reason(release))
+        .execute()
+    )
+    sb.table("source_records").update({"status": "active"}).eq("release_number", release).eq(
+        "status", "pending"
+    ).execute()
+    sb.table("releases").update({"is_public": True, "incident_count": len(shown.data or [])}).eq(
+        "tranche_number", release
+    ).execute()
+    return {"cases_now_public": len(shown.data or [])}
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Import PURSUE releases")
+    parser.add_argument("command", choices=["add", "prepare", "coverage", "load", "publish"])
+    parser.add_argument("--releases", type=int, nargs="+", required=True)
+    parser.add_argument("--max-usd", type=float, default=DEFAULT_MAX_USD)
+    args = parser.parse_args(argv)
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    _load_env()
+
+    releases = sorted(set(args.releases))
+    if releases[0] < FIRST_RELEASE:
+        raise SystemExit(f"Releases before {FIRST_RELEASE:02d} are already loaded.")
+
+    if args.command in {"add", "prepare"}:
+        code = prepare(releases, args.max_usd)
+        if code or args.command == "prepare":
+            return code
+    if args.command == "coverage":
+        print(coverage(releases))
+        return 0
+    if args.command in {"add", "load"}:
+        for release in releases:
+            print(f"Release {release:02d}: {load(release)}")
+        return 0
+
+    for release in releases:
+        print(f"Release {release:02d}: {publish(release)}")
+    from pipeline.seed_collections import seed
+
+    seed()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

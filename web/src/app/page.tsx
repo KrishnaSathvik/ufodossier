@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { RedactedExcerpt } from "@/components/RedactedExcerpt";
 import { getSupabaseServer } from "@/lib/supabase";
 import { getCorpusStats, listReleases } from "@/lib/corpus/catalog";
+import { visibleOnly } from "@/lib/visibility";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -36,15 +37,12 @@ async function getStats() {
   };
 
   // Public case-file count is unflagged incidents. Flagged duplicate excerpts stay out.
-  const { count: curated } = await sb
-    .from("incidents")
-    .select("id", { count: "exact", head: true })
-    .eq("flagged", false);
-  const { count: unresolvedCurated } = await sb
-    .from("incidents")
-    .select("id", { count: "exact", head: true })
-    .eq("flagged", false)
-    .eq("resolution_status", "unresolved");
+  const { count: curated } = await visibleOnly(
+    sb.from("incidents").select("id", { count: "exact", head: true }),
+  );
+  const { count: unresolvedCurated } = await visibleOnly(
+    sb.from("incidents").select("id", { count: "exact", head: true }),
+  ).eq("resolution_status", "unresolved");
 
   return {
     ...base,
@@ -55,10 +53,9 @@ async function getStats() {
 
 async function getAllIncidents(limit = 30) {
   const sb = getSupabaseServer();
-  const { data } = await sb
-    .from("v_incident_full")
-    .select("id, slug, title, occurred_at, occurred_at_text, branch, source_agency, location_text, country, region, resolution_status, sensor_types, image_url, video_url, summary, raw_excerpt, case_id, tranche_number")
-    .eq("flagged", false)
+  const { data } = await visibleOnly(
+    sb.from("v_incident_full").select("id, slug, title, occurred_at, occurred_at_text, branch, source_agency, location_text, country, region, resolution_status, sensor_types, image_url, video_url, summary, raw_excerpt, case_id, tranche_number"),
+  )
     .order("tranche_number", { ascending: false, nullsFirst: false })
     .order("occurred_at", { ascending: false, nullsFirst: false })
     .limit(limit);
@@ -67,10 +64,9 @@ async function getAllIncidents(limit = 30) {
 
 async function getFeatured() {
   const sb = getSupabaseServer();
-  const { data } = await sb
-    .from("v_incident_full")
-    .select("*")
-    .eq("flagged", false)
+  const { data } = await visibleOnly(
+    sb.from("v_incident_full").select("*"),
+  )
     .eq("resolution_status", "unresolved")
     .not("tranche_number", "is", null)
     .order("tranche_number", { ascending: false, nullsFirst: false })

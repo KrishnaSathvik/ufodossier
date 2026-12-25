@@ -1,0 +1,87 @@
+{
+  "provider": "pursue",
+  "snapshot_date": "2026-12-25",
+  "source_url": "https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-data.csv",
+  "csv_characters": 889318,
+  "record_count": 602,
+  "by_release": {
+    "6": {
+      "total": 75,
+      "types": {
+        "pdf": 59,
+        "video": 15,
+        "audio": 1
+      }
+    },
+    "1": {
+      "total": 158,
+      "types": {
+        "pdf": 116,
+        "video": 27,
+        "image": 14,
+        "audio": 1
+      }
+    },
+    "3": {
+      "total": 72,
+      "types": {
+        "pdf": 53,
+        "image": 10,
+        "video": 6,
+        "audio": 3
+      }
+    },
+    "2": {
+      "total": 64,
+      "types": {
+        "pdf": 6,
+        "video": 51,
+        "audio": 7
+      }
+    },
+    "4": {
+      "total": 40,
+      "types": {
+        "pdf": 14,
+        "video": 19,
+        "audio": 4,
+        "image": 3
+      }
+    },
+    "5": {
+      "total": 41,
+      "types": {
+        "pdf": 22,
+        "video": 16,
+        "image": 3
+      }
+    },
+    "9": {
+      "total": 81,
+      "types": {
+        "pdf": 78,
+        "audio": 3
+      }
+    },
+    "8": {
+      "total": 43,
+      "types": {
+        "pdf": 40,
+        "video": 3
+      }
+    },
+    "7": {
+      "total": 28,
+      "types": {
+        "pdf": 28
+      }
+    }
+  },
+  "by_type": {
+    "pdf": 416,
+    "video": 137,
+    "audio": 19,
+    "image": 30
+  },
+  "note": "Releases 01-06 carried over unchanged from 2026-09-18-official after checking title, link, description and video id against the live file. One row differs upstream: DOW-UAP-D042. Releases 07-09 are new."
+}

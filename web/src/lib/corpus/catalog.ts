@@ -1,4 +1,4 @@
-import { readFileSync } from "fs";
+import { readdirSync, readFileSync } from "fs";
 import path from "path";
 import type { CanonicalContext } from "@/lib/rag/types";
 
@@ -23,6 +23,7 @@ export type SourceRecord = {
   catalogGeneratedAt: string | null;
   releaseDate: string | null;
   dvidsId: string | null;
+  thumbnailUrl: string | null;
 };
 
 export type FragmentRecord = {
@@ -77,6 +78,7 @@ type OfficialRow = {
   release_date?: string;
   source_type?: string;
   agency?: string;
+  thumbnail_url?: string | null;
   metadata?: { dvids_video_id?: string | number };
 };
 
@@ -121,6 +123,34 @@ function readJsonOptional<T>(rel: string, fallback: T): T {
     if (code === "ENOENT") return fallback;
     throw error;
   }
+}
+
+function listDirs(rel: string): string[] {
+  try {
+    return readdirSync(path.join(repoRoot(), rel));
+  } catch {
+    return [];
+  }
+}
+
+/** A few links on the official list contain spaces. */
+function webUrl(url: string | null | undefined): string | null {
+  return url ? url.replace(/ /g, "%20") : null;
+}
+
+/** The newest official file list. Snapshot folders start with their date. */
+function officialSnapshot(): string {
+  const root = "pipeline/snapshots/pursue";
+  const latest = listDirs(root).filter((name) => /^\d{4}-\d{2}-\d{2}-official$/.test(name)).sort().at(-1);
+  return `${root}/${latest}/records.json`;
+}
+
+/** Releases 04 and later share one report layout: pipeline/reports/r4_local, r5_local, and so on. */
+function localReleases(): number[] {
+  return listDirs("pipeline/reports")
+    .map((name) => Number(name.match(/^r(\d+)_local$/)?.[1] ?? 0))
+    .filter((release) => release >= 4)
+    .sort((a, b) => a - b);
 }
 
 const EXCLUDED_R3_SOURCES = new Set(["DOW-UAP-D088.pdf", "FBI-UAP-D013.pdf"]);
@@ -215,13 +245,12 @@ function loadFragments(): FragmentRecord[] {
     addFragments(byCase, result.validated_incidents, "03");
   }
 
-  for (const [file, release] of [
-    ["pipeline/reports/r4_local/extractions.json", "04"],
-    ["pipeline/reports/r5_local/extractions.json", "05"],
-    ["pipeline/reports/r6_local/extractions.json", "06"],
-  ] as const) {
-    const payload = readJsonOptional<{ validated_incidents?: Record<string, unknown>[] }>(file, {});
-    addFragments(byCase, payload.validated_incidents, release);
+  for (const release of localReleases()) {
+    const payload = readJsonOptional<{ validated_incidents?: Record<string, unknown>[] }>(
+      `pipeline/reports/r${release}_local/extractions.json`,
+      {},
+    );
+    addFragments(byCase, payload.validated_incidents, String(release).padStart(2, "0"));
   }
   return [...byCase.values()];
 }
@@ -229,9 +258,7 @@ function loadFragments(): FragmentRecord[] {
 function loadChecksums(): Map<string, { sha256: string | null; byteSize: number | null }> {
   const files = [
     "pipeline/reports/r3_full/cache_manifest.json",
-    "pipeline/reports/r4_local/cache_manifest.json",
-    "pipeline/reports/r5_local/cache_manifest.json",
-    "pipeline/reports/r6_local/cache_manifest.json",
+    ...localReleases().map((release) => `pipeline/reports/r${release}_local/cache_manifest.json`),
   ];
   const map = new Map<string, { sha256: string | null; byteSize: number | null }>();
   for (const file of files) {
@@ -257,10 +284,7 @@ function loadCatalog(): Catalog {
     "pipeline/reports/corpus_qa/source_coverage.json",
     { records: [] },
   );
-  const official = readJsonOptional<OfficialRow[]>(
-    "pipeline/snapshots/pursue/2026-09-18-official/records.json",
-    [],
-  );
+  const official = readJsonOptional<OfficialRow[]>(officialSnapshot(), []);
   const graph = readJsonOptional<Graph>("pipeline/reports/corpus_qa/linker/full_graph.json", {
     canonical_events: [],
     event_series: [],
@@ -285,7 +309,7 @@ function loadCatalog(): Catalog {
       type: row.type,
       title: row.title || meta?.title || row.identity_key,
       description: meta?.description ?? null,
-      originalUrl: meta?.original_url ?? null,
+      originalUrl: webUrl(meta?.original_url),
       sha256: sum?.sha256 ?? meta?.sha256 ?? null,
       byteSize: sum?.byteSize ?? meta?.byte_size ?? null,
       pageCount: null,
@@ -297,6 +321,7 @@ function loadCatalog(): Catalog {
       catalogGeneratedAt: coverage.generated_at ?? null,
       releaseDate: meta?.release_date ?? null,
       dvidsId: meta?.metadata?.dvids_video_id != null ? String(meta.metadata.dvids_video_id) : null,
+      thumbnailUrl: webUrl(meta?.thumbnail_url),
     };
   });
 
@@ -366,6 +391,7 @@ export function listReleases() {
     .map(([release, rows]) => ({
       release,
       label: `Release ${String(release).padStart(2, "0")}`,
+      releasedOn: rows.find((row) => row.releaseDate)?.releaseDate ?? null,
       records: rows.length,
       pdfs: rows.filter((row) => row.type === "pdf").length,
       media: rows.filter((row) => row.type !== "pdf").length,
@@ -479,30 +505,51 @@ export function allCaseIds(): string[] {
 }
 
 export function searchSources(question: string, limit = 6): SourceRecord[] {
-  const tokens = tokenize(question);
-  const programs = matchedPrograms(question);
-  if (tokens.length === 0 && programs.length === 0) return [];
-
-  const scored = loadCatalog().sources.map((source) => {
-    const hay = [source.title, source.description ?? "", source.agency, source.externalId, source.type]
-      .join(" ")
-      .toLowerCase();
-    let score = 0;
-    for (const token of tokens) {
-      if (!hay.includes(token)) continue;
-      score += token.length >= 4 ? 3 : 1;
-    }
-    for (const program of programs) {
-      if (hay.includes(program.phrase)) score += 20;
-      else if (source.title.toLowerCase().includes(program.short)) score += 12;
-    }
-    return { source, score };
-  });
-  return scored
-    .filter((row) => row.score >= 3)
-    .sort((a, b) => b.score - a.score)
+  return rankByQuestion(question, loadCatalog().sources, (source) => [
+    [source.title, 4],
+    [source.externalId ?? "", 4],
+    [source.agency, 2],
+    [source.type, 1],
+    [source.description ?? "", 2],
+  ])
     .slice(0, limit)
-    .map((row) => row.source);
+    .map((row) => row.item);
+}
+
+/**
+ * Order items by how well they match the words of a question.
+ *
+ * A word that few items contain counts for more, so "Tremonton" beats "film".
+ * Items far behind the best match are dropped.
+ */
+export function rankByQuestion<T>(
+  question: string,
+  items: T[],
+  fieldsOf: (item: T) => [text: string, weight: number][],
+): { item: T; score: number }[] {
+  const patterns = questionTokens(question).map((token) => new RegExp(`(?:^|[^a-z0-9])${token}`));
+  if (patterns.length === 0 || items.length === 0) return [];
+  const prepared = items.map((item) =>
+    fieldsOf(item).map(([text, weight]) => [text.toLowerCase(), weight] as const),
+  );
+  const rarity = patterns.map((pattern) => {
+    const found = prepared.filter((fields) => fields.some(([text]) => pattern.test(text))).length;
+    return Math.log((items.length + 1) / (found + 1));
+  });
+  const scored = items
+    .map((item, index) => {
+      let score = 0;
+      patterns.forEach((pattern, position) => {
+        for (const [text, weight] of prepared[index]) {
+          if (pattern.test(text)) score += weight * rarity[position];
+        }
+      });
+      return { item, score };
+    })
+    .filter((row) => row.score > 0)
+    .sort((a, b) => b.score - a.score);
+  const floor = (scored[0]?.score ?? 0) * 0.3;
+  return scored.filter((row) => row.score >= floor);
 }
 
 /** Known Air Force investigation programs that live mainly in released files, not case titles. */
@@ -540,41 +587,34 @@ export function searchProgramSources(question: string, limit = 8): SourceRecord[
     .map((row) => row.source);
 }
 
-export function searchLocalFragments(question: string, limit = 8): FragmentRecord[] {
-  return scoreLocalFragments(question)
-    .slice(0, limit)
-    .map((row) => row.fragment);
-}
-
 /** Place, year, agency, and case id outweigh a passing mention inside a quote. */
 export function scoreLocalFragments(question: string): { fragment: FragmentRecord; score: number }[] {
-  const tokens = tokenize(question);
-  if (tokens.length === 0) return [];
   const catalog = loadCatalog();
-  const fields = (fragment: FragmentRecord, eventLabel: string): [string, number][] => [
+  return rankByQuestion(question, catalog.fragments, (fragment) => [
     [fragment.locationText ?? "", 6],
     [fragment.occurredAt ?? "", 6],
     [fragment.caseId, 4],
     [fragment.branch ?? "", 4],
     [fragment.title, 4],
-    [eventLabel, 3],
+    [catalog.caseToEvent.get(fragment.caseId.toUpperCase())?.label ?? "", 3],
     [fragment.summary, 2],
     [fragment.rawExcerpt, 1],
-  ];
-  return catalog.fragments
-    .map((fragment) => {
-      const eventLabel = catalog.caseToEvent.get(fragment.caseId.toUpperCase())?.label ?? "";
-      let score = 0;
-      for (const [text, weight] of fields(fragment, eventLabel)) {
-        const hay = text.toLowerCase();
-        for (const token of tokens) {
-          if (hay.includes(token)) score += weight * (token.length > 4 ? 2 : 1);
-        }
-      }
-      return { fragment, score };
-    })
-    .filter((row) => row.score >= 4)
-    .sort((a, b) => b.score - a.score);
+  ]).map((row) => ({ fragment: row.item, score: row.score }));
+}
+
+const MONTHS = [
+  "january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+  "november", "december",
+];
+
+/** Search words. "July 1952" also becomes 1952-07, the way case dates are written. */
+function questionTokens(question: string): string[] {
+  const tokens = tokenize(question).map((token) =>
+    token.length > 4 && token.endsWith("s") && !token.endsWith("ss") ? token.slice(0, -1) : token,
+  );
+  const dated = question.toLowerCase().match(new RegExp(`\\b(${MONTHS.join("|")})\\b[^0-9]*(?:\\d{1,2},?\\s+)?((?:19|20)\\d{2})\\b`));
+  if (dated) tokens.push(`${dated[2]}-${String(MONTHS.indexOf(dated[1]) + 1).padStart(2, "0")}`);
+  return [...new Set(tokens)];
 }
 
 function tokenize(text: string): string[] {
@@ -590,5 +630,6 @@ const STOP = new Set([
   "government", "contain", "contains", "any", "there", "they", "related", "sighting", "sightings",
   "incident", "incidents", "file", "files", "some", "when", "where", "who", "how", "why", "not",
   "but", "all", "can", "you", "near", "around", "happened", "happen", "investigate", "investigated",
-  "investigation", "during", "after", "before",
+  "investigation", "during", "after", "before", "tell", "more", "other", "others", "been", "has",
+  "had", "his", "her", "its", "their", "them", "then", "than", "also", "say", "says", "said",
 ]);

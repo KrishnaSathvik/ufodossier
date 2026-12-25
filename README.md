@@ -22,7 +22,7 @@ We are not affiliated with the U.S. government.
 ## Features
 
 - **Archive** — Published case files, plus the local catalog of fragments and events
-- **Releases and sources** — PURSUE Release 01 through Release 06, with per-file processing state
+- **Releases and sources** — every PURSUE release (01 through 09), with per-file processing state
 - **Map, collections, media, audio** — Geolocated published cases, curated sets, images and video, and official audio metadata
 - **Ask the Archive** — Evidence-grounded answers. Provider and model come from environment variables (`RAG_PROVIDER`, `RAG_MODEL`, `ANTHROPIC_RAG_MODEL`). Extraction stays on Claude Haiku 4.5.
 

@@ -37,7 +37,8 @@ export async function generateOpenAI(args: {
       instructions: args.system,
       input: args.user,
       reasoning: { effort: args.reasoningEffort },
-      max_output_tokens: 1024,
+      // Reasoning counts toward this cap, so a low one can leave no room for the answer.
+      max_output_tokens: 3000,
       stream: true,
     }),
   });

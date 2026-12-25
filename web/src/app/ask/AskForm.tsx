@@ -136,6 +136,15 @@ export function AskForm() {
       { id, question: asked, answer: "", citations: [] },
     ]);
     setLoading(true);
+    // Earlier answers go along so a follow-up like "who filmed it?" keeps its subject.
+    const history = turns
+      .filter((turn) => turn.answer)
+      .slice(-3)
+      .map((turn) => ({
+        question: turn.question,
+        answer: turn.answer,
+        caseIds: sourcesFor(turn.answer, turn.citations).map((citation) => citation.case_id),
+      }));
 
     let receivedText = false;
     const write = (payload: { type?: string; text?: string; citations?: Citation[]; slug?: string }) => {
@@ -147,7 +156,7 @@ export function AskForm() {
       const response = await fetch("/api/ask", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: asked }),
+        body: JSON.stringify({ question: asked, history }),
       });
       if (!response.ok || !response.body) throw new Error("query failed");
 

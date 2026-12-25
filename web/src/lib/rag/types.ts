@@ -42,7 +42,6 @@ export type RetrievedIncident = {
   resolution_status: string | null;
   identity?: CanonicalContext | null;
   similarity?: number;
-  lexicalScore?: number;
 };
 
 export type CanonicalContext = {

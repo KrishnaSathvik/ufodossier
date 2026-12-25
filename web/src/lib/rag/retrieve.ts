@@ -1,13 +1,19 @@
-import { identityForCase, listFragments, listSources, matchedPrograms, scoreLocalFragments, searchProgramSources, searchSources, sourceOnlyIds, type SourceRecord } from "@/lib/corpus/catalog";
+import { getFragmentBySlug, getSource, identityForCase, listFragments, listSources, matchedPrograms, rankByQuestion, scoreLocalFragments, searchProgramSources, searchSources, sourceOnlyIds, type FragmentRecord, type SourceRecord } from "@/lib/corpus/catalog";
 import { formatFacts, formatFileLines } from "./context";
 import { getRagConfig } from "./config";
 import { embedQuestion } from "./embed";
 import { getSupabaseServer } from "@/lib/supabase";
+import { visibleOnly } from "@/lib/visibility";
+import type { ConversationTurn } from "./conversation";
 import type { RetrievedFile, RetrievedIncident } from "./types";
 
 const MATCH_THRESHOLD = 0.45;
 const MATCH_COUNT = 12;
 const STRUCTURED_LIMIT = 8;
+const STRUCTURED_POOL = 300;
+const CASE_LIMIT = 10;
+const CASE_COLUMNS =
+  "id, slug, case_id, title, summary, raw_excerpt, occurred_at, location_text, branch, resolution_status";
 
 const AGENCIES: { pattern: RegExp; code: string; name: string }[] = [
   { pattern: /\bfbi\b/i, code: "FBI", name: "FBI" },
@@ -15,6 +21,7 @@ const AGENCIES: { pattern: RegExp; code: string; name: string }[] = [
   { pattern: /\bnavy\b|\busn\b/i, code: "USN", name: "Navy" },
   { pattern: /\bnasa\b/i, code: "NASA", name: "NASA" },
   { pattern: /\bcia\b/i, code: "CIA", name: "CIA" },
+  { pattern: /\bfaa\b/i, code: "FAA", name: "FAA" },
   { pattern: /\barmy\b/i, code: "USA", name: "Army" },
 ];
 
@@ -46,7 +53,14 @@ const TOPIC_STOP = new Set([
 
 let mappedCache: Set<string> | null = null;
 
-export async function retrieveEvidence(question: string): Promise<{
+/**
+ * Find the cases and files for a question.
+ *
+ * `earlier` holds the conversation when the question refers back to it. The
+ * cases and files behind the last answer then stay in view, and the search
+ * uses the last question's words as well.
+ */
+export async function retrieveEvidence(question: string, earlier: ConversationTurn[] = []): Promise<{
   incidents: RetrievedIncident[];
   files: RetrievedFile[];
   facts: string;
@@ -59,14 +73,26 @@ export async function retrieveEvidence(question: string): Promise<{
 }> {
   const started = Date.now();
   const config = getRagConfig();
-  const structured = await retrieveStructured(question);
-  const lexical = structured.incidents.length > 0 ? [] : retrieveLocal(question);
-  const vector =
-    structured.incidents.length > 0 || config.evidenceSource === "local" ? [] : await retrieveVector(question);
-  const files = retrieveFiles(question);
+  const previous = earlier.at(-1);
+  const search = previous ? `${previous.question} ${question}` : question;
+  const [pinned, structured, meaning] = await Promise.all([
+    previous ? casesById(previous.caseIds) : [],
+    retrieveStructured(question, search, Boolean(previous)),
+    config.evidenceSource === "local" ? [] : retrieveVector(search).catch((error: Error) => error),
+  ]);
+  const vector = Array.isArray(meaning) ? meaning : [];
+  const files = mergeFiles(previous ? filesById(previous.caseIds) : [], retrieveFiles(search));
   const programs = matchedPrograms(question);
   const mapped = await mappedCaseIds();
-  const incidents = structured.incidents.length > 0 ? structured.incidents : mergeIncidents(lexical, vector);
+  const incidents = mergeIncidents({
+    first: structured.ordered ? structured.incidents : pinned,
+    ranked: [structured.incidents, retrieveLocal(search), vector],
+  });
+  if (!Array.isArray(meaning)) {
+    // Word search can still answer; only fail when it found nothing either.
+    if (incidents.length === 0 && files.length === 0) throw meaning;
+    console.warn("[ask] meaning search unavailable:", meaning.message);
+  }
   const scope = scopeFiles(question);
   let sourceOnly: string[] = [];
   let facts = "";
@@ -173,26 +199,26 @@ function topicQuery(question: string): string | null {
   return tokens.sort((a, b) => b.length - a.length || a.localeCompare(b))[0];
 }
 
-async function retrieveStructured(question: string): Promise<{ incidents: RetrievedIncident[]; note: string }> {
+/** Cases that match a year, agency, place or name in the question, best match first. */
+async function retrieveStructured(
+  question: string,
+  search: string,
+  followUp: boolean,
+): Promise<{ incidents: RetrievedIncident[]; note: string; ordered: boolean }> {
   const year = questionYear(question);
   const decade = questionDecade(question);
   const agency = questionAgency(question);
   const place = washingtonDc(question);
   const extreme = extremeOrder(question);
   const unresolved = unresolvedAsk(question);
-  const topic = !year && !decade && !agency && !place && !extreme && !unresolved ? topicQuery(question) : null;
+  const topic = !year && !decade && !agency && !place && !extreme && !unresolved && !followUp ? topicQuery(question) : null;
   if (!year && !decade && !agency && !place && !extreme && !unresolved && !topic) {
-    return { incidents: [], note: "" };
+    return { incidents: [], note: "", ordered: false };
   }
 
   try {
     const sb = getSupabaseServer();
-    let query = sb
-      .from("incidents")
-      .select("id, slug, case_id, title, summary, raw_excerpt, occurred_at, location_text, branch, resolution_status", {
-        count: "exact",
-      })
-      .eq("flagged", false);
+    let query = visibleOnly(sb.from("incidents").select(CASE_COLUMNS, { count: "exact" }));
 
     let note = "";
     let orderColumn = "case_id";
@@ -243,23 +269,27 @@ async function retrieveStructured(question: string): Promise<{ incidents: Retrie
       note = `records that mention ${topic}`;
     }
 
-    const { data, error, count } = await query.order(orderColumn, { ascending }).limit(STRUCTURED_LIMIT);
+    const { data, error, count } = await query
+      .order(orderColumn, { ascending })
+      .limit(extreme ? STRUCTURED_LIMIT : STRUCTURED_POOL);
     if (error) throw new Error(error.message);
-    const incidents = (data ?? []).map(toStructuredIncident);
+    const found = (data ?? []).map(toStructuredIncident);
+    const best = extreme ? [] : rankByQuestion(search, found, caseFields).map((row) => row.item);
+    const incidents = (best.length > 0 ? best : found).slice(0, STRUCTURED_LIMIT);
     const total = count ?? incidents.length;
     const shown = incidents.length;
     let fullNote = "";
     if (unresolved && shown > 0) {
-      fullNote = `There are ${total} unresolved cases in the archive. ${shown} are shown below.`;
+      fullNote = `There are ${total} unresolved cases in the archive. Only some are shown below.`;
     } else if (extreme && shown > 0) {
       fullNote = `These are among the ${note} in the archive.`;
     } else if (shown > 0 && total > shown) {
-      fullNote = `There are ${total} ${note}. ${shown} are shown below.`;
+      fullNote = `There are ${total} ${note}. The closest matches are shown below.`;
     }
-    return { incidents, note: fullNote };
+    return { incidents, note: fullNote, ordered: Boolean(extreme) || unresolved };
   } catch (error) {
     console.warn("[ask] field search unavailable:", (error as Error).message);
-    return { incidents: [], note: "" };
+    return { incidents: [], note: "", ordered: false };
   }
 }
 
@@ -277,27 +307,72 @@ function toStructuredIncident(row: Record<string, string | null>): RetrievedInci
     branch: row.branch,
     resolution_status: row.resolution_status,
     identity: caseId ? identityForCase(caseId) : null,
-    lexicalScore: 100,
   };
+}
+
+function caseFields(incident: RetrievedIncident): [string, number][] {
+  return [
+    [incident.location_text ?? "", 6],
+    [incident.occurred_at ?? "", 6],
+    [incident.case_id, 4],
+    [incident.title, 4],
+    [incident.summary, 2],
+    [incident.raw_excerpt, 1],
+  ];
+}
+
+function fromFragment(fragment: FragmentRecord): RetrievedIncident {
+  return {
+    id: fragment.caseId,
+    slug: fragment.slug,
+    case_id: fragment.caseId,
+    title: fragment.title,
+    summary: fragment.summary,
+    raw_excerpt: fragment.rawExcerpt,
+    occurred_at: fragment.occurredAt,
+    location_text: fragment.locationText,
+    branch: fragment.branch,
+    resolution_status: fragment.resolutionStatus,
+    identity: identityForCase(fragment.caseId),
+  };
+}
+
+/** The cases behind an earlier answer, in the order they were cited. */
+async function casesById(caseIds: string[]): Promise<RetrievedIncident[]> {
+  if (caseIds.length === 0) return [];
+  const found = new Map<string, RetrievedIncident>();
+  try {
+    const sb = getSupabaseServer();
+    const { data, error } = await visibleOnly(sb.from("incidents").select(CASE_COLUMNS)).in("case_id", caseIds);
+    if (error) throw new Error(error.message);
+    for (const row of data ?? []) found.set(String(row.case_id).toUpperCase(), toStructuredIncident(row));
+  } catch (error) {
+    console.warn("[ask] earlier cases unavailable:", (error as Error).message);
+  }
+  return caseIds.flatMap((id) => {
+    const incident = found.get(id.toUpperCase());
+    if (incident) return [incident];
+    const fragment = getFragmentBySlug(id);
+    return fragment ? [fromFragment(fragment)] : [];
+  });
+}
+
+function filesById(ids: string[]): RetrievedFile[] {
+  return ids.flatMap((id) => {
+    const source = getSource(id);
+    return source ? [toRetrievedFile(source)] : [];
+  });
+}
+
+function mergeFiles(...lists: RetrievedFile[][]): RetrievedFile[] {
+  const merged = new Map(lists.flat().map((file) => [file.id, file]));
+  return [...merged.values()].slice(0, 8);
 }
 
 function retrieveLocal(question: string): RetrievedIncident[] {
   return scoreLocalFragments(question)
     .slice(0, MATCH_COUNT)
-    .map(({ fragment, score }) => ({
-      id: fragment.caseId,
-      slug: fragment.slug,
-      case_id: fragment.caseId,
-      title: fragment.title,
-      summary: fragment.summary,
-      raw_excerpt: fragment.rawExcerpt,
-      occurred_at: fragment.occurredAt,
-      location_text: fragment.locationText,
-      branch: fragment.branch,
-      resolution_status: fragment.resolutionStatus,
-      identity: identityForCase(fragment.caseId),
-      lexicalScore: score,
-    }));
+    .map(({ fragment }) => fromFragment(fragment));
 }
 
 function retrieveFiles(question: string): RetrievedFile[] {
@@ -378,31 +453,36 @@ async function retrieveVector(question: string): Promise<RetrievedIncident[]> {
   }));
 }
 
-function mergeIncidents(lexical: RetrievedIncident[], vector: RetrievedIncident[]): RetrievedIncident[] {
-  const ranked = new Map<string, { incident: RetrievedIncident; rank: number }>();
-  const consider = (incident: RetrievedIncident, rank: number) => {
+/**
+ * Combine the searches. Each case earns points for its place in every list it
+ * appears in, so one found by both words and meaning comes out on top.
+ */
+function mergeIncidents(lists: { first: RetrievedIncident[]; ranked: RetrievedIncident[][] }): RetrievedIncident[] {
+  const points = new Map<string, { incident: RetrievedIncident; score: number }>();
+  for (const list of lists.ranked) {
+    list.forEach((incident, place) => {
+      const key = incident.case_id.toUpperCase();
+      if (!key) return;
+      const entry = points.get(key) ?? { incident, score: 0 };
+      entry.score += 1 / (20 + place);
+      points.set(key, entry);
+    });
+  }
+  const ranked = [...points.values()].sort((a, b) => b.score - a.score).map((entry) => entry.incident);
+  const merged = new Map<string, RetrievedIncident>();
+  for (const incident of [...lists.first, ...ranked]) {
     const key = incident.case_id.toUpperCase();
-    if (!key) return;
-    const prev = ranked.get(key);
-    if (!prev || rank > prev.rank) ranked.set(key, { incident, rank });
-  };
-  for (const incident of lexical) consider(incident, incident.lexicalScore ?? 0);
-  for (const incident of vector) consider(incident, (incident.similarity ?? 0) * 20);
-  return [...ranked.values()]
-    .sort((a, b) => b.rank - a.rank)
-    .slice(0, 8)
-    .map((row) => row.incident);
+    if (!merged.has(key)) merged.set(key, incident);
+  }
+  return [...merged.values()].slice(0, CASE_LIMIT);
 }
 
 async function mappedCaseIds(): Promise<Set<string>> {
   if (mappedCache) return mappedCache;
   try {
     const sb = getSupabaseServer();
-    const { data, error } = await sb
-      .from("incidents")
-      .select("case_id")
+    const { data, error } = await visibleOnly(sb.from("incidents").select("case_id"))
       .not("lat", "is", null)
-      .eq("flagged", false)
       .limit(1000);
     if (error) throw new Error(error.message);
     const ids = new Set<string>();

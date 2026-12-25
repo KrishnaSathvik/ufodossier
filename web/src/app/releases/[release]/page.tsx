@@ -13,10 +13,19 @@ export async function generateMetadata({ params }: { params: Promise<{ release: 
   const row = getRelease(number);
   if (!row) return { title: "Release" };
   return {
-    title: row.label,
-    description: `${row.records} official records in ${row.label}.`,
+    title: row.releasedOn ? `${row.label}: UAP files released ${longDate(row.releasedOn)}` : row.label,
+    description: `${row.records} declassified UAP files from ${row.agencies.join(", ")}. Read the PDFs, videos and audio in PURSUE ${row.label}.`,
     alternates: { canonical: `/releases/${String(number).padStart(2, "0")}` },
   };
+}
+
+function longDate(date: string): string {
+  return new Date(`${date.slice(0, 10)}T00:00:00Z`).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
 }
 
 export default async function ReleaseDetailPage({ params }: { params: Promise<{ release: string }> }) {
@@ -42,6 +51,7 @@ export default async function ReleaseDetailPage({ params }: { params: Promise<{ 
         <Link href="/releases" className="text-sm text-ink-faint hover:text-ink">&larr; Releases</Link>
         <h1 className="lg:text-4xl font-serif text-3xl md:text-4xl font-medium mt-4 mb-3">{row.label}</h1>
         <p className="text-ink-dim max-w-prose mb-6">
+          {row.releasedOn ? `Released ${longDate(row.releasedOn)}. ` : ""}
           {row.records.toLocaleString()} official files, {row.pdfs.toLocaleString()} PDFs,{" "}
           {row.media.toLocaleString()} media files, {row.acceptedFragments.toLocaleString()} checked passages.
         </p>

@@ -14,17 +14,25 @@ export type RagAttempt = {
   reasoningEffort?: string;
 };
 
-const HISTORICAL_ANTHROPIC_MODEL = "claude-sonnet-4-5-20250929";
+const DEFAULT_ANTHROPIC_MODEL = "claude-opus-5-6";
 const PROVIDER_FAILOVER_MODEL = "claude-sonnet-5-5";
-const SELECTED_OPENAI_MODEL = "gpt-6-sol";
+const SELECTED_OPENAI_MODEL = "gpt-6.2-sol";
+
+/** Older names that may still be set in the hosting settings, and what replaced them. */
+const REPLACED_MODELS: Record<string, string> = {
+  "gpt-6-sol": SELECTED_OPENAI_MODEL,
+  "claude-sonnet-4-5-20250929": DEFAULT_ANTHROPIC_MODEL,
+};
+
+function currentModel(name: string | undefined, fallback: string): string {
+  const model = name?.trim() || fallback;
+  return REPLACED_MODELS[model] ?? model;
+}
 
 /**
  * Runtime selection is entirely environment-driven.
- * The unset default stays on the historical Anthropic model so an accidental
- * process start cannot flip production Ask to GPT-6.
- *
- * After RAG_PROVIDER=openai, the chain is the V2 eval decision:
- * gpt-6-sol at medium, then the same model at low, then Claude Sonnet 5.5
+ * The unset default is Anthropic. With RAG_PROVIDER=openai the chain is
+ * gpt-6.2-sol at medium, then the same model at low, then Claude Sonnet 5.5
  * if OpenAI itself fails. Low is a cost and latency retry, not a second vendor.
  */
 export function getRagConfig(): RagConfig {
@@ -44,10 +52,7 @@ export function getRagAttempts(): RagAttempt[] {
       {
         role: "primary",
         provider: "anthropic",
-        model:
-          process.env.ANTHROPIC_RAG_MODEL ??
-          process.env.RAG_MODEL ??
-          HISTORICAL_ANTHROPIC_MODEL,
+        model: currentModel(process.env.ANTHROPIC_RAG_MODEL ?? process.env.RAG_MODEL, DEFAULT_ANTHROPIC_MODEL),
       },
     ];
   }
@@ -55,12 +60,12 @@ export function getRagAttempts(): RagAttempt[] {
   const primary: RagAttempt = {
     role: "primary",
     provider: "openai",
-    model: process.env.RAG_MODEL ?? SELECTED_OPENAI_MODEL,
+    model: currentModel(process.env.RAG_MODEL, SELECTED_OPENAI_MODEL),
     reasoningEffort: process.env.RAG_REASONING_EFFORT ?? "medium",
   };
   const attempts: RagAttempt[] = [primary];
 
-  const degradedModel = process.env.RAG_FALLBACK_MODEL ?? primary.model;
+  const degradedModel = currentModel(process.env.RAG_FALLBACK_MODEL, primary.model);
   const degradedEffort = process.env.RAG_FALLBACK_REASONING_EFFORT ?? "low";
   if (degradedModel !== primary.model || degradedEffort !== primary.reasoningEffort) {
     attempts.push({
@@ -76,7 +81,7 @@ export function getRagAttempts(): RagAttempt[] {
     attempts.push({
       role: "provider_failover",
       provider: "anthropic",
-      model: process.env.ANTHROPIC_RAG_MODEL ?? PROVIDER_FAILOVER_MODEL,
+      model: currentModel(process.env.ANTHROPIC_RAG_MODEL, PROVIDER_FAILOVER_MODEL),
     });
   }
 

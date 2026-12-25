@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "PURSUE Releases",
-  description: "The six public PURSUE releases of U.S. government UAP records.",
+  description: "Every public PURSUE release of U.S. government UAP records, with the PDFs, videos and audio in each one.",
   alternates: { canonical: "/releases" },
   openGraph: {
     title: "Releases — UFO Dossier",

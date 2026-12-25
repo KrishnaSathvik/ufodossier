@@ -1,5 +1,6 @@
 import { IncidentList } from "@/components/IncidentList";
 import { getSupabaseServer } from "@/lib/supabase";
+import { visibleOnly } from "@/lib/visibility";
 import type { Metadata } from "next";
 
 export const revalidate = 300;
@@ -16,10 +17,9 @@ async function getAllIncidents() {
   let from = 0;
   const batchSize = 200;
   while (true) {
-    const { data } = await sb
-      .from("v_incident_full")
-      .select("id, slug, title, occurred_at, occurred_at_text, branch, source_agency, location_text, country, region, resolution_status, sensor_types, image_url, video_url, summary, raw_excerpt, case_id")
-      .eq("flagged", false)
+    const { data } = await visibleOnly(
+      sb.from("v_incident_full").select("id, slug, title, occurred_at, occurred_at_text, branch, source_agency, location_text, country, region, resolution_status, sensor_types, image_url, video_url, summary, raw_excerpt, case_id"),
+    )
       .order("occurred_at", { ascending: false, nullsFirst: false })
       .range(from, from + batchSize - 1);
     if (!data || data.length === 0) break;
