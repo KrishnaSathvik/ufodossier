@@ -40,7 +40,7 @@ export default async function SourcesPage({ searchParams }: { searchParams: Prom
     type: type || undefined,
     documentClass: documentClass || undefined,
     state: state || undefined,
-  });
+  }).sort((a, b) => b.release - a.release || a.title.localeCompare(b.title, "en", { numeric: true }));
 
   return (
     <>
