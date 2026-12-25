@@ -1441,7 +1441,7 @@
         "eyewitness"
       ],
       "duration_seconds": null,
-      "altitude_feet": 8,
+      "altitude_feet": null,
       "shape_description": "round like a fire engine ball",
       "size_description": "tennis ball",
       "resolution_status": "unresolved",

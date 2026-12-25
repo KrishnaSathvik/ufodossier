@@ -1908,7 +1908,7 @@
         "eyewitness"
       ],
       "duration_seconds": 30,
-      "altitude_feet": 3944,
+      "altitude_feet": 3500,
       "shape_description": "wobbling ten cent piece",
       "size_description": null,
       "resolution_status": "unresolved",
@@ -3446,7 +3446,7 @@
         "radar"
       ],
       "duration_seconds": null,
-      "altitude_feet": 141120,
+      "altitude_feet": 27000,
       "shape_description": null,
       "size_description": null,
       "resolution_status": "identified",

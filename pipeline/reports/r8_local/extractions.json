@@ -149,7 +149,7 @@
         "eyewitness"
       ],
       "duration_seconds": 150,
-      "altitude_feet": 300,
+      "altitude_feet": null,
       "shape_description": "shaped like a torpedo",
       "size_description": "two hundred feet long and six feet wide",
       "resolution_status": "insufficient_data",
@@ -183,7 +183,7 @@
         "eyewitness"
       ],
       "duration_seconds": 2,
-      "altitude_feet": 400,
+      "altitude_feet": null,
       "shape_description": "streak of light",
       "size_description": "eight hundred feet at its longest dimension",
       "resolution_status": "insufficient_data",

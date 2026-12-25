@@ -38,6 +38,11 @@
       "occurred_at_text": "16 November 1953",
       "resolution_status": "unresolved"
     },
+    "2019-USN-727596": {"altitude_feet": 27000},
+    "1952-USAF-0AD4C4": {"altitude_feet": 3500},
+    "1957-USAF-FB7792": {"altitude_feet": null},
+    "1957-USAF-2344CC": {"altitude_feet": null},
+    "UNDATED-DOW-B00AC0": {"altitude_feet": null},
     "UNDATED-OTHER-5FDA00": {
       "occurred_at_text": "2026",
       "occurred_at_precision": "year"

@@ -292,7 +292,7 @@ export function AskForm() {
               }}
               placeholder="Ask about a case, a place, or a year"
               disabled={loading}
-              className="min-w-0 flex-1 resize-none bg-bg px-2 py-2 text-sm lg:text-base text-ink outline-none max-h-32"
+              className="min-w-0 flex-1 resize-none bg-bg px-2 py-2 text-sm lg:text-base text-ink placeholder:text-ink-faint outline-none max-h-32"
             />
             <button
               type="submit"
