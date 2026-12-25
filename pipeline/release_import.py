@@ -167,11 +167,27 @@ def fetch(release: int) -> dict[str, Any]:
     return manifest
 
 
-# Files the rules left as "non-incident until reviewed" that a person then read
-# and found sighting reports in.
+# Files the rules did not send to extraction, and a later read of the text found
+# sighting reports in.
 REVIEWED_AS_CASES = {
+    "DOW-UAP-D160": "Air Intelligence Information Report on radar returns seen in French Morocco, 16 December 1953",
+    "DOW-UAP-D203": "Air Intelligence Information Report on two sightings near Upland, California, September 1957",
+    "DOW-UAP-D213": "Project 10073 record and interviews on sightings at Glendale and La Jolla, 17 June 1949",
+    "DOW-UAP-D214": "Air Force flying discs file, 1952, with sighting reports among its letters",
+    "DOW-UAP-D251": "Blue Book file with a witness questionnaire, Virginia, 1952",
     "DOW-UAP-D265": "Blue Book file on the July 1952 Washington sightings, with signed witness statements",
 }
+
+# Files no rule could place ("non-incident until reviewed"). Extraction reads
+# them anyway, and finding no case is a normal result. Their class stays as it was.
+TRY_FOR_CASES = {
+    f"DOW-UAP-D{number}"
+    for number in (
+        158, 165, 181, 231, 233, 235, 236, 237, 238, 239, 241, 242, 243, 245, 246, 252, 255, 256, 257, 262,
+    )
+} | {"NARA-UAP-D002"}
+
+LONG_BEFORE_YEARS = 5
 
 
 def classify(release: int) -> dict[str, Any]:
@@ -188,7 +204,10 @@ def classify(release: int) -> dict[str, Any]:
             reason=REVIEWED_AS_CASES[row["external_id"]],
             method="reviewed",
         )
-    if reviewed:
+    tried = [row for row in report["results"] if row["external_id"] in TRY_FOR_CASES]
+    for row in tried:
+        row["extraction_action"] = "extract"
+    if reviewed or tried:
         for action in ("extract", "source_only"):
             report[f"{action}_count"] = sum(r["extraction_action"] == action for r in report["results"])
         _write(report_dir(release) / "classifications.json", report)
@@ -304,6 +323,70 @@ def extract(release: int) -> dict[str, Any]:
     if not path.exists():
         _write(path, payload)
     return payload
+
+
+def mark_tried(release: int) -> None:
+    """Say which of the TRY_FOR_CASES files turned out to hold cases."""
+    path = report_dir(release) / "classifications.json"
+    report = _read(path)
+    found = {
+        inc["source_external_id"]
+        for inc in _read(report_dir(release) / "extractions.json")["validated_incidents"]
+    }
+    for row in report["results"]:
+        if row["external_id"] in TRY_FOR_CASES:
+            row["classification"]["contains_incidents"] = row["external_id"] in found
+    _write(path, report)
+
+
+def _years(text: str | None) -> list[int]:
+    """Years written in a date. Clock times such as "2000 hrs" and "1950 MST" do not count."""
+    text = text or ""
+    full = re.findall(r"(?<!\d)(1[89]\d\d|20[0-2]\d)(?![\d(])(?!\s*(?:hrs?|hours|[A-Z]{1,3})\b)", text)
+    short = re.findall(r"\d{1,2}[ -]*[A-Za-z]{3,9}[ .,'-]+(\d\d)(?!\d)", text)
+    return [int(year) for year in full] or [1900 + int(year) for year in short if int(year) > 26]
+
+
+def check_dates(releases: list[int]) -> list[dict[str, Any]]:
+    """
+    List cases dated later than their document, or long before it. Nothing is changed.
+
+    An old date can be right: a 2009 report may retell a sighting from 1968.
+    """
+    documents = {r["external_id"]: r for release in releases for r in pdf_records(release)}
+    odd = []
+    for release in releases:
+        for inc in _read(report_dir(release) / "extractions.json")["validated_incidents"]:
+            document = documents[inc["source_external_id"]]
+            hint = document["incident_date_hint"] or ""
+            written = _years(document["title"].replace("_", " ")) + _years(hint)
+            short = re.fullmatch(r"\d+/\d+/(\d\d)", hint)
+            if short:
+                written.append(int(short[1]) + (1900 if int(short[1]) > 26 else 2000))
+            day = inc.get("occurred_at")
+            years = [int(day[:4])] if day else _years(inc.get("occurred_at_text"))
+            if not written or not years:
+                continue
+            if max(years) > max(written):
+                reason = "later than the document"
+            elif min(years) <= min(written) - LONG_BEFORE_YEARS:
+                reason = "long before the document"
+            else:
+                continue
+            odd.append(
+                {
+                    "case_id": inc["case_id"],
+                    "source_external_id": inc["source_external_id"],
+                    "title": inc["title"],
+                    "occurred_at": day,
+                    "occurred_at_text": inc.get("occurred_at_text"),
+                    "document_years": sorted(set(written)),
+                    "reason": reason,
+                }
+            )
+    name = "_".join(f"r{release}" for release in releases)
+    _write(CORPUS / f"date_review_{name}.json", odd)
+    return odd
 
 
 def reopen(release: int, filenames: set[str]) -> int:
@@ -514,7 +597,9 @@ def prepare(releases: list[int], max_usd: float) -> int:
         return 2
     for release in releases:
         extract(release)
+        mark_tried(release)
         print(f"Release {release:02d}: {place(release)}")
+    print("Dates to check:", len(check_dates(releases)))
     print("Collections:", collections())
     print("Linked:", link(releases))
     print("Site list:", coverage(releases))

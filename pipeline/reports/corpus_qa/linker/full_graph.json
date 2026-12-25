@@ -10373,11 +10373,11 @@
     },
     {
       "event_id": "evt-0599",
-      "label": "27 north - 47 east (approximately) / undated / DOW-UAP-D155.pdf#ep1",
-      "occurred_at": null,
+      "label": "27 north - 47 east (approximately) / 1957 / DOW-UAP-D155.pdf#ep1",
+      "occurred_at": "1957-01-18",
       "location_text": "27 north - 47 east (approximately)",
       "member_case_ids": [
-        "UNDATED-USAF-67FF08"
+        "1957-USAF-67FF08"
       ],
       "source_roles": [
         {
@@ -11147,11 +11147,11 @@
     },
     {
       "event_id": "evt-0642",
-      "label": "TENTH ( 111 TH> AND GAFFEY SAN PERDO CALIFORNIA; OVER CATALINA / undated / DOW-UAP-D178.pdf#ep1",
-      "occurred_at": null,
+      "label": "TENTH ( 111 TH> AND GAFFEY SAN PERDO CALIFORNIA; OVER CATALINA / 1953 / DOW-UAP-D178.pdf#ep1",
+      "occurred_at": "1953-11-16",
       "location_text": "TENTH ( 111 TH> AND GAFFEY SAN PERDO CALIFORNIA; OVER CATALINA",
       "member_case_ids": [
-        "UNDATED-USAF-6DA13D"
+        "1953-USAF-6DA13D"
       ],
       "source_roles": [
         {
@@ -11201,6 +11201,24 @@
     },
     {
       "event_id": "evt-0645",
+      "label": "North Fr Morocco and Mediterranean fea / 1953 / DOW-UAP-D160.pdf#ep1",
+      "occurred_at": "1953-12-16",
+      "location_text": "North Fr Morocco and Mediterranean fea",
+      "member_case_ids": [
+        "1953-USAF-839CE2"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D160.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D160.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0646",
       "label": "unspecified / 1952 / CIA-UAP-D029.pdf#ep1",
       "occurred_at": "1952-10-28",
       "location_text": null,
@@ -11218,7 +11236,7 @@
       ]
     },
     {
-      "event_id": "evt-0646",
+      "event_id": "evt-0647",
       "label": "Approximately one-half mile south of Great Falls, Virginia, near the bank of the Potomac River / 1957 / DOW-UAP-D189.pdf#ep1",
       "occurred_at": "1957-10-13",
       "location_text": "Approximately one-half mile south of Great Falls, Virginia, near the bank of the Potomac River",
@@ -11236,7 +11254,7 @@
       ]
     },
     {
-      "event_id": "evt-0647",
+      "event_id": "evt-0648",
       "label": "one to two miles ESE of Woodshole, Massachusetts, approximately 800 yards off Martha's Vineyard / 1957 / DOW-UAP-D190.pdf#ep1",
       "occurred_at": "1957-10-15",
       "location_text": "one to two miles ESE of Woodshole, Massachusetts, approximately 800 yards off Martha's Vineyard",
@@ -11254,7 +11272,7 @@
       ]
     },
     {
-      "event_id": "evt-0648",
+      "event_id": "evt-0649",
       "label": "Texas Highway 116 about four miles from Levelland, Texas / 1957 / DOW-UAP-D191.pdf#ep1",
       "occurred_at": "1957-11-02",
       "location_text": "Texas Highway 116 about four miles from Levelland, Texas",
@@ -11272,7 +11290,7 @@
       ]
     },
     {
-      "event_id": "evt-0649",
+      "event_id": "evt-0650",
       "label": "Oklahoma Flat Road, Levelland area / 1957 / DOW-UAP-D191.pdf#ep2",
       "occurred_at": "1957-11-03",
       "location_text": "Oklahoma Flat Road, Levelland area",
@@ -11290,7 +11308,7 @@
       ]
     },
     {
-      "event_id": "evt-0650",
+      "event_id": "evt-0651",
       "label": "Oklahoma Flats Highway, Levelland area / 1957 / DOW-UAP-D191.pdf#ep3",
       "occurred_at": "1957-11-03",
       "location_text": "Oklahoma Flats Highway, Levelland area",
@@ -11308,7 +11326,7 @@
       ]
     },
     {
-      "event_id": "evt-0651",
+      "event_id": "evt-0652",
       "label": "Texas Farm Road 1073 about two miles south of Shallowater, Texas / 1957 / DOW-UAP-D191.pdf#ep4",
       "occurred_at": "1957-11-02",
       "location_text": "Texas Farm Road 1073 about two miles south of Shallowater, Texas",
@@ -11326,7 +11344,7 @@
       ]
     },
     {
-      "event_id": "evt-0652",
+      "event_id": "evt-0653",
       "label": "Farm road 300 about seven miles north of Sundown, Texas / 1957 / DOW-UAP-D191.pdf#ep5",
       "occurred_at": "1957-11-04",
       "location_text": "Farm road 300 about seven miles north of Sundown, Texas",
@@ -11344,7 +11362,7 @@
       ]
     },
     {
-      "event_id": "evt-0653",
+      "event_id": "evt-0654",
       "label": "approximately three miles Southeast of Kearney, Nebraska / 1957 / DOW-UAP-D192.pdf#ep1",
       "occurred_at": "1957-11-05",
       "location_text": "approximately three miles Southeast of Kearney, Nebraska",
@@ -11362,7 +11380,7 @@
       ]
     },
     {
-      "event_id": "evt-0654",
+      "event_id": "evt-0655",
       "label": "White Sands Proving Grounds, Range Area, New Mexico / 1957 / DOW-UAP-D193.pdf#ep1",
       "occurred_at": "1957-11-06",
       "location_text": "White Sands Proving Grounds, Range Area, New Mexico",
@@ -11380,7 +11398,7 @@
       ]
     },
     {
-      "event_id": "evt-0655",
+      "event_id": "evt-0656",
       "label": "Larson AFB operations and Control Tower, 47\u00b012 1N, 119\u00b019'W / 1957 / DOW-UAP-D196.pdf#ep1",
       "occurred_at": "1957-10-20",
       "location_text": "Larson AFB operations and Control Tower, 47\u00b012 1N, 119\u00b019'W",
@@ -11398,7 +11416,7 @@
       ]
     },
     {
-      "event_id": "evt-0656",
+      "event_id": "evt-0657",
       "label": "Indian Trails on Lake Erie, Monroe County, Michigan, 5 to 7 miles from St Charles Church (Oldport) / 1957 / DOW-UAP-D197.pdf#ep1",
       "occurred_at": "1957-10-13",
       "location_text": "Indian Trails on Lake Erie, Monroe County, Michigan, 5 to 7 miles from St Charles Church (Oldport)",
@@ -11416,7 +11434,7 @@
       ]
     },
     {
-      "event_id": "evt-0657",
+      "event_id": "evt-0658",
       "label": "Tehran / 1957 / DOW-UAP-D199.pdf#ep1",
       "occurred_at": "1957-10-23",
       "location_text": "Tehran",
@@ -11434,7 +11452,7 @@
       ]
     },
     {
-      "event_id": "evt-0658",
+      "event_id": "evt-0659",
       "label": "Andahuaylas (Department of Apurimac), Peru; Talavera District Zone / 1957 / DOW-UAP-D200.pdf#ep1",
       "occurred_at": "1957-10-28",
       "location_text": "Andahuaylas (Department of Apurimac), Peru; Talavera District Zone",
@@ -11452,7 +11470,7 @@
       ]
     },
     {
-      "event_id": "evt-0659",
+      "event_id": "evt-0660",
       "label": "Sunchobemba (Succhabamba), 7\u00b016'S; 78\u00b039'W, Peru; between Cajamarca and Succhabamba / undated / DOW-UAP-D200.pdf#ep2",
       "occurred_at": null,
       "location_text": "Sunchobemba (Succhabamba), 7\u00b016'S; 78\u00b039'W, Peru; between Cajamarca and Succhabamba",
@@ -11470,7 +11488,7 @@
       ]
     },
     {
-      "event_id": "evt-0660",
+      "event_id": "evt-0661",
       "label": "Tabriz, Azerbaijan / 1957 / DOW-UAP-D201.pdf#ep1",
       "occurred_at": null,
       "location_text": "Tabriz, Azerbaijan",
@@ -11488,7 +11506,7 @@
       ]
     },
     {
-      "event_id": "evt-0661",
+      "event_id": "evt-0662",
       "label": "south of Tabriz, Azerbaijan / 1957 / DOW-UAP-D201.pdf#ep2",
       "occurred_at": "1957-10-14",
       "location_text": "south of Tabriz, Azerbaijan",
@@ -11506,7 +11524,7 @@
       ]
     },
     {
-      "event_id": "evt-0662",
+      "event_id": "evt-0663",
       "label": "Rezaieh, Azerbaijan / 1957 / DOW-UAP-D201.pdf#ep3",
       "occurred_at": "1957-05-21",
       "location_text": "Rezaieh, Azerbaijan",
@@ -11524,7 +11542,7 @@
       ]
     },
     {
-      "event_id": "evt-0663",
+      "event_id": "evt-0664",
       "label": "vicinity of Cajamarca, continental divide about 35 miles S of Cajamarca at an altitude of 3750 meters, coordinates 07\u00b025'30 sec S; 78\u00b020'30 sec W / 1957 / DOW-UAP-D202.pdf#ep1",
       "occurred_at": null,
       "location_text": "vicinity of Cajamarca, continental divide about 35 miles S of Cajamarca at an altitude of 3750 meters, coordinates 07\u00b025'30 sec S; 78\u00b020'30 sec W",
@@ -11542,7 +11560,7 @@
       ]
     },
     {
-      "event_id": "evt-0664",
+      "event_id": "evt-0665",
       "label": "Abingdon, Virginia / 1957 / DOW-UAP-D204.pdf#ep1",
       "occurred_at": "1957-11-06",
       "location_text": "Abingdon, Virginia",
@@ -11560,7 +11578,7 @@
       ]
     },
     {
-      "event_id": "evt-0665",
+      "event_id": "evt-0666",
       "label": "vicinity of UBE, JAPAN (33\u00b059'N - 131\u00b018'E) / 1956 / DOW-UAP-D205.pdf#ep1",
       "occurred_at": "1956-12-17",
       "location_text": "vicinity of UBE, JAPAN (33\u00b059'N - 131\u00b018'E)",
@@ -11578,7 +11596,7 @@
       ]
     },
     {
-      "event_id": "evt-0666",
+      "event_id": "evt-0667",
       "label": "between Long Beach and Santa Ana area; vicinity of Point Mugu; off the coast near Santa Monica / 1953 / DOW-UAP-D206.pdf#ep1",
       "occurred_at": "1953-12-16",
       "location_text": "between Long Beach and Santa Ana area; vicinity of Point Mugu; off the coast near Santa Monica",
@@ -11596,7 +11614,7 @@
       ]
     },
     {
-      "event_id": "evt-0667",
+      "event_id": "evt-0668",
       "label": "west of Brents Junction, California / undated / DOW-UAP-D206.pdf#ep2",
       "occurred_at": null,
       "location_text": "west of Brents Junction, California",
@@ -11614,7 +11632,7 @@
       ]
     },
     {
-      "event_id": "evt-0668",
+      "event_id": "evt-0669",
       "label": "Palos Verdes, California / 1965 / DOW-UAP-D208.pdf#ep1",
       "occurred_at": "1965-08-08",
       "location_text": "Palos Verdes, California",
@@ -11632,7 +11650,7 @@
       ]
     },
     {
-      "event_id": "evt-0669",
+      "event_id": "evt-0670",
       "label": "Catalina Isle, California / 1955 / DOW-UAP-D209.pdf#ep1",
       "occurred_at": "1955-03-15",
       "location_text": "Catalina Isle, California",
@@ -11650,7 +11668,7 @@
       ]
     },
     {
-      "event_id": "evt-0670",
+      "event_id": "evt-0671",
       "label": "AREA OF CATALINA 1s Lap) TOWARDS MAINLAND / undated / DOW-UAP-D210.pdf#ep1",
       "occurred_at": null,
       "location_text": "AREA OF CATALINA 1s Lap) TOWARDS MAINLAND",
@@ -11668,7 +11686,7 @@
       ]
     },
     {
-      "event_id": "evt-0671",
+      "event_id": "evt-0672",
       "label": "NORTH WEST PR S.E.0F Borveso SPS),CAL 116 DEGREES 18 MIN W 35 DEGREES 11 MIN NORTH OF P-76 / undated / DOW-UAP-D210.pdf#ep2",
       "occurred_at": null,
       "location_text": "NORTH WEST PR S.E.0F Borveso SPS),CAL 116 DEGREES 18 MIN W 35 DEGREES 11 MIN NORTH OF P-76",
@@ -11686,7 +11704,7 @@
       ]
     },
     {
-      "event_id": "evt-0672",
+      "event_id": "evt-0673",
       "label": "38 MILES WEST OF BLYTHE, CALIFORNIA / undated / DOW-UAP-D210.pdf#ep3",
       "occurred_at": null,
       "location_text": "38 MILES WEST OF BLYTHE, CALIFORNIA",
@@ -11704,12 +11722,12 @@
       ]
     },
     {
-      "event_id": "evt-0673",
-      "label": "830 NORTH OLIVEG VENTURA, YCALIFORNIA\u00ab / undated / DOW-UAP-D210.pdf#ep4",
-      "occurred_at": null,
+      "event_id": "evt-0674",
+      "label": "830 NORTH OLIVEG VENTURA, YCALIFORNIA\u00ab / 1957 / DOW-UAP-D210.pdf#ep4",
+      "occurred_at": "1957-11-30",
       "location_text": "830 NORTH OLIVEG VENTURA, YCALIFORNIA\u00ab",
       "member_case_ids": [
-        "UNDATED-DOW-50F177"
+        "1957-DOW-50F177"
       ],
       "source_roles": [
         {
@@ -11722,7 +11740,7 @@
       ]
     },
     {
-      "event_id": "evt-0674",
+      "event_id": "evt-0675",
       "label": "Fontana, California / 1956 / DOW-UAP-D211.pdf#ep1",
       "occurred_at": "1956-08-22",
       "location_text": "Fontana, California",
@@ -11740,7 +11758,7 @@
       ]
     },
     {
-      "event_id": "evt-0675",
+      "event_id": "evt-0676",
       "label": "San Pedro, California / undated / DOW-UAP-D212.pdf#ep1",
       "occurred_at": null,
       "location_text": "San Pedro, California",
@@ -11758,7 +11776,7 @@
       ]
     },
     {
-      "event_id": "evt-0676",
+      "event_id": "evt-0677",
       "label": "off coast of Marblehead, Beverly area, Massachusetts / 1965 / DOW-UAP-D212.pdf#ep2",
       "occurred_at": "1965-11-15",
       "location_text": "off coast of Marblehead, Beverly area, Massachusetts",
@@ -11776,7 +11794,7 @@
       ]
     },
     {
-      "event_id": "evt-0677",
+      "event_id": "evt-0678",
       "label": "Cornwall, New York, Wilson Place area / undated / DOW-UAP-D212.pdf#ep3",
       "occurred_at": null,
       "location_text": "Cornwall, New York, Wilson Place area",
@@ -11794,7 +11812,7 @@
       ]
     },
     {
-      "event_id": "evt-0678",
+      "event_id": "evt-0679",
       "label": "Fontana & La Jolla, Calif / 1956 / DOW-UAP-D207.pdf#ep1",
       "occurred_at": "1956-08-22",
       "location_text": "Fontana & La Jolla, Calif",
@@ -11812,7 +11830,79 @@
       ]
     },
     {
-      "event_id": "evt-0679",
+      "event_id": "evt-0680",
+      "label": "United States / 2023 / DOW-UAP-D165.pdf#ep1",
+      "occurred_at": null,
+      "location_text": "United States",
+      "member_case_ids": [
+        "UNDATED-DOW-07AB46"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D165.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D165.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0681",
+      "label": "Upland, California (town north of Onterio, California) / undated / DOW-UAP-D203.pdf#ep1",
+      "occurred_at": null,
+      "location_text": "Upland, California (town north of Onterio, California)",
+      "member_case_ids": [
+        "UNDATED-USAF-13739A"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D203.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D203.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0682",
+      "label": "Half mile southeast of Grand Central Airport, Glendale, California / 1949 / DOW-UAP-D213.pdf#ep1",
+      "occurred_at": "1949-06-17",
+      "location_text": "Half mile southeast of Grand Central Airport, Glendale, California",
+      "member_case_ids": [
+        "1949-USAF-257319"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D213.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 2 from DOW-UAP-D213.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0683",
+      "label": "369 Belevedare Street, La Jolla, California / 1949 / DOW-UAP-D213.pdf#ep2",
+      "occurred_at": "1949-06-17",
+      "location_text": "369 Belevedare Street, La Jolla, California",
+      "member_case_ids": [
+        "1949-USAF-CDD5A7"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D213.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 2 of 2 from DOW-UAP-D213.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0684",
       "label": "Andrews AFB, Wash 25, D.C.; vicinity of Andrews Air Force Base / 1952 / DOW-UAP-D215.pdf#ep1",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews AFB, Wash 25, D.C.; vicinity of Andrews Air Force Base",
@@ -11830,7 +11920,7 @@
       ]
     },
     {
-      "event_id": "evt-0680",
+      "event_id": "evt-0685",
       "label": "Washington National Air Port, Washington, D.C. / 1952 / DOW-UAP-D216.pdf#ep1",
       "occurred_at": "1952-07-19",
       "location_text": "Washington National Air Port, Washington, D.C.",
@@ -11848,7 +11938,7 @@
       ]
     },
     {
-      "event_id": "evt-0681",
+      "event_id": "evt-0686",
       "label": "Andrews Air Base, Washington, D.C. area / 1952 / DOW-UAP-D216.pdf#ep2",
       "occurred_at": "1952-07-19",
       "location_text": "Andrews Air Base, Washington, D.C. area",
@@ -11866,7 +11956,7 @@
       ]
     },
     {
-      "event_id": "evt-0682",
+      "event_id": "evt-0687",
       "label": "between Andrews Air Base and Riverdale / 1952 / DOW-UAP-D216.pdf#ep3",
       "occurred_at": "1952-07-19",
       "location_text": "between Andrews Air Base and Riverdale",
@@ -11884,7 +11974,7 @@
       ]
     },
     {
-      "event_id": "evt-0683",
+      "event_id": "evt-0688",
       "label": "southeast of Bolling Air Force Base, Washington, D.C. / 1952 / DOW-UAP-D216.pdf#ep4",
       "occurred_at": "1952-07-20",
       "location_text": "southeast of Bolling Air Force Base, Washington, D.C.",
@@ -11902,7 +11992,7 @@
       ]
     },
     {
-      "event_id": "evt-0684",
+      "event_id": "evt-0689",
       "label": "between Washington and Martinsburg / 1952 / DOW-UAP-D216.pdf#ep5",
       "occurred_at": "1952-07-20",
       "location_text": "between Washington and Martinsburg",
@@ -11920,7 +12010,7 @@
       ]
     },
     {
-      "event_id": "evt-0685",
+      "event_id": "evt-0690",
       "label": "between Herndon and Washington National Airport / 1952 / DOW-UAP-D216.pdf#ep6",
       "occurred_at": "1952-07-20",
       "location_text": "between Herndon and Washington National Airport",
@@ -11938,7 +12028,7 @@
       ]
     },
     {
-      "event_id": "evt-0686",
+      "event_id": "evt-0691",
       "label": "southeast of Bolling Air Force Base / 1952 / DOW-UAP-D216.pdf#ep7",
       "occurred_at": "1952-07-20",
       "location_text": "southeast of Bolling Air Force Base",
@@ -11956,7 +12046,7 @@
       ]
     },
     {
-      "event_id": "evt-0687",
+      "event_id": "evt-0692",
       "label": "Round Bay Pier six miles up from Annapolis on Severn River / 1952 / DOW-UAP-D217.pdf#ep1",
       "occurred_at": "1952-07-12",
       "location_text": "Round Bay Pier six miles up from Annapolis on Severn River",
@@ -11974,7 +12064,7 @@
       ]
     },
     {
-      "event_id": "evt-0688",
+      "event_id": "evt-0693",
       "label": "15 miles South of Quantico, Virginia / 1952 / DOW-UAP-D219.pdf#ep1",
       "occurred_at": "1952-07-10",
       "location_text": "15 miles South of Quantico, Virginia",
@@ -11992,7 +12082,7 @@
       ]
     },
     {
-      "event_id": "evt-0689",
+      "event_id": "evt-0694",
       "label": "Newport News, Virginia; James River Bridge; Ball Park, 39th St. / 1952 / DOW-UAP-D221.pdf#ep1",
       "occurred_at": "1952-07-26",
       "location_text": "Newport News, Virginia; James River Bridge; Ball Park, 39th St.",
@@ -12010,7 +12100,7 @@
       ]
     },
     {
-      "event_id": "evt-0690",
+      "event_id": "evt-0695",
       "label": "Langley Air Force Base, Virginia / 1952 / DOW-UAP-D222.pdf#ep1",
       "occurred_at": "1952-07-26",
       "location_text": "Langley Air Force Base, Virginia",
@@ -12028,7 +12118,7 @@
       ]
     },
     {
-      "event_id": "evt-0691",
+      "event_id": "evt-0696",
       "label": "Langley Air Force Base, Virginia / 1952 / DOW-UAP-D222.pdf#ep2",
       "occurred_at": "1952-07-26",
       "location_text": "Langley Air Force Base, Virginia",
@@ -12046,7 +12136,7 @@
       ]
     },
     {
-      "event_id": "evt-0692",
+      "event_id": "evt-0697",
       "label": "approximately 60 miles Southwest of Washington, D. C. / 1952 / DOW-UAP-D223.pdf#ep1",
       "occurred_at": "1952-07-13",
       "location_text": "approximately 60 miles Southwest of Washington, D. C.",
@@ -12064,7 +12154,7 @@
       ]
     },
     {
-      "event_id": "evt-0693",
+      "event_id": "evt-0698",
       "label": "Southwest of Alexandria, Virginia, four miles West of Alexandria / 1952 / DOW-UAP-D224.pdf#ep1",
       "occurred_at": "1952-07-23",
       "location_text": "Southwest of Alexandria, Virginia, four miles West of Alexandria",
@@ -12082,7 +12172,7 @@
       ]
     },
     {
-      "event_id": "evt-0694",
+      "event_id": "evt-0699",
       "label": "vicinity of Washington D.C. / 1952 / DOW-UAP-D225.pdf#ep1",
       "occurred_at": "1952-07-26",
       "location_text": "vicinity of Washington D.C.",
@@ -12100,7 +12190,7 @@
       ]
     },
     {
-      "event_id": "evt-0695",
+      "event_id": "evt-0700",
       "label": "Rhodes river, Chevy Chase, Md., Lat. 39 degrees 51' N., long. 76 degrees 32' west / 1952 / DOW-UAP-D225.pdf#ep2",
       "occurred_at": "1952-07-26",
       "location_text": "Rhodes river, Chevy Chase, Md., Lat. 39 degrees 51' N., long. 76 degrees 32' west",
@@ -12119,7 +12209,7 @@
       ]
     },
     {
-      "event_id": "evt-0696",
+      "event_id": "evt-0701",
       "label": "Andrews AFB, vicinity of ADW(R), Andrews vicinity, NW of Andrews / 1952 / DOW-UAP-D225.pdf#ep3",
       "occurred_at": "1952-07-26",
       "location_text": "Andrews AFB, vicinity of ADW(R), Andrews vicinity, NW of Andrews",
@@ -12137,7 +12227,7 @@
       ]
     },
     {
-      "event_id": "evt-0697",
+      "event_id": "evt-0702",
       "label": "south of Washington / 1952 / DOW-UAP-D225.pdf#ep4",
       "occurred_at": "1952-07-26",
       "location_text": "south of Washington",
@@ -12155,7 +12245,7 @@
       ]
     },
     {
-      "event_id": "evt-0698",
+      "event_id": "evt-0703",
       "label": "Washington area / 1952 / DOW-UAP-D225.pdf#ep5",
       "occurred_at": "1952-07-26",
       "location_text": "Washington area",
@@ -12173,7 +12263,7 @@
       ]
     },
     {
-      "event_id": "evt-0699",
+      "event_id": "evt-0704",
       "label": "over Florence, S. Carolina / 1952 / DOW-UAP-D225.pdf#ep6",
       "occurred_at": "1952-07-26",
       "location_text": "over Florence, S. Carolina",
@@ -12191,7 +12281,7 @@
       ]
     },
     {
-      "event_id": "evt-0700",
+      "event_id": "evt-0705",
       "label": "unspecified / 1952 / DOW-UAP-D225.pdf#ep7",
       "occurred_at": "1952-07-26",
       "location_text": null,
@@ -12209,7 +12299,7 @@
       ]
     },
     {
-      "event_id": "evt-0701",
+      "event_id": "evt-0706",
       "label": "Hampton, Virginia; near Langley Air Force Base / 1952 / DOW-UAP-D226.pdf#ep1",
       "occurred_at": "1952-07-25",
       "location_text": "Hampton, Virginia; near Langley Air Force Base",
@@ -12227,7 +12317,7 @@
       ]
     },
     {
-      "event_id": "evt-0702",
+      "event_id": "evt-0707",
       "label": "Manassas, Virginia / 1952 / DOW-UAP-D227.pdf#ep1",
       "occurred_at": "1952-07-25",
       "location_text": "Manassas, Virginia",
@@ -12245,7 +12335,7 @@
       ]
     },
     {
-      "event_id": "evt-0703",
+      "event_id": "evt-0708",
       "label": "Hampton, Virginia area; 302 Knickerbocker Circle, Pine Chapel, Hampton, Va.; Route 134; Fort Monroe, Va. to Franklin, Va. / 1952 / DOW-UAP-D228.pdf#ep1",
       "occurred_at": "1952-08-13",
       "location_text": "Hampton, Virginia area; 302 Knickerbocker Circle, Pine Chapel, Hampton, Va.; Route 134; Fort Monroe, Va. to Franklin, Va.",
@@ -12263,7 +12353,7 @@
       ]
     },
     {
-      "event_id": "evt-0704",
+      "event_id": "evt-0709",
       "label": "point near Manassas, Virginia. Object appeared to be south of Washington DC area / 1952 / DOW-UAP-D229.pdf#ep1",
       "occurred_at": "1952-08-05",
       "location_text": "point near Manassas, Virginia. Object appeared to be south of Washington DC area",
@@ -12281,7 +12371,7 @@
       ]
     },
     {
-      "event_id": "evt-0705",
+      "event_id": "evt-0710",
       "label": "Southeast section Wash DC. Appeared to be 45 degrees evalu-etion south of Andrews AFB. / 1952 / DOW-UAP-D230.pdf#ep1",
       "occurred_at": "1952-08-05",
       "location_text": "Southeast section Wash DC. Appeared to be 45 degrees evalu-etion south of Andrews AFB.",
@@ -12299,7 +12389,7 @@
       ]
     },
     {
-      "event_id": "evt-0706",
+      "event_id": "evt-0711",
       "label": "Washington area / undated / DOW-UAP-D232.pdf#ep1",
       "occurred_at": null,
       "location_text": "Washington area",
@@ -12317,7 +12407,7 @@
       ]
     },
     {
-      "event_id": "evt-0707",
+      "event_id": "evt-0712",
       "label": "Washington area / undated / DOW-UAP-D232.pdf#ep2",
       "occurred_at": null,
       "location_text": "Washington area",
@@ -12335,7 +12425,7 @@
       ]
     },
     {
-      "event_id": "evt-0708",
+      "event_id": "evt-0713",
       "label": "Washington area / undated / DOW-UAP-D232.pdf#ep3",
       "occurred_at": null,
       "location_text": "Washington area",
@@ -12353,7 +12443,7 @@
       ]
     },
     {
-      "event_id": "evt-0709",
+      "event_id": "evt-0714",
       "label": "Lee Memorial, Virginia side of river, Washington area / undated / DOW-UAP-D232.pdf#ep4",
       "occurred_at": null,
       "location_text": "Lee Memorial, Virginia side of river, Washington area",
@@ -12371,7 +12461,7 @@
       ]
     },
     {
-      "event_id": "evt-0710",
+      "event_id": "evt-0715",
       "label": "Masa. Ave North of Wisconsin Ave., Washington area / undated / DOW-UAP-D232.pdf#ep5",
       "occurred_at": null,
       "location_text": "Masa. Ave North of Wisconsin Ave., Washington area",
@@ -12389,7 +12479,7 @@
       ]
     },
     {
-      "event_id": "evt-0711",
+      "event_id": "evt-0716",
       "label": "National Guard Armory, Washington area, heading toward National Airport / undated / DOW-UAP-D232.pdf#ep6",
       "occurred_at": null,
       "location_text": "National Guard Armory, Washington area, heading toward National Airport",
@@ -12407,7 +12497,7 @@
       ]
     },
     {
-      "event_id": "evt-0712",
+      "event_id": "evt-0717",
       "label": "Washington area / 2000 / DOW-UAP-D232.pdf#ep7",
       "occurred_at": null,
       "location_text": "Washington area",
@@ -12425,7 +12515,7 @@
       ]
     },
     {
-      "event_id": "evt-0713",
+      "event_id": "evt-0718",
       "label": "Plant Industry Station, Beltsville, Maryland, Washington area / undated / DOW-UAP-D232.pdf#ep8",
       "occurred_at": null,
       "location_text": "Plant Industry Station, Beltsville, Maryland, Washington area",
@@ -12443,7 +12533,7 @@
       ]
     },
     {
-      "event_id": "evt-0714",
+      "event_id": "evt-0719",
       "label": "Bolling AFB, toward Plant Industry Station, Beltsville, Maryland / undated / DOW-UAP-D232.pdf#ep9",
       "occurred_at": null,
       "location_text": "Bolling AFB, toward Plant Industry Station, Beltsville, Maryland",
@@ -12461,7 +12551,7 @@
       ]
     },
     {
-      "event_id": "evt-0715",
+      "event_id": "evt-0720",
       "label": "6150 30th St NW., Washington, D. C. / 1952 / DOW-UAP-D234.pdf#ep1",
       "occurred_at": "1952-07-18",
       "location_text": "6150 30th St NW., Washington, D. C.",
@@ -12479,7 +12569,7 @@
       ]
     },
     {
-      "event_id": "evt-0716",
+      "event_id": "evt-0721",
       "label": "vicinity of Bethesda, Maryland / 1952 / DOW-UAP-D240.pdf#ep1",
       "occurred_at": "1952-07-27",
       "location_text": "vicinity of Bethesda, Maryland",
@@ -12497,7 +12587,7 @@
       ]
     },
     {
-      "event_id": "evt-0717",
+      "event_id": "evt-0722",
       "label": "Annandale, Va. / 1952 / DOW-UAP-D244.pdf#ep1",
       "occurred_at": "1952-07-29",
       "location_text": "Annandale, Va.",
@@ -12515,7 +12605,7 @@
       ]
     },
     {
-      "event_id": "evt-0718",
+      "event_id": "evt-0723",
       "label": "Triton Beach, Maryland / 1952 / DOW-UAP-D248.pdf#ep1",
       "occurred_at": "1952-07-27",
       "location_text": "Triton Beach, Maryland",
@@ -12533,7 +12623,7 @@
       ]
     },
     {
-      "event_id": "evt-0719",
+      "event_id": "evt-0724",
       "label": "Langley Air Force Base, Virginia / 1952 / DOW-UAP-D250.pdf#ep1",
       "occurred_at": "1952-07-26",
       "location_text": "Langley Air Force Base, Virginia",
@@ -12551,7 +12641,7 @@
       ]
     },
     {
-      "event_id": "evt-0720",
+      "event_id": "evt-0725",
       "label": "Langley Air Force Base, Virginia / 1952 / DOW-UAP-D250.pdf#ep2",
       "occurred_at": "1952-07-26",
       "location_text": "Langley Air Force Base, Virginia",
@@ -12569,7 +12659,7 @@
       ]
     },
     {
-      "event_id": "evt-0721",
+      "event_id": "evt-0726",
       "label": "James River Bridge, Newport News, Virginia / 1952 / DOW-UAP-D250.pdf#ep3",
       "occurred_at": "1952-07-26",
       "location_text": "James River Bridge, Newport News, Virginia",
@@ -12587,7 +12677,7 @@
       ]
     },
     {
-      "event_id": "evt-0722",
+      "event_id": "evt-0727",
       "label": "Salisbury ADIZ, Fort Custis, Virginia / 1952 / DOW-UAP-D250.pdf#ep4",
       "occurred_at": "1952-07-26",
       "location_text": "Salisbury ADIZ, Fort Custis, Virginia",
@@ -12605,7 +12695,7 @@
       ]
     },
     {
-      "event_id": "evt-0723",
+      "event_id": "evt-0728",
       "label": "Langley Air Force Base, Virginia / 1952 / DOW-UAP-D250.pdf#ep5",
       "occurred_at": "1952-07-26",
       "location_text": "Langley Air Force Base, Virginia",
@@ -12623,7 +12713,7 @@
       ]
     },
     {
-      "event_id": "evt-0724",
+      "event_id": "evt-0729",
       "label": "NORFOLK, VIRGINIA / undated / DOW-UAP-D254.pdf#ep1",
       "occurred_at": null,
       "location_text": "NORFOLK, VIRGINIA",
@@ -12641,7 +12731,7 @@
       ]
     },
     {
-      "event_id": "evt-0725",
+      "event_id": "evt-0730",
       "label": "Washington 25, D.C., heading toward Seat Pleasant and Andrews AFB / 1952 / DOW-UAP-D258.pdf#ep1",
       "occurred_at": "1952-08-06",
       "location_text": "Washington 25, D.C., heading toward Seat Pleasant and Andrews AFB",
@@ -12659,7 +12749,7 @@
       ]
     },
     {
-      "event_id": "evt-0726",
+      "event_id": "evt-0731",
       "label": "NORTHWEST SECTION WASHINGTON OBSERVED. FROM 5989 THIRD STs NeWe / 1952 / DOW-UAP-D259.pdf#ep1",
       "occurred_at": "1952-08-07",
       "location_text": "NORTHWEST SECTION WASHINGTON OBSERVED. FROM 5989 THIRD STs NeWe",
@@ -12677,7 +12767,7 @@
       ]
     },
     {
-      "event_id": "evt-0727",
+      "event_id": "evt-0732",
       "label": "SUFFOLK CMA VIRGINIA / 1952 / DOW-UAP-D263.pdf#ep1",
       "occurred_at": "1952-08-13",
       "location_text": "SUFFOLK CMA VIRGINIA",
@@ -12695,7 +12785,7 @@
       ]
     },
     {
-      "event_id": "evt-0728",
+      "event_id": "evt-0733",
       "label": "Ft. Myer and Arlington Cemetery, Washington D.C. / 1952 / DOW-UAP-D264.pdf#ep1",
       "occurred_at": "1952-08-11",
       "location_text": "Ft. Myer and Arlington Cemetery, Washington D.C.",
@@ -12713,7 +12803,7 @@
       ]
     },
     {
-      "event_id": "evt-0729",
+      "event_id": "evt-0734",
       "label": "vicinity of Kensington, Maryland / 1952 / DOW-UAP-D266.pdf#ep1",
       "occurred_at": "1952-07-27",
       "location_text": "vicinity of Kensington, Maryland",
@@ -12731,7 +12821,7 @@
       ]
     },
     {
-      "event_id": "evt-0730",
+      "event_id": "evt-0735",
       "label": "Parkersburg, Pennsylvania to Delaware City, Delaware / 1952 / DOW-UAP-D266.pdf#ep2",
       "occurred_at": "1952-07-27",
       "location_text": "Parkersburg, Pennsylvania to Delaware City, Delaware",
@@ -12749,7 +12839,7 @@
       ]
     },
     {
-      "event_id": "evt-0731",
+      "event_id": "evt-0736",
       "label": "vicinity of Mount Vernon, Washington DC area / 1952 / DOW-UAP-D266.pdf#ep3",
       "occurred_at": "1952-07-27",
       "location_text": "vicinity of Mount Vernon, Washington DC area",
@@ -12767,7 +12857,7 @@
       ]
     },
     {
-      "event_id": "evt-0732",
+      "event_id": "evt-0737",
       "label": "Washington, D. C. / 1952 / DOW-UAP-D266.pdf#ep4",
       "occurred_at": "1952-07-27",
       "location_text": "Washington, D. C.",
@@ -12785,7 +12875,7 @@
       ]
     },
     {
-      "event_id": "evt-0733",
+      "event_id": "evt-0738",
       "label": "Washington National Airport. Object seemed to hover ov er the Capitol Building in Washington, D. C. / 1952 / DOW-UAP-D266.pdf#ep5",
       "occurred_at": "1952-07-27",
       "location_text": "Washington National Airport. Object seemed to hover ov er the Capitol Building in Washington, D. C.",
@@ -12803,7 +12893,7 @@
       ]
     },
     {
-      "event_id": "evt-0734",
+      "event_id": "evt-0739",
       "label": "Observers at home in N.W. Washington, D. C. / 1952 / DOW-UAP-D266.pdf#ep6",
       "occurred_at": "1952-07-27",
       "location_text": "Observers at home in N.W. Washington, D. C.",
@@ -12821,7 +12911,7 @@
       ]
     },
     {
-      "event_id": "evt-0735",
+      "event_id": "evt-0740",
       "label": "At home in Spring Valley, Md. / 1952 / DOW-UAP-D266.pdf#ep7",
       "occurred_at": "1952-07-27",
       "location_text": "At home in Spring Valley, Md.",
@@ -12839,7 +12929,7 @@
       ]
     },
     {
-      "event_id": "evt-0736",
+      "event_id": "evt-0741",
       "label": "MT. RAINIER CMA MD. / 1952 / DOW-UAP-D266.pdf#ep8",
       "occurred_at": "1952-07-27",
       "location_text": "MT. RAINIER CMA MD.",
@@ -12857,7 +12947,7 @@
       ]
     },
     {
-      "event_id": "evt-0737",
+      "event_id": "evt-0742",
       "label": "VICINAIY OF BETHESDA, MARYLAND / 1952 / DOW-UAP-D266.pdf#ep9",
       "occurred_at": "1952-07-27",
       "location_text": "VICINAIY OF BETHESDA, MARYLAND",
@@ -12875,7 +12965,7 @@
       ]
     },
     {
-      "event_id": "evt-0738",
+      "event_id": "evt-0743",
       "label": "HOPEWELL, VA / 1952 / DOW-UAP-D266.pdf#ep10",
       "occurred_at": "1952-07-29",
       "location_text": "HOPEWELL, VA",
@@ -12893,7 +12983,7 @@
       ]
     },
     {
-      "event_id": "evt-0739",
+      "event_id": "evt-0744",
       "label": "East of Williamsburg, Virginia; 707 Adams Drive, Colonial Park / 1952 / DOW-UAP-D266.pdf#ep11",
       "occurred_at": "1952-07-27",
       "location_text": "East of Williamsburg, Virginia; 707 Adams Drive, Colonial Park",
@@ -12911,7 +13001,7 @@
       ]
     },
     {
-      "event_id": "evt-0740",
+      "event_id": "evt-0745",
       "label": "Langley Air Force Base, Virginia area / 1952 / DOW-UAP-D266.pdf#ep12",
       "occurred_at": "1952-07-28",
       "location_text": "Langley Air Force Base, Virginia area",
@@ -12929,7 +13019,7 @@
       ]
     },
     {
-      "event_id": "evt-0741",
+      "event_id": "evt-0746",
       "label": "About two miles south of Bolling Air Force Base, Washington D.C. / 1952 / DOW-UAP-D266.pdf#ep13",
       "occurred_at": "1952-07-28",
       "location_text": "About two miles south of Bolling Air Force Base, Washington D.C.",
@@ -12947,7 +13037,7 @@
       ]
     },
     {
-      "event_id": "evt-0742",
+      "event_id": "evt-0747",
       "label": "Manassas, Virginia / 1952 / DOW-UAP-D266.pdf#ep14",
       "occurred_at": "1952-07-30",
       "location_text": "Manassas, Virginia",
@@ -12965,7 +13055,7 @@
       ]
     },
     {
-      "event_id": "evt-0743",
+      "event_id": "evt-0748",
       "label": "Approximately four miles from Washington, D.C. / 1952 / DOW-UAP-D266.pdf#ep15",
       "occurred_at": "1952-08-04",
       "location_text": "Approximately four miles from Washington, D.C.",
@@ -12983,7 +13073,7 @@
       ]
     },
     {
-      "event_id": "evt-0744",
+      "event_id": "evt-0749",
       "label": "Washington, D.C., between home and Wardman Park Hotel / undated / DOW-UAP-D266.pdf#ep16",
       "occurred_at": null,
       "location_text": "Washington, D.C., between home and Wardman Park Hotel",
@@ -13001,7 +13091,7 @@
       ]
     },
     {
-      "event_id": "evt-0745",
+      "event_id": "evt-0750",
       "label": "between Washington and Martinsburg, W. Va. / 1952 / DOW-UAP-D266.pdf#ep17",
       "occurred_at": "1952-07-20",
       "location_text": "between Washington and Martinsburg, W. Va.",
@@ -13019,7 +13109,7 @@
       ]
     },
     {
-      "event_id": "evt-0746",
+      "event_id": "evt-0751",
       "label": "Washington area, National Airport and Andrews Air Force Base / 1952 / DOW-UAP-D266.pdf#ep18",
       "occurred_at": "1952-07-26",
       "location_text": "Washington area, National Airport and Andrews Air Force Base",
@@ -13037,7 +13127,7 @@
       ]
     },
     {
-      "event_id": "evt-0747",
+      "event_id": "evt-0752",
       "label": "near Washington area, approximately 90 miles from Newcastle, Delaware / 1952 / DOW-UAP-D266.pdf#ep19",
       "occurred_at": "1952-07-26",
       "location_text": "near Washington area, approximately 90 miles from Newcastle, Delaware",
@@ -13055,7 +13145,7 @@
       ]
     },
     {
-      "event_id": "evt-0748",
+      "event_id": "evt-0753",
       "label": "Herndon, Va., and Andrews Air Force Base / 1952 / DOW-UAP-D266.pdf#ep20",
       "occurred_at": "1952-07-29",
       "location_text": "Herndon, Va., and Andrews Air Force Base",
@@ -13073,7 +13163,7 @@
       ]
     },
     {
-      "event_id": "evt-0749",
+      "event_id": "evt-0754",
       "label": "between Herndon, Va., and Andrews Air Force Base, Washington D.C. area / 1952 / DOW-UAP-D266.pdf#ep21",
       "occurred_at": "1952-07-29",
       "location_text": "between Herndon, Va., and Andrews Air Force Base, Washington D.C. area",
@@ -13091,7 +13181,7 @@
       ]
     },
     {
-      "event_id": "evt-0750",
+      "event_id": "evt-0755",
       "label": "Herndon, Virginia area, near National Airport / 1952 / DOW-UAP-D266.pdf#ep22",
       "occurred_at": "1952-07-20",
       "location_text": "Herndon, Virginia area, near National Airport",
@@ -13109,7 +13199,7 @@
       ]
     },
     {
-      "event_id": "evt-0751",
+      "event_id": "evt-0756",
       "label": "Washington D.C., over restricted areas including White House and Capitol / 1952 / DOW-UAP-D266.pdf#ep23",
       "occurred_at": "1952-07-20",
       "location_text": "Washington D.C., over restricted areas including White House and Capitol",
@@ -13127,7 +13217,7 @@
       ]
     },
     {
-      "event_id": "evt-0752",
+      "event_id": "evt-0757",
       "label": "between Herndon, Virginia and Martinsburg, West Virginia / 1952 / DOW-UAP-D266.pdf#ep24",
       "occurred_at": "1952-07-20",
       "location_text": "between Herndon, Virginia and Martinsburg, West Virginia",
@@ -13145,7 +13235,7 @@
       ]
     },
     {
-      "event_id": "evt-0753",
+      "event_id": "evt-0758",
       "label": "near Washington D.C. (approach to airport) / 1952 / DOW-UAP-D266.pdf#ep25",
       "occurred_at": "1952-07-20",
       "location_text": "near Washington D.C. (approach to airport)",
@@ -13163,7 +13253,7 @@
       ]
     },
     {
-      "event_id": "evt-0754",
+      "event_id": "evt-0759",
       "label": "Andrews Field, near Washington D.C. / 1952 / DOW-UAP-D266.pdf#ep26",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews Field, near Washington D.C.",
@@ -13181,7 +13271,7 @@
       ]
     },
     {
-      "event_id": "evt-0755",
+      "event_id": "evt-0760",
       "label": "9-12 miles south-southwest of National Airport, Washington D.C. / 1952 / DOW-UAP-D266.pdf#ep27",
       "occurred_at": "1952-07-29",
       "location_text": "9-12 miles south-southwest of National Airport, Washington D.C.",
@@ -13199,7 +13289,7 @@
       ]
     },
     {
-      "event_id": "evt-0756",
+      "event_id": "evt-0761",
       "label": "Alexandria, Virginia, over Potomac River / 1952 / DOW-UAP-D266.pdf#ep28",
       "occurred_at": "1952-08-02",
       "location_text": "Alexandria, Virginia, over Potomac River",
@@ -13217,7 +13307,7 @@
       ]
     },
     {
-      "event_id": "evt-0757",
+      "event_id": "evt-0762",
       "label": "At home over Great Falls of the Potomac, Washington, D.C. / 1952 / DOW-UAP-D266.pdf#ep29",
       "occurred_at": "1952-08-02",
       "location_text": "At home over Great Falls of the Potomac, Washington, D.C.",
@@ -13235,7 +13325,7 @@
       ]
     },
     {
-      "event_id": "evt-0758",
+      "event_id": "evt-0763",
       "label": "Forestville, Md. / 1952 / DOW-UAP-D266.pdf#ep30",
       "occurred_at": "1952-08-04",
       "location_text": "Forestville, Md.",
@@ -13253,7 +13343,7 @@
       ]
     },
     {
-      "event_id": "evt-0759",
+      "event_id": "evt-0764",
       "label": "Washington, D.C., area / 1952 / DOW-UAP-D267.pdf#ep1",
       "occurred_at": null,
       "location_text": "Washington, D.C., area",
@@ -13271,7 +13361,7 @@
       ]
     },
     {
-      "event_id": "evt-0760",
+      "event_id": "evt-0765",
       "label": "3 miles north of Riverdale, Washington, D.C. area / 1952 / DOW-UAP-D267.pdf#ep2",
       "occurred_at": "1952-07-20",
       "location_text": "3 miles north of Riverdale, Washington, D.C. area",
@@ -13289,7 +13379,7 @@
       ]
     },
     {
-      "event_id": "evt-0761",
+      "event_id": "evt-0766",
       "label": "Wright Field / 1950 / DOW-UAP-D267.pdf#ep3",
       "occurred_at": null,
       "location_text": "Wright Field",
@@ -13307,7 +13397,7 @@
       ]
     },
     {
-      "event_id": "evt-0762",
+      "event_id": "evt-0767",
       "label": "possibly Japan / undated / DOW-UAP-D267.pdf#ep4",
       "occurred_at": null,
       "location_text": "possibly Japan",
@@ -13325,7 +13415,7 @@
       ]
     },
     {
-      "event_id": "evt-0763",
+      "event_id": "evt-0768",
       "label": "unspecified / undated / DOW-UAP-D267.pdf#ep5",
       "occurred_at": null,
       "location_text": null,
@@ -13343,7 +13433,7 @@
       ]
     },
     {
-      "event_id": "evt-0764",
+      "event_id": "evt-0769",
       "label": "Newcastle / undated / DOW-UAP-D267.pdf#ep6",
       "occurred_at": null,
       "location_text": "Newcastle",
@@ -13361,7 +13451,7 @@
       ]
     },
     {
-      "event_id": "evt-0765",
+      "event_id": "evt-0770",
       "label": "going out west / undated / DOW-UAP-D267.pdf#ep7",
       "occurred_at": null,
       "location_text": "going out west",
@@ -13379,7 +13469,7 @@
       ]
     },
     {
-      "event_id": "evt-0766",
+      "event_id": "evt-0771",
       "label": "Washington area / undated / DOW-UAP-D267.pdf#ep8",
       "occurred_at": null,
       "location_text": "Washington area",
@@ -13397,7 +13487,7 @@
       ]
     },
     {
-      "event_id": "evt-0767",
+      "event_id": "evt-0772",
       "label": "ATLANTIC OCEAN (WESTERN - WESTLANT) W-72 AIR-1A and AIR-1B / 2013 / DOW-UAP-D268.pdf#ep1",
       "occurred_at": "2013-11-18",
       "location_text": "ATLANTIC OCEAN (WESTERN - WESTLANT) W-72 AIR-1A and AIR-1B",
@@ -13415,7 +13505,7 @@
       ]
     },
     {
-      "event_id": "evt-0768",
+      "event_id": "evt-0773",
       "label": "W-72, ATLANTIC OCEAN (EASTERN - EASTLANT), 36 3200 N, 075 20 00 W / 2013 / DOW-UAP-D269.pdf#ep1",
       "occurred_at": "2013-12-18",
       "location_text": "W-72, ATLANTIC OCEAN (EASTERN - EASTLANT), 36 3200 N, 075 20 00 W",
@@ -13433,7 +13523,7 @@
       ]
     },
     {
-      "event_id": "evt-0769",
+      "event_id": "evt-0774",
       "label": "ATLANTIC OCEAN (GENERAL) W-72 2A / 2014 / DOW-UAP-D270.pdf#ep1",
       "occurred_at": "2014-04-23",
       "location_text": "ATLANTIC OCEAN (GENERAL) W-72 2A",
@@ -13451,7 +13541,7 @@
       ]
     },
     {
-      "event_id": "evt-0770",
+      "event_id": "evt-0775",
       "label": "ATLANTIC OCEAN (MID - MIDLANT) W-72 (3A/3B), near OCEANA NAS, VIRGINIA / 2013 / DOW-UAP-D271.pdf#ep1",
       "occurred_at": "2013-06-27",
       "location_text": "ATLANTIC OCEAN (MID - MIDLANT) W-72 (3A/3B), near OCEANA NAS, VIRGINIA",
@@ -13469,7 +13559,7 @@
       ]
     },
     {
-      "event_id": "evt-0771",
+      "event_id": "evt-0776",
       "label": "ATLANTIC OCEAN (GENERAL) W72 1C CO-USE / 2014 / DOW-UAP-D272.pdf#ep1",
       "occurred_at": "2014-04-24",
       "location_text": "ATLANTIC OCEAN (GENERAL) W72 1C CO-USE",
@@ -13487,7 +13577,7 @@
       ]
     },
     {
-      "event_id": "evt-0772",
+      "event_id": "evt-0777",
       "label": "ATLANTIC OCEAN (MID - MIDLANT) W-72 AIR 2B / 2014 / DOW-UAP-D273.pdf#ep1",
       "occurred_at": "2014-03-26",
       "location_text": "ATLANTIC OCEAN (MID - MIDLANT) W-72 AIR 2B",
@@ -13505,7 +13595,7 @@
       ]
     },
     {
-      "event_id": "evt-0773",
+      "event_id": "evt-0778",
       "label": "ATLANTIC OCEAN (WESTERN - WESTLANT) W-386/NAS Patuxent River Test Track / 2019 / DOW-UAP-D274.pdf#ep1",
       "occurred_at": "2019-02-13",
       "location_text": "ATLANTIC OCEAN (WESTERN - WESTLANT) W-386/NAS Patuxent River Test Track",
@@ -13523,7 +13613,7 @@
       ]
     },
     {
-      "event_id": "evt-0774",
+      "event_id": "evt-0779",
       "label": "parking lot under a parking awning / underpass / 2026 / DOW-UAP-D276.pdf#ep1",
       "occurred_at": null,
       "location_text": "parking lot under a parking awning / underpass",
@@ -13541,7 +13631,7 @@
       ]
     },
     {
-      "event_id": "evt-0775",
+      "event_id": "evt-0780",
       "label": "W72, LAT/LONG 3639.57N 7517.54W / 2015 / FAA-UAP-D001.pdf#ep1",
       "occurred_at": "2015-11-24",
       "location_text": "W72, LAT/LONG 3639.57N 7517.54W",
@@ -13559,7 +13649,7 @@
       ]
     },
     {
-      "event_id": "evt-0776",
+      "event_id": "evt-0781",
       "label": "W72 areas 1A/1B, 1C/1A/2A / 2015 / FAA-UAP-D001.pdf#ep2",
       "occurred_at": "2015-11-24",
       "location_text": "W72 areas 1A/1B, 1C/1A/2A",
@@ -13577,7 +13667,7 @@
       ]
     },
     {
-      "event_id": "evt-0777",
+      "event_id": "evt-0782",
       "label": "W72A and B off the coast of VA, LAT/LONG 36.34N 72, LAT/LONG 36.33N 75.18W / 2016 / FAA-UAP-D002.pdf#ep1",
       "occurred_at": "2016-01-12",
       "location_text": "W72A and B off the coast of VA, LAT/LONG 36.34N 72, LAT/LONG 36.33N 75.18W",
@@ -13595,7 +13685,7 @@
       ]
     },
     {
-      "event_id": "evt-0778",
+      "event_id": "evt-0783",
       "label": "W72, same location as earlier report / 2016 / FAA-UAP-D002.pdf#ep2",
       "occurred_at": "2016-01-12",
       "location_text": "W72, same location as earlier report",
@@ -13613,7 +13703,7 @@
       ]
     },
     {
-      "event_id": "evt-0779",
+      "event_id": "evt-0784",
       "label": "W72 / 2016 / FAA-UAP-D003.pdf#ep1",
       "occurred_at": "2016-01-21",
       "location_text": "W72",
@@ -13631,7 +13721,7 @@
       ]
     },
     {
-      "event_id": "evt-0780",
+      "event_id": "evt-0785",
       "label": "W72 / 2016 / FAA-UAP-D003.pdf#ep2",
       "occurred_at": "2016-01-21",
       "location_text": "W72",
@@ -13649,7 +13739,7 @@
       ]
     },
     {
-      "event_id": "evt-0781",
+      "event_id": "evt-0786",
       "label": "W72 / 2016 / FAA-UAP-D004.pdf#ep1",
       "occurred_at": "2016-02-03",
       "location_text": "W72",
@@ -13667,7 +13757,7 @@
       ]
     },
     {
-      "event_id": "evt-0782",
+      "event_id": "evt-0787",
       "label": "3747N/06810W / 2020 / FAA-UAP-D005.pdf#ep1",
       "occurred_at": "2020-06-19",
       "location_text": "3747N/06810W",
@@ -13685,7 +13775,7 @@
       ]
     },
     {
-      "event_id": "evt-0783",
+      "event_id": "evt-0788",
       "label": "51 NM NE of LT J, POD: DEN / 2022 / FAA-UAP-D006.pdf#ep1",
       "occurred_at": "2022-03-09",
       "location_text": "51 NM NE of LT J, POD: DEN",
@@ -13703,7 +13793,7 @@
       ]
     },
     {
-      "event_id": "evt-0784",
+      "event_id": "evt-0789",
       "label": "off the left side while orbiting at 1200 feet; unknown phenomenon at approximately 1000 feet / 2023 / FAA-UAP-D007.pdf#ep1",
       "occurred_at": "2023-02-02",
       "location_text": "off the left side while orbiting at 1200 feet; unknown phenomenon at approximately 1000 feet",
@@ -13721,7 +13811,7 @@
       ]
     },
     {
-      "event_id": "evt-0785",
+      "event_id": "evt-0790",
       "label": "BTV / 2023 / FAA-UAP-D008.pdf#ep1",
       "occurred_at": "2023-02-16",
       "location_text": "BTV",
@@ -13739,7 +13829,7 @@
       ]
     },
     {
-      "event_id": "evt-0786",
+      "event_id": "evt-0791",
       "label": "65 NM W of LUF / 2023 / FAA-UAP-D009.pdf#ep1",
       "occurred_at": "2023-03-09",
       "location_text": "65 NM W of LUF",
@@ -13757,7 +13847,7 @@
       ]
     },
     {
-      "event_id": "evt-0787",
+      "event_id": "evt-0792",
       "label": "41 NM NW of N ID / 2023 / FAA-UAP-D010.pdf#ep1",
       "occurred_at": "2023-03-20",
       "location_text": "41 NM NW of N ID",
@@ -13775,7 +13865,7 @@
       ]
     },
     {
-      "event_id": "evt-0788",
+      "event_id": "evt-0793",
       "label": "10 NM S of VPS / 2024 / FAA-UAP-D011.pdf#ep1",
       "occurred_at": "2024-01-29",
       "location_text": "10 NM S of VPS",
@@ -13793,7 +13883,7 @@
       ]
     },
     {
-      "event_id": "evt-0789",
+      "event_id": "evt-0794",
       "label": "20 NM SE of AVE, FL200 / 2024 / FAA-UAP-D012.pdf#ep1",
       "occurred_at": "2024-09-17",
       "location_text": "20 NM SE of AVE, FL200",
@@ -13811,7 +13901,7 @@
       ]
     },
     {
-      "event_id": "evt-0790",
+      "event_id": "evt-0795",
       "label": "Hampton, Virginia / 1952 / DOW-UAP-D261.pdf#ep1",
       "occurred_at": "1952-08-11",
       "location_text": "Hampton, Virginia",
@@ -13829,7 +13919,7 @@
       ]
     },
     {
-      "event_id": "evt-0791",
+      "event_id": "evt-0796",
       "label": "Washington, D.C., Andrews AFB, Maryland / 1952 / DOW-UAP-D265.pdf#ep1",
       "occurred_at": "1952-07-19",
       "location_text": "Washington, D.C., Andrews AFB, Maryland",
@@ -13847,7 +13937,7 @@
       ]
     },
     {
-      "event_id": "evt-0792",
+      "event_id": "evt-0797",
       "label": "Between Martinsburg, West Virginia and Washington, D.C., near Herndon, Virginia / 1952 / DOW-UAP-D265.pdf#ep2",
       "occurred_at": "1952-07-20",
       "location_text": "Between Martinsburg, West Virginia and Washington, D.C., near Herndon, Virginia",
@@ -13865,7 +13955,7 @@
       ]
     },
     {
-      "event_id": "evt-0793",
+      "event_id": "evt-0798",
       "label": "Washington National Airport, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep3",
       "occurred_at": "1952-07-26",
       "location_text": "Washington National Airport, Washington, D.C.",
@@ -13883,10 +13973,10 @@
       ]
     },
     {
-      "event_id": "evt-0794",
-      "label": "1951st Street between M and N Streets NW, Washington, D.C. / undated / DOW-UAP-D265.pdf#ep4",
+      "event_id": "evt-0799",
+      "label": "19th Street between M and N Streets NW, Washington, D.C. / undated / DOW-UAP-D265.pdf#ep4",
       "occurred_at": null,
-      "location_text": "1951st Street between M and N Streets NW, Washington, D.C.",
+      "location_text": "19th Street between M and N Streets NW, Washington, D.C.",
       "member_case_ids": [
         "UNDATED-DOW-F3A318"
       ],
@@ -13901,7 +13991,7 @@
       ]
     },
     {
-      "event_id": "evt-0795",
+      "event_id": "evt-0800",
       "label": "Baltimore, Maryland vicinity / 1952 / DOW-UAP-D265.pdf#ep5",
       "occurred_at": "1952-07-01",
       "location_text": "Baltimore, Maryland vicinity",
@@ -13919,7 +14009,7 @@
       ]
     },
     {
-      "event_id": "evt-0796",
+      "event_id": "evt-0801",
       "label": "East of New Burlington, Ohio / 1952 / DOW-UAP-D265.pdf#ep6",
       "occurred_at": "1952-07-28",
       "location_text": "East of New Burlington, Ohio",
@@ -13937,7 +14027,7 @@
       ]
     },
     {
-      "event_id": "evt-0797",
+      "event_id": "evt-0802",
       "label": "Andrews AFB, Maryland, 3-4 miles east / 1952 / DOW-UAP-D265.pdf#ep7",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews AFB, Maryland, 3-4 miles east",
@@ -13955,7 +14045,7 @@
       ]
     },
     {
-      "event_id": "evt-0798",
+      "event_id": "evt-0803",
       "label": "South of Andrews AFB, Maryland, to Potomac River / 1952 / DOW-UAP-D265.pdf#ep8",
       "occurred_at": "1952-07-20",
       "location_text": "South of Andrews AFB, Maryland, to Potomac River",
@@ -13973,7 +14063,7 @@
       ]
     },
     {
-      "event_id": "evt-0799",
+      "event_id": "evt-0804",
       "label": "Andrews AFB, Maryland, northeast direction toward Baltimore / 1952 / DOW-UAP-D265.pdf#ep9",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews AFB, Maryland, northeast direction toward Baltimore",
@@ -13991,7 +14081,7 @@
       ]
     },
     {
-      "event_id": "evt-0800",
+      "event_id": "evt-0805",
       "label": "National Airport, Washington, D.C., vicinity of Andrews Air Force Base, Maryland / 1952 / DOW-UAP-D265.pdf#ep10",
       "occurred_at": "1952-07-19",
       "location_text": "National Airport, Washington, D.C., vicinity of Andrews Air Force Base, Maryland",
@@ -14009,7 +14099,7 @@
       ]
     },
     {
-      "event_id": "evt-0801",
+      "event_id": "evt-0806",
       "label": "Between Washington, D.C. and Martinsburg, West Virginia / 1952 / DOW-UAP-D265.pdf#ep11",
       "occurred_at": "1952-07-20",
       "location_text": "Between Washington, D.C. and Martinsburg, West Virginia",
@@ -14027,7 +14117,7 @@
       ]
     },
     {
-      "event_id": "evt-0802",
+      "event_id": "evt-0807",
       "label": "From Herndon, Virginia to National Airport, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep12",
       "occurred_at": "1952-07-20",
       "location_text": "From Herndon, Virginia to National Airport, Washington, D.C.",
@@ -14045,7 +14135,7 @@
       ]
     },
     {
-      "event_id": "evt-0803",
+      "event_id": "evt-0808",
       "label": "Seven miles southeast of Bolling Air Force Base, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep13",
       "occurred_at": "1952-07-20",
       "location_text": "Seven miles southeast of Bolling Air Force Base, Washington, D.C.",
@@ -14063,7 +14153,7 @@
       ]
     },
     {
-      "event_id": "evt-0804",
+      "event_id": "evt-0809",
       "label": "National Airport and Andrews Air Force Base, Washington, D.C. area / 1952 / DOW-UAP-D265.pdf#ep14",
       "occurred_at": "1952-07-26",
       "location_text": "National Airport and Andrews Air Force Base, Washington, D.C. area",
@@ -14081,7 +14171,7 @@
       ]
     },
     {
-      "event_id": "evt-0805",
+      "event_id": "evt-0810",
       "label": "Washington, D.C. area / 1952 / DOW-UAP-D265.pdf#ep15",
       "occurred_at": "1952-07-26",
       "location_text": "Washington, D.C. area",
@@ -14099,7 +14189,7 @@
       ]
     },
     {
-      "event_id": "evt-0806",
+      "event_id": "evt-0811",
       "label": "HYATTSVILLE, MARYLAND approximately 38 58 30 N CMA 76 58 45 W / 1952 / DOW-UAP-D265.pdf#ep16",
       "occurred_at": "1952-07-20",
       "location_text": "HYATTSVILLE, MARYLAND approximately 38 58 30 N CMA 76 58 45 W",
@@ -14117,7 +14207,7 @@
       ]
     },
     {
-      "event_id": "evt-0807",
+      "event_id": "evt-0812",
       "label": "Washington, D.C. area; Washington National Airport; Andrews AFB / 1952 / DOW-UAP-D265.pdf#ep17",
       "occurred_at": "1952-07-19",
       "location_text": "Washington, D.C. area; Washington National Airport; Andrews AFB",
@@ -14135,7 +14225,7 @@
       ]
     },
     {
-      "event_id": "evt-0808",
+      "event_id": "evt-0813",
       "label": "Washington, D.C.; Washington National Airport; Andrews AFB; vicinity of Aberdeen/Baltimore, Maryland / 1952 / DOW-UAP-D265.pdf#ep18",
       "occurred_at": "1952-07-26",
       "location_text": "Washington, D.C.; Washington National Airport; Andrews AFB; vicinity of Aberdeen/Baltimore, Maryland",
@@ -14153,7 +14243,7 @@
       ]
     },
     {
-      "event_id": "evt-0809",
+      "event_id": "evt-0814",
       "label": "Andrews AFB, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep19",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews AFB, Washington, D.C.",
@@ -14171,7 +14261,7 @@
       ]
     },
     {
-      "event_id": "evt-0810",
+      "event_id": "evt-0815",
       "label": "Climbing on course 338 degrees after takeoff from Washington National Airport / 1952 / DOW-UAP-D265.pdf#ep20",
       "occurred_at": "1952-07-20",
       "location_text": "Climbing on course 338 degrees after takeoff from Washington National Airport",
@@ -14189,7 +14279,7 @@
       ]
     },
     {
-      "event_id": "evt-0811",
+      "event_id": "evt-0816",
       "label": "Washington National Airport, Washington D.C. / 1952 / DOW-UAP-D265.pdf#ep21",
       "occurred_at": "1952-07-20",
       "location_text": "Washington National Airport, Washington D.C.",
@@ -14207,7 +14297,7 @@
       ]
     },
     {
-      "event_id": "evt-0812",
+      "event_id": "evt-0817",
       "label": "Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep22",
       "occurred_at": "1952-07-21",
       "location_text": "Washington, D.C.",
@@ -14225,7 +14315,7 @@
       ]
     },
     {
-      "event_id": "evt-0813",
+      "event_id": "evt-0818",
       "label": "Baltimore, Maryland / 1952 / DOW-UAP-D265.pdf#ep23",
       "occurred_at": "1952-07-02",
       "location_text": "Baltimore, Maryland",
@@ -14243,7 +14333,7 @@
       ]
     },
     {
-      "event_id": "evt-0814",
+      "event_id": "evt-0819",
       "label": "vicinity Grafton, VA / 1952 / DOW-UAP-D265.pdf#ep24",
       "occurred_at": "1952-07-22",
       "location_text": "vicinity Grafton, VA",
@@ -14261,7 +14351,7 @@
       ]
     },
     {
-      "event_id": "evt-0815",
+      "event_id": "evt-0820",
       "label": "Washington National Airport and vicinity of Andrews Air Base / 1952 / DOW-UAP-D265.pdf#ep25",
       "occurred_at": "1952-07-20",
       "location_text": "Washington National Airport and vicinity of Andrews Air Base",
@@ -14279,7 +14369,7 @@
       ]
     },
     {
-      "event_id": "evt-0816",
+      "event_id": "evt-0821",
       "label": "Andrews AFB, Maryland / 1952 / DOW-UAP-D265.pdf#ep26",
       "occurred_at": "1952-07-20",
       "location_text": "Andrews AFB, Maryland",
@@ -14297,7 +14387,7 @@
       ]
     },
     {
-      "event_id": "evt-0817",
+      "event_id": "evt-0822",
       "label": "Herndon, Virginia / 1952 / DOW-UAP-D265.pdf#ep27",
       "occurred_at": "1952-07-20",
       "location_text": "Herndon, Virginia",
@@ -14315,7 +14405,7 @@
       ]
     },
     {
-      "event_id": "evt-0818",
+      "event_id": "evt-0823",
       "label": "Newcastle County Airport, Wilmington, Delaware / 1952 / DOW-UAP-D265.pdf#ep28",
       "occurred_at": "1952-07-24",
       "location_text": "Newcastle County Airport, Wilmington, Delaware",
@@ -14333,7 +14423,7 @@
       ]
     },
     {
-      "event_id": "evt-0819",
+      "event_id": "evt-0824",
       "label": "Michigan Park section, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep29",
       "occurred_at": "1952-07-24",
       "location_text": "Michigan Park section, Washington, D.C.",
@@ -14351,7 +14441,7 @@
       ]
     },
     {
-      "event_id": "evt-0820",
+      "event_id": "evt-0825",
       "label": "between Capitol and Washington Monument, Washington, D.C. / 1952 / DOW-UAP-D265.pdf#ep30",
       "occurred_at": "1952-07-24",
       "location_text": "between Capitol and Washington Monument, Washington, D.C.",
@@ -14369,7 +14459,7 @@
       ]
     },
     {
-      "event_id": "evt-0821",
+      "event_id": "evt-0826",
       "label": "Street near Langley Air Force Base, Hampton, Virginia / 1952 / DOW-UAP-D265.pdf#ep31",
       "occurred_at": "1952-07-25",
       "location_text": "Street near Langley Air Force Base, Hampton, Virginia",
@@ -14387,7 +14477,7 @@
       ]
     },
     {
-      "event_id": "evt-0822",
+      "event_id": "evt-0827",
       "label": "At home in Silver Spring, Md. / 1952 / DOW-UAP-D265.pdf#ep32",
       "occurred_at": "1952-07-17",
       "location_text": "At home in Silver Spring, Md.",
@@ -14405,7 +14495,7 @@
       ]
     },
     {
-      "event_id": "evt-0823",
+      "event_id": "evt-0828",
       "label": "West Branch Observation Post of the GOC, West Norfolk, Virginia, 36 degrees 51 minutes North Lat, 76 degrees 12 minutes West Lat / undated / DOW-UAP-D265.pdf#ep33",
       "occurred_at": null,
       "location_text": "West Branch Observation Post of the GOC, West Norfolk, Virginia, 36 degrees 51 minutes North Lat, 76 degrees 12 minutes West Lat",
@@ -14423,7 +14513,7 @@
       ]
     },
     {
-      "event_id": "evt-0824",
+      "event_id": "evt-0829",
       "label": "vicinity of Annapolis, Maryland / 1952 / DOW-UAP-D265.pdf#ep34",
       "occurred_at": "1952-07-26",
       "location_text": "vicinity of Annapolis, Maryland",
@@ -14441,7 +14531,7 @@
       ]
     },
     {
-      "event_id": "evt-0825",
+      "event_id": "evt-0830",
       "label": "vicinity of Washington D.C., Andrews AFB, Rhodes River near Chevy Chase, Maryland / 1952 / DOW-UAP-D265.pdf#ep35",
       "occurred_at": "1952-07-26",
       "location_text": "vicinity of Washington D.C., Andrews AFB, Rhodes River near Chevy Chase, Maryland",
@@ -14459,7 +14549,7 @@
       ]
     },
     {
-      "event_id": "evt-0826",
+      "event_id": "evt-0831",
       "label": "approximately two hundred (200) miles south off coast of New York City / 1952 / DOW-UAP-D265.pdf#ep36",
       "occurred_at": "1952-07-26",
       "location_text": "approximately two hundred (200) miles south off coast of New York City",
@@ -14477,7 +14567,7 @@
       ]
     },
     {
-      "event_id": "evt-0827",
+      "event_id": "evt-0832",
       "label": "Washington National Airport, Washington D.C., Alexandria, Virginia, vicinity of Andrews AFB / 1952 / DOW-UAP-D265.pdf#ep37",
       "occurred_at": "1952-07-26",
       "location_text": "Washington National Airport, Washington D.C., Alexandria, Virginia, vicinity of Andrews AFB",
@@ -14495,7 +14585,7 @@
       ]
     },
     {
-      "event_id": "evt-0828",
+      "event_id": "evt-0833",
       "label": "South of Washington D.C. / 1952 / DOW-UAP-D265.pdf#ep38",
       "occurred_at": "1952-07-26",
       "location_text": "South of Washington D.C.",
@@ -14513,7 +14603,7 @@
       ]
     },
     {
-      "event_id": "evt-0829",
+      "event_id": "evt-0834",
       "label": "Andrews AFB, Washington National Airport, Beltsville, Maryland, Herndon, Virginia / 1952 / DOW-UAP-D265.pdf#ep39",
       "occurred_at": "1952-07-26",
       "location_text": "Andrews AFB, Washington National Airport, Beltsville, Maryland, Herndon, Virginia",
@@ -14531,7 +14621,7 @@
       ]
     },
     {
-      "event_id": "evt-0830",
+      "event_id": "evt-0835",
       "label": "National Airport, Washington D.C., 50-mile radius / 1952 / DOW-UAP-D265.pdf#ep40",
       "occurred_at": "1952-07-20",
       "location_text": "National Airport, Washington D.C., 50-mile radius",
@@ -14549,7 +14639,7 @@
       ]
     },
     {
-      "event_id": "evt-0831",
+      "event_id": "evt-0836",
       "label": "between Herndon, Va., and Andrews Air Force Base, Washington D.C. area / 1952 / DOW-UAP-D265.pdf#ep41",
       "occurred_at": "1952-07-22",
       "location_text": "between Herndon, Va., and Andrews Air Force Base, Washington D.C. area",
@@ -14567,7 +14657,7 @@
       ]
     },
     {
-      "event_id": "evt-0832",
+      "event_id": "evt-0837",
       "label": "near Godman Field, Fort Knox / 1948 / DOW-UAP-D277.pdf#ep1",
       "occurred_at": "1948-01-07",
       "location_text": "near Godman Field, Fort Knox",
@@ -14585,7 +14675,7 @@
       ]
     },
     {
-      "event_id": "evt-0833",
+      "event_id": "evt-0838",
       "label": "vicinity of the Nation's Capital; between Washington and Martinsburg, W. Va. / undated / DOW-UAP-D277.pdf#ep2",
       "occurred_at": null,
       "location_text": "vicinity of the Nation's Capital; between Washington and Martinsburg, W. Va.",
@@ -14603,7 +14693,7 @@
       ]
     },
     {
-      "event_id": "evt-0834",
+      "event_id": "evt-0839",
       "label": "Herndon, Virginia / undated / DOW-UAP-D277.pdf#ep3",
       "occurred_at": null,
       "location_text": "Herndon, Virginia",
@@ -14621,7 +14711,7 @@
       ]
     },
     {
-      "event_id": "evt-0835",
+      "event_id": "evt-0840",
       "label": "Wonsan, Korea / undated / DOW-UAP-D277.pdf#ep4",
       "occurred_at": null,
       "location_text": "Wonsan, Korea",
@@ -14639,7 +14729,7 @@
       ]
     },
     {
-      "event_id": "evt-0836",
+      "event_id": "evt-0841",
       "label": "Sunchon, Korea / undated / DOW-UAP-D277.pdf#ep5",
       "occurred_at": null,
       "location_text": "Sunchon, Korea",
@@ -14657,7 +14747,7 @@
       ]
     },
     {
-      "event_id": "evt-0837",
+      "event_id": "evt-0842",
       "label": "6218 N. 16th Street, Phoenix, Arizona / undated / DOW-UAP-D277.pdf#ep6",
       "occurred_at": null,
       "location_text": "6218 N. 16th Street, Phoenix, Arizona",
@@ -14675,7 +14765,7 @@
       ]
     },
     {
-      "event_id": "evt-0838",
+      "event_id": "evt-0843",
       "label": "15 miles north of Goodland, Kansas (39\u00b038'N/101\u00b040'W) / 1952 / DOW-UAP-D277.pdf#ep7",
       "occurred_at": "1952-04-29",
       "location_text": "15 miles north of Goodland, Kansas (39\u00b038'N/101\u00b040'W)",
@@ -14693,7 +14783,7 @@
       ]
     },
     {
-      "event_id": "evt-0839",
+      "event_id": "evt-0844",
       "label": "off the coast of Mayaguez, Puerto Rico; observation point at latitude 18\u00b011'30\", longitude 67\u00b013\"30\" / 1952 / DOW-UAP-D277.pdf#ep8",
       "occurred_at": "1952-05-14",
       "location_text": "off the coast of Mayaguez, Puerto Rico; observation point at latitude 18\u00b011'30\", longitude 67\u00b013\"30\"",
@@ -14711,7 +14801,7 @@
       ]
     },
     {
-      "event_id": "evt-0840",
+      "event_id": "evt-0845",
       "label": "159 South Charlotte, Lombard, Illinois / 1952 / DOW-UAP-D277.pdf#ep9",
       "occurred_at": "1952-05-21",
       "location_text": "159 South Charlotte, Lombard, Illinois",
@@ -14729,7 +14819,7 @@
       ]
     },
     {
-      "event_id": "evt-0841",
+      "event_id": "evt-0846",
       "label": "Randolph Air Force Base, Texas (coordinates 29\u00b0 32' North - 98\u00b0 17' West) / 1952 / DOW-UAP-D277.pdf#ep10",
       "occurred_at": "1952-05-25",
       "location_text": "Randolph Air Force Base, Texas (coordinates 29\u00b0 32' North - 98\u00b0 17' West)",
@@ -14747,7 +14837,7 @@
       ]
     },
     {
-      "event_id": "evt-0842",
+      "event_id": "evt-0847",
       "label": "Randolph Air Force Base, Texas / 1952 / DOW-UAP-D277.pdf#ep11",
       "occurred_at": "1952-05-25",
       "location_text": "Randolph Air Force Base, Texas",
@@ -14765,7 +14855,7 @@
       ]
     },
     {
-      "event_id": "evt-0843",
+      "event_id": "evt-0848",
       "label": "near White Sands / undated / DOW-UAP-D277.pdf#ep12",
       "occurred_at": null,
       "location_text": "near White Sands",
@@ -14783,7 +14873,7 @@
       ]
     },
     {
-      "event_id": "evt-0844",
+      "event_id": "evt-0849",
       "label": "seattle / undated / DOW-UAP-D277.pdf#ep13",
       "occurred_at": null,
       "location_text": "Seattle, western Washington",
@@ -14801,7 +14891,7 @@
       ]
     },
     {
-      "event_id": "evt-0845",
+      "event_id": "evt-0850",
       "label": "Taipei / undated / DOW-UAP-D277.pdf#ep14",
       "occurred_at": null,
       "location_text": "Taipei",
@@ -14819,7 +14909,7 @@
       ]
     },
     {
-      "event_id": "evt-0846",
+      "event_id": "evt-0851",
       "label": "Roswell, New Mexico / 1952 / DOW-UAP-D277.pdf#ep15",
       "occurred_at": "1952-05-12",
       "location_text": "Roswell, New Mexico",
@@ -14837,7 +14927,7 @@
       ]
     },
     {
-      "event_id": "evt-0847",
+      "event_id": "evt-0852",
       "label": "Zuni, New Mexico / 1952 / DOW-UAP-D277.pdf#ep16",
       "occurred_at": "1952-05-24",
       "location_text": "Zuni, New Mexico",
@@ -14855,7 +14945,7 @@
       ]
     },
     {
-      "event_id": "evt-0848",
+      "event_id": "evt-0853",
       "label": "Bryan Air Force Base, Texas / 1952 / DOW-UAP-D277.pdf#ep17",
       "occurred_at": "1952-04-02",
       "location_text": "Bryan Air Force Base, Texas",
@@ -14873,7 +14963,7 @@
       ]
     },
     {
-      "event_id": "evt-0849",
+      "event_id": "evt-0854",
       "label": "Fairchild Air Force Base, Washington / 1952 / DOW-UAP-D277.pdf#ep18",
       "occurred_at": "1952-04-24",
       "location_text": "Fairchild Air Force Base, Washington",
@@ -14891,7 +14981,7 @@
       ]
     },
     {
-      "event_id": "evt-0850",
+      "event_id": "evt-0855",
       "label": "George Air Force Base, Victorville, California / 1952 / DOW-UAP-D277.pdf#ep19",
       "occurred_at": "1952-05-20",
       "location_text": "George Air Force Base, Victorville, California",
@@ -14909,7 +14999,7 @@
       ]
     },
     {
-      "event_id": "evt-0851",
+      "event_id": "evt-0856",
       "label": "Stockton Naval Air Station, Stockton, California / 1952 / DOW-UAP-D277.pdf#ep20",
       "occurred_at": "1952-05-25",
       "location_text": "Stockton Naval Air Station, Stockton, California",
@@ -14927,7 +15017,7 @@
       ]
     },
     {
-      "event_id": "evt-0852",
+      "event_id": "evt-0857",
       "label": "North of George AFB, Victorville, California / 1952 / DOW-UAP-D277.pdf#ep21",
       "occurred_at": "1952-05-13",
       "location_text": "North of George AFB, Victorville, California",
@@ -14945,7 +15035,7 @@
       ]
     },
     {
-      "event_id": "evt-0853",
+      "event_id": "evt-0858",
       "label": "Great Blue Hill, Milton, Mass. / undated / DOW-UAP-D277.pdf#ep22",
       "occurred_at": null,
       "location_text": "Great Blue Hill, Milton, Mass.",
@@ -14963,7 +15053,7 @@
       ]
     },
     {
-      "event_id": "evt-0854",
+      "event_id": "evt-0859",
       "label": "Paphos, Southwest Cyprus / 1952 / DOW-UAP-D277.pdf#ep23",
       "occurred_at": "1952-05-10",
       "location_text": "Paphos, Southwest Cyprus",
@@ -14981,7 +15071,7 @@
       ]
     },
     {
-      "event_id": "evt-0855",
+      "event_id": "evt-0860",
       "label": "Lackland Air Force Base, barracks building 2162, approximately 2 air miles SW of Kelly AF Base / 1952 / DOW-UAP-D277.pdf#ep24",
       "occurred_at": "1952-04-09",
       "location_text": "Lackland Air Force Base, barracks building 2162, approximately 2 air miles SW of Kelly AF Base",
@@ -14999,7 +15089,7 @@
       ]
     },
     {
-      "event_id": "evt-0856",
+      "event_id": "evt-0861",
       "label": "Oaklawn Drive-In Theatre on Dallas Highway No. 81, Waco, Texas; geographic coordinates 31\u00b036' North, 97\u00b06'30\" West / 1952 / DOW-UAP-D277.pdf#ep25",
       "occurred_at": "1952-04-24",
       "location_text": "Oaklawn Drive-In Theatre on Dallas Highway No. 81, Waco, Texas; geographic coordinates 31\u00b036' North, 97\u00b06'30\" West",
@@ -15017,7 +15107,7 @@
       ]
     },
     {
-      "event_id": "evt-0857",
+      "event_id": "evt-0862",
       "label": "Tierra Amarilla, New Mexico / 1952 / DOW-UAP-D277.pdf#ep26",
       "occurred_at": "1952-05-25",
       "location_text": "Tierra Amarilla, New Mexico",
@@ -15035,7 +15125,7 @@
       ]
     },
     {
-      "event_id": "evt-0858",
+      "event_id": "evt-0863",
       "label": "Furman University campus, Greenville, South Carolina / 1952 / DOW-UAP-D277.pdf#ep27",
       "occurred_at": "1952-05-13",
       "location_text": "Furman University campus, Greenville, South Carolina",
@@ -15053,7 +15143,7 @@
       ]
     },
     {
-      "event_id": "evt-0859",
+      "event_id": "evt-0864",
       "label": "richland / 1952 / DOW-UAP-D277.pdf#ep28",
       "occurred_at": "1952-05-01",
       "location_text": "Moses Lake, Washington area; ABC plant, Richland, Washington",
@@ -15071,7 +15161,7 @@
       ]
     },
     {
-      "event_id": "evt-0860",
+      "event_id": "evt-0865",
       "label": "Phoenix, Arizona / 1952 / DOW-UAP-D277.pdf#ep29",
       "occurred_at": "1952-05-05",
       "location_text": "Phoenix, Arizona",
@@ -15089,7 +15179,7 @@
       ]
     },
     {
-      "event_id": "evt-0861",
+      "event_id": "evt-0866",
       "label": "Approximately 8 miles south of Sault Ste Marie, Michigan / 1952 / DOW-UAP-D277.pdf#ep30",
       "occurred_at": "1952-04-17",
       "location_text": "Approximately 8 miles south of Sault Ste Marie, Michigan",
@@ -15107,7 +15197,7 @@
       ]
     },
     {
-      "event_id": "evt-0862",
+      "event_id": "evt-0867",
       "label": "Kent County Airport, Grand Rapids, Michigan; Grid coordinates 85\u00b044'W 42\u00b045'N / 1952 / DOW-UAP-D277.pdf#ep31",
       "occurred_at": "1952-04-27",
       "location_text": "Kent County Airport, Grand Rapids, Michigan; Grid coordinates 85\u00b044'W 42\u00b045'N",
@@ -15125,7 +15215,7 @@
       ]
     },
     {
-      "event_id": "evt-0863",
+      "event_id": "evt-0868",
       "label": "1354h ACAW Squadron, FAFE, New Mexico / undated / DOW-UAP-D277.pdf#ep32",
       "occurred_at": null,
       "location_text": "1354h ACAW Squadron, FAFE, New Mexico",
@@ -15143,7 +15233,7 @@
       ]
     },
     {
-      "event_id": "evt-0864",
+      "event_id": "evt-0869",
       "label": "Western sky, near Building T-420, Kirtland Air Force Base / 1952 / DOW-UAP-D277.pdf#ep33",
       "occurred_at": "1952-05-23",
       "location_text": "Western sky, near Building T-420, Kirtland Air Force Base",
@@ -15161,9 +15251,9 @@
       ]
     },
     {
-      "event_id": "evt-0865",
-      "label": "West of Kirtland Air Force Base / 1957 / DOW-UAP-D277.pdf#ep34",
-      "occurred_at": null,
+      "event_id": "evt-0870",
+      "label": "West of Kirtland Air Force Base / 1952 / DOW-UAP-D277.pdf#ep34",
+      "occurred_at": "1952-05-22",
       "location_text": "West of Kirtland Air Force Base",
       "member_case_ids": [
         "UNDATED-USAF-FBFEF4"
@@ -15179,7 +15269,7 @@
       ]
     },
     {
-      "event_id": "evt-0866",
+      "event_id": "evt-0871",
       "label": "260 degrees from Kirtland AFB, approximately 15-20 miles west / 1952 / DOW-UAP-D277.pdf#ep35",
       "occurred_at": "1952-05-23",
       "location_text": "260 degrees from Kirtland AFB, approximately 15-20 miles west",
@@ -15197,7 +15287,7 @@
       ]
     },
     {
-      "event_id": "evt-0867",
+      "event_id": "evt-0872",
       "label": "Between Friendship Airfield and Baltimore, Maryland; 10 miles south of Baltimore / 1952 / DOW-UAP-D277.pdf#ep36",
       "occurred_at": "1952-02-12",
       "location_text": "Between Friendship Airfield and Baltimore, Maryland; 10 miles south of Baltimore",
@@ -15215,7 +15305,7 @@
       ]
     },
     {
-      "event_id": "evt-0868",
+      "event_id": "evt-0873",
       "label": "Vicinity of Madison, Wisconsin / 1952 / DOW-UAP-D277.pdf#ep37",
       "occurred_at": "1952-04-16",
       "location_text": "Vicinity of Madison, Wisconsin",
@@ -15233,7 +15323,7 @@
       ]
     },
     {
-      "event_id": "evt-0869",
+      "event_id": "evt-0874",
       "label": "Sandy Hook, New Jersey / 1951 / DOW-UAP-D277.pdf#ep38",
       "occurred_at": "1951-09-10",
       "location_text": "Sandy Hook, New Jersey",
@@ -15251,7 +15341,7 @@
       ]
     },
     {
-      "event_id": "evt-0870",
+      "event_id": "evt-0875",
       "label": "Between Holmen and Galesville, Wisconsin / 1952 / DOW-UAP-D277.pdf#ep39",
       "occurred_at": "1952-04-21",
       "location_text": "Between Holmen and Galesville, Wisconsin",
@@ -15269,7 +15359,7 @@
       ]
     },
     {
-      "event_id": "evt-0871",
+      "event_id": "evt-0876",
       "label": "Dallas, Texas / 1952 / DOW-UAP-D277.pdf#ep40",
       "occurred_at": "1952-04-24",
       "location_text": "Dallas, Texas",
@@ -15287,7 +15377,7 @@
       ]
     },
     {
-      "event_id": "evt-0872",
+      "event_id": "evt-0877",
       "label": "Between Stockton and Sacramento, California, near Mt. Diablo / 1952 / DOW-UAP-D277.pdf#ep41",
       "occurred_at": "1952-02-20",
       "location_text": "Between Stockton and Sacramento, California, near Mt. Diablo",
@@ -15305,7 +15395,7 @@
       ]
     },
     {
-      "event_id": "evt-0873",
+      "event_id": "evt-0878",
       "label": "Keflavik, Iceland / 1952 / DOW-UAP-D277.pdf#ep42",
       "occurred_at": "1952-03-26",
       "location_text": "Keflavik, Iceland",
@@ -15323,7 +15413,7 @@
       ]
     },
     {
-      "event_id": "evt-0874",
+      "event_id": "evt-0879",
       "label": "Walnut, Miss., Highway 72, en route from Ripley, Miss. to Millingten, Tenn. / 1952 / DOW-UAP-D277.pdf#ep43",
       "occurred_at": "1952-04-07",
       "location_text": "Walnut, Miss., Highway 72, en route from Ripley, Miss. to Millingten, Tenn.",
@@ -15341,7 +15431,7 @@
       ]
     },
     {
-      "event_id": "evt-0875",
+      "event_id": "evt-0880",
       "label": "Northwest of Walla Walla, Washington / 1952 / DOW-UAP-D277.pdf#ep44",
       "occurred_at": "1952-04-21",
       "location_text": "Northwest of Walla Walla, Washington",
@@ -15359,7 +15449,7 @@
       ]
     },
     {
-      "event_id": "evt-0876",
+      "event_id": "evt-0881",
       "label": "Over the Gulf of Mexico, south of approximately 30\u00b023'N/86\u00b057'W, near Biloxi, Mississippi / 1952 / DOW-UAP-D277.pdf#ep45",
       "occurred_at": "1952-04-13",
       "location_text": "Over the Gulf of Mexico, south of approximately 30\u00b023'N/86\u00b057'W, near Biloxi, Mississippi",
@@ -15377,7 +15467,7 @@
       ]
     },
     {
-      "event_id": "evt-0877",
+      "event_id": "evt-0882",
       "label": "Miller-Draughan AFB, Temple, Texas; coordinates 31\u00b009'N/97\u00b024'W / 1952 / DOW-UAP-D277.pdf#ep46",
       "occurred_at": "1952-04-06",
       "location_text": "Miller-Draughan AFB, Temple, Texas; coordinates 31\u00b009'N/97\u00b024'W",
@@ -15395,7 +15485,7 @@
       ]
     },
     {
-      "event_id": "evt-0878",
+      "event_id": "evt-0883",
       "label": "Corner of Foster and Harlem Avenues, Chicago, Illinois; Route 83; Route 66 and Route 835 intersection / 1952 / DOW-UAP-D277.pdf#ep47",
       "occurred_at": "1952-06-23",
       "location_text": "Corner of Foster and Harlem Avenues, Chicago, Illinois; Route 83; Route 66 and Route 835 intersection",
@@ -15413,7 +15503,7 @@
       ]
     },
     {
-      "event_id": "evt-0879",
+      "event_id": "evt-0884",
       "label": "25 miles east of Albuquerque, New Mexico / 1952 / DOW-UAP-D277.pdf#ep48",
       "occurred_at": "1952-06-07",
       "location_text": "25 miles east of Albuquerque, New Mexico",
@@ -15431,7 +15521,7 @@
       ]
     },
     {
-      "event_id": "evt-0880",
+      "event_id": "evt-0885",
       "label": "Jersey Shore, Pennsylvania area; vicinity of Waterville, Pennsylvania / 1952 / DOW-UAP-D277.pdf#ep49",
       "occurred_at": "1952-06-19",
       "location_text": "Jersey Shore, Pennsylvania area; vicinity of Waterville, Pennsylvania",
@@ -15449,7 +15539,7 @@
       ]
     },
     {
-      "event_id": "evt-0881",
+      "event_id": "evt-0886",
       "label": "Lynchburg, Virginia; Virginia Episcopal School (37\u00b0 25' N \u2014 79\u00b0 10\" W); Reusen to Madison Height / 1952 / DOW-UAP-D277.pdf#ep50",
       "occurred_at": "1952-06-19",
       "location_text": "Lynchburg, Virginia; Virginia Episcopal School (37\u00b0 25' N \u2014 79\u00b0 10\" W); Reusen to Madison Height",
@@ -15467,7 +15557,7 @@
       ]
     },
     {
-      "event_id": "evt-0882",
+      "event_id": "evt-0887",
       "label": "Gordonsville, Virginia; Blackstone, Virginia (37\u00b0 05' N - 78\u00b0 00' W); Unionville, Virginia / 1952 / DOW-UAP-D277.pdf#ep51",
       "occurred_at": "1952-06-15",
       "location_text": "Gordonsville, Virginia; Blackstone, Virginia (37\u00b0 05' N - 78\u00b0 00' W); Unionville, Virginia",
@@ -15485,7 +15575,7 @@
       ]
     },
     {
-      "event_id": "evt-0883",
+      "event_id": "evt-0888",
       "label": "Radar station (location unspecified in provided text) / 1952 / DOW-UAP-D277.pdf#ep52",
       "occurred_at": null,
       "location_text": "Radar station (location unspecified in provided text)",
@@ -15503,7 +15593,7 @@
       ]
     },
     {
-      "event_id": "evt-0884",
+      "event_id": "evt-0889",
       "label": "Three miles east northeast of Mitchel Air Force Base, New York / 1952 / DOW-UAP-D277.pdf#ep53",
       "occurred_at": "1952-06-26",
       "location_text": "Three miles east northeast of Mitchel Air Force Base, New York",
@@ -15521,7 +15611,7 @@
       ]
     },
     {
-      "event_id": "evt-0885",
+      "event_id": "evt-0890",
       "label": "East Meadow, New York / 1952 / DOW-UAP-D277.pdf#ep54",
       "occurred_at": "1952-06-26",
       "location_text": "East Meadow, New York",
@@ -15539,7 +15629,7 @@
       ]
     },
     {
-      "event_id": "evt-0886",
+      "event_id": "evt-0891",
       "label": "Pottstown, Pennsylvania / 1952 / DOW-UAP-D277.pdf#ep55",
       "occurred_at": "1952-06-26",
       "location_text": "Pottstown, Pennsylvania",
@@ -15557,7 +15647,7 @@
       ]
     },
     {
-      "event_id": "evt-0887",
+      "event_id": "evt-0892",
       "label": "Section 19, Township of Columbus, Wisconsin / 1952 / DOW-UAP-D277.pdf#ep56",
       "occurred_at": "1952-06-18",
       "location_text": "Section 19, Township of Columbus, Wisconsin",
@@ -15575,7 +15665,7 @@
       ]
     },
     {
-      "event_id": "evt-0888",
+      "event_id": "evt-0893",
       "label": "San Antonio, Texas area, 29\u00b029'N - 98\u00b027'E / 1952 / DOW-UAP-D277.pdf#ep57",
       "occurred_at": "1952-05-29",
       "location_text": "San Antonio, Texas area, 29\u00b029'N - 98\u00b027'E",
@@ -15593,7 +15683,7 @@
       ]
     },
     {
-      "event_id": "evt-0889",
+      "event_id": "evt-0894",
       "label": "Deephaven, Minnesota, approximately 12 miles west of Minneapolis / 1952 / DOW-UAP-D277.pdf#ep58",
       "occurred_at": "1952-05-11",
       "location_text": "Deephaven, Minnesota, approximately 12 miles west of Minneapolis",
@@ -15611,7 +15701,7 @@
       ]
     },
     {
-      "event_id": "evt-0890",
+      "event_id": "evt-0895",
       "label": "Northeast Albuquerque, New Mexico / 1952 / DOW-UAP-D277.pdf#ep59",
       "occurred_at": "1952-05-28",
       "location_text": "Northeast Albuquerque, New Mexico",
@@ -15629,7 +15719,7 @@
       ]
     },
     {
-      "event_id": "evt-0891",
+      "event_id": "evt-0896",
       "label": "unspecified / undated / DOW-UAP-D277.pdf#ep60",
       "occurred_at": null,
       "location_text": null,
@@ -15647,7 +15737,7 @@
       ]
     },
     {
-      "event_id": "evt-0892",
+      "event_id": "evt-0897",
       "label": "mountains northeast of the city / undated / DOW-UAP-D277.pdf#ep61",
       "occurred_at": null,
       "location_text": "mountains northeast of the city",
@@ -15665,12 +15755,12 @@
       ]
     },
     {
-      "event_id": "evt-0893",
-      "label": "Chicago area / 1962 / DOW-UAP-D277.pdf#ep62",
-      "occurred_at": "1962-06-03",
+      "event_id": "evt-0898",
+      "label": "Chicago area / 1952 / DOW-UAP-D277.pdf#ep62",
+      "occurred_at": "1952-06-03",
       "location_text": "Chicago area",
       "member_case_ids": [
-        "1962-USAF-160168"
+        "1952-USAF-160168"
       ],
       "source_roles": [
         {
@@ -15683,7 +15773,7 @@
       ]
     },
     {
-      "event_id": "evt-0894",
+      "event_id": "evt-0899",
       "label": "near Cisco, Texas / 1952 / DOW-UAP-D277.pdf#ep63",
       "occurred_at": "1952-06-27",
       "location_text": "near Cisco, Texas",
@@ -15701,7 +15791,7 @@
       ]
     },
     {
-      "event_id": "evt-0895",
+      "event_id": "evt-0900",
       "label": "Standiford Field, Louisville, Kentucky / 1952 / DOW-UAP-D277.pdf#ep64",
       "occurred_at": "1952-06-15",
       "location_text": "Standiford Field, Louisville, Kentucky",
@@ -15719,7 +15809,7 @@
       ]
     },
     {
-      "event_id": "evt-0896",
+      "event_id": "evt-0901",
       "label": "Albuquerque, New Mexico, 521 South Cedar Street / 1952 / DOW-UAP-D277.pdf#ep65",
       "occurred_at": "1952-06-05",
       "location_text": "Albuquerque, New Mexico, 521 South Cedar Street",
@@ -15737,7 +15827,7 @@
       ]
     },
     {
-      "event_id": "evt-0897",
+      "event_id": "evt-0902",
       "label": "Port Clinton, Ohio, 2 miles 330 degrees off lakeshore / 1951 / DOW-UAP-D277.pdf#ep66",
       "occurred_at": "1951-08-05",
       "location_text": "Port Clinton, Ohio, 2 miles 330 degrees off lakeshore",
@@ -15755,7 +15845,7 @@
       ]
     },
     {
-      "event_id": "evt-0898",
+      "event_id": "evt-0903",
       "label": "195 Rocha Miranda St., Tijuca, Rio de Janeiro / 1951 / DOW-UAP-D277.pdf#ep67",
       "occurred_at": "1951-01-26",
       "location_text": "195 Rocha Miranda St., Tijuca, Rio de Janeiro",
@@ -15773,7 +15863,7 @@
       ]
     },
     {
-      "event_id": "evt-0899",
+      "event_id": "evt-0904",
       "label": "Buenos Aires / 1951 / DOW-UAP-D277.pdf#ep68",
       "occurred_at": "1951-02-08",
       "location_text": "Buenos Aires",
@@ -15791,7 +15881,7 @@
       ]
     },
     {
-      "event_id": "evt-0900",
+      "event_id": "evt-0905",
       "label": "Fort Ontiak / 1950 / DOW-UAP-D277.pdf#ep69",
       "occurred_at": "1950-07-07",
       "location_text": "Fort Ontiak",
@@ -15809,7 +15899,7 @@
       ]
     },
     {
-      "event_id": "evt-0901",
+      "event_id": "evt-0906",
       "label": "few miles east of Osceola, Arkansas / 1950 / DOW-UAP-D277.pdf#ep70",
       "occurred_at": "1950-07-11",
       "location_text": "few miles east of Osceola, Arkansas",
@@ -15827,7 +15917,7 @@
       ]
     },
     {
-      "event_id": "evt-0902",
+      "event_id": "evt-0907",
       "label": "Nashville, Tennessee / undated / DOW-UAP-D277.pdf#ep71",
       "occurred_at": null,
       "location_text": "Nashville, Tennessee",
@@ -15845,7 +15935,7 @@
       ]
     },
     {
-      "event_id": "evt-0903",
+      "event_id": "evt-0908",
       "label": "Godman Field, Fort Knox, Kentucky / undated / DOW-UAP-D277.pdf#ep72",
       "occurred_at": null,
       "location_text": "Godman Field, Fort Knox, Kentucky",
@@ -15863,7 +15953,7 @@
       ]
     },
     {
-      "event_id": "evt-0904",
+      "event_id": "evt-0909",
       "label": "road leading from Canyon Ferry to York, Montana, approximately 1/4 mile N.W. of Canyon Ferry / 1947 / DOW-UAP-D277.pdf#ep73",
       "occurred_at": "1947-07-29",
       "location_text": "road leading from Canyon Ferry to York, Montana, approximately 1/4 mile N.W. of Canyon Ferry",
@@ -15881,7 +15971,7 @@
       ]
     },
     {
-      "event_id": "evt-0905",
+      "event_id": "evt-0910",
       "label": "Logan, Utah / 1947 / DOW-UAP-D277.pdf#ep74",
       "occurred_at": "1947-09-08",
       "location_text": "Logan, Utah",
@@ -15899,7 +15989,7 @@
       ]
     },
     {
-      "event_id": "evt-0906",
+      "event_id": "evt-0911",
       "label": "Philadelphia, Pennsylvania / 1947 / DOW-UAP-D277.pdf#ep75",
       "occurred_at": "1947-08-06",
       "location_text": "Philadelphia, Pennsylvania",
@@ -15917,7 +16007,7 @@
       ]
     },
     {
-      "event_id": "evt-0907",
+      "event_id": "evt-0912",
       "label": "Fort Richardson, Alaska / undated / DOW-UAP-D277.pdf#ep76",
       "occurred_at": null,
       "location_text": "Fort Richardson, Alaska",
@@ -15935,7 +16025,7 @@
       ]
     },
     {
-      "event_id": "evt-0908",
+      "event_id": "evt-0913",
       "label": "Twin Falls, Idaho / 1947 / DOW-UAP-D277.pdf#ep77",
       "occurred_at": "1947-08-19",
       "location_text": "Twin Falls, Idaho",
@@ -15953,7 +16043,7 @@
       ]
     },
     {
-      "event_id": "evt-0909",
+      "event_id": "evt-0914",
       "label": "two or three miles south of Rehoboth Beach, Delaware / 1946 / DOW-UAP-D277.pdf#ep78",
       "occurred_at": null,
       "location_text": "two or three miles south of Rehoboth Beach, Delaware",
@@ -15971,7 +16061,7 @@
       ]
     },
     {
-      "event_id": "evt-0910",
+      "event_id": "evt-0915",
       "label": "over Rehoboth Beach, Delaware / 1946 / DOW-UAP-D277.pdf#ep79",
       "occurred_at": null,
       "location_text": "over Rehoboth Beach, Delaware",
@@ -15989,7 +16079,7 @@
       ]
     },
     {
-      "event_id": "evt-0911",
+      "event_id": "evt-0916",
       "label": "OSWEGO, OREGON / 1947 / DOW-UAP-D277.pdf#ep80",
       "occurred_at": "1947-09-03",
       "location_text": "OSWEGO, OREGON",
@@ -16007,7 +16097,7 @@
       ]
     },
     {
-      "event_id": "evt-0912",
+      "event_id": "evt-0917",
       "label": "Hamilton Field, California, near hanger building 59 of the 415th AAF BU / 1947 / DOW-UAP-D277.pdf#ep81",
       "occurred_at": "1947-07-29",
       "location_text": "Hamilton Field, California, near hanger building 59 of the 415th AAF BU",
@@ -16025,7 +16115,7 @@
       ]
     },
     {
-      "event_id": "evt-0913",
+      "event_id": "evt-0918",
       "label": "approximately thirty miles northwest of Lake Meade, Nevada / 1947 / DOW-UAP-D277.pdf#ep82",
       "occurred_at": "1947-07-28",
       "location_text": "approximately thirty miles northwest of Lake Meade, Nevada",
@@ -16043,7 +16133,7 @@
       ]
     },
     {
-      "event_id": "evt-0914",
+      "event_id": "evt-0919",
       "label": "Salmon dam, 40 miles southwest of Twin Falls, Idaho / 1947 / DOW-UAP-D277.pdf#ep83",
       "occurred_at": "1947-08-13",
       "location_text": "Salmon dam, 40 miles southwest of Twin Falls, Idaho",
@@ -16061,7 +16151,7 @@
       ]
     },
     {
-      "event_id": "evt-0915",
+      "event_id": "evt-0920",
       "label": "Nine miles northwest of Twin Falls, Idaho, Salmon River / 1947 / DOW-UAP-D277.pdf#ep84",
       "occurred_at": "1947-08-13",
       "location_text": "Nine miles northwest of Twin Falls, Idaho, Salmon River",
@@ -16079,7 +16169,7 @@
       ]
     },
     {
-      "event_id": "evt-0916",
+      "event_id": "evt-0921",
       "label": "Approximately forty miles southwest of Twin Falls, Idaho, Salmon River / 1947 / DOW-UAP-D277.pdf#ep85",
       "occurred_at": "1947-08-13",
       "location_text": "Approximately forty miles southwest of Twin Falls, Idaho, Salmon River",
@@ -16097,7 +16187,7 @@
       ]
     },
     {
-      "event_id": "evt-0917",
+      "event_id": "evt-0922",
       "label": "Redmond, Washington, near post office / 1947 / DOW-UAP-D277.pdf#ep86",
       "occurred_at": "1947-08-13",
       "location_text": "Redmond, Washington, near post office",
@@ -16115,7 +16205,7 @@
       ]
     },
     {
-      "event_id": "evt-0918",
+      "event_id": "evt-0923",
       "label": "Agate Beach, near Ocean Lake, Oregon / 1947 / DOW-UAP-D277.pdf#ep87",
       "occurred_at": "1947-08-07",
       "location_text": "Agate Beach, near Ocean Lake, Oregon",
@@ -16133,7 +16223,7 @@
       ]
     },
     {
-      "event_id": "evt-0919",
+      "event_id": "evt-0924",
       "label": "416 N.W. 29th Street, Oklahoma City, Oklahoma / 1947 / DOW-UAP-D277.pdf#ep88",
       "occurred_at": null,
       "location_text": "416 N.W. 29th Street, Oklahoma City, Oklahoma",
@@ -16151,7 +16241,7 @@
       ]
     },
     {
-      "event_id": "evt-0920",
+      "event_id": "evt-0925",
       "label": "Cascade Mountain Range, Washington State / 1947 / DOW-UAP-D277.pdf#ep89",
       "occurred_at": "1947-07-25",
       "location_text": "Cascade Mountain Range, Washington State",
@@ -16169,7 +16259,7 @@
       ]
     },
     {
-      "event_id": "evt-0921",
+      "event_id": "evt-0926",
       "label": "Oklahoma City vicinity / undated / DOW-UAP-D277.pdf#ep90",
       "occurred_at": null,
       "location_text": "Oklahoma City vicinity",
@@ -16187,7 +16277,7 @@
       ]
     },
     {
-      "event_id": "evt-0922",
+      "event_id": "evt-0927",
       "label": "WEST RINDGE , N. H. / 1947 / DOW-UAP-D277.pdf#ep91",
       "occurred_at": "1947-07-07",
       "location_text": "WEST RINDGE , N. H.",
@@ -16205,7 +16295,7 @@
       ]
     },
     {
-      "event_id": "evt-0923",
+      "event_id": "evt-0928",
       "label": "SEATTIE / 1947 / DOW-UAP-D277.pdf#ep92",
       "occurred_at": "1947-07-16",
       "location_text": "SEATTIE",
@@ -16223,7 +16313,7 @@
       ]
     },
     {
-      "event_id": "evt-0924",
+      "event_id": "evt-0929",
       "label": "vicinity of Emmet, Idaho, to Pendleton, Oregon / 1947 / DOW-UAP-D277.pdf#ep93",
       "occurred_at": "1947-07-04",
       "location_text": "vicinity of Emmet, Idaho, to Pendleton, Oregon",
@@ -16241,7 +16331,7 @@
       ]
     },
     {
-      "event_id": "evt-0925",
+      "event_id": "evt-0930",
       "label": "Koshkonong, Wisconsin to Elkhorn, Wisconsin; East Troy, Wisconsin to Muskego, Wisconsin / 1947 / DOW-UAP-D277.pdf#ep94",
       "occurred_at": "1947-07-07",
       "location_text": "Koshkonong, Wisconsin to Elkhorn, Wisconsin; East Troy, Wisconsin to Muskego, Wisconsin",
@@ -16259,7 +16349,7 @@
       ]
     },
     {
-      "event_id": "evt-0926",
+      "event_id": "evt-0931",
       "label": "2315 Himebaugh Avenue, Omaha, Nebraska / undated / DOW-UAP-D277.pdf#ep95",
       "occurred_at": null,
       "location_text": "2315 Himebaugh Avenue, Omaha, Nebraska",
@@ -16277,7 +16367,7 @@
       ]
     },
     {
-      "event_id": "evt-0927",
+      "event_id": "evt-0932",
       "label": "back roads in Germany, after the war / undated / DOW-UAP-D277.pdf#ep96",
       "occurred_at": null,
       "location_text": "back roads in Germany, after the war",
@@ -16295,7 +16385,7 @@
       ]
     },
     {
-      "event_id": "evt-0928",
+      "event_id": "evt-0933",
       "label": "HACKENSACK, NJ / 1947 / DOW-UAP-D277.pdf#ep97",
       "occurred_at": "1947-08-03",
       "location_text": "HACKENSACK, NJ",
@@ -16310,6 +16400,240 @@
       ],
       "notes": [
         "intra-source episode 97 of 97 from DOW-UAP-D277.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0934",
+      "label": "Manassas, Virginia / 1952 / DOW-UAP-D214.pdf#ep1",
+      "occurred_at": "1952-07-30",
+      "location_text": "Manassas, Virginia",
+      "member_case_ids": [
+        "1952-USAF-70A576"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0935",
+      "label": "Silver Spring, Md. / 1952 / DOW-UAP-D214.pdf#ep2",
+      "occurred_at": "1952-07-17",
+      "location_text": "Silver Spring, Md.",
+      "member_case_ids": [
+        "1952-USAF-2B91E1"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 2 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0936",
+      "label": "Washington, D. C. / 1952 / DOW-UAP-D214.pdf#ep3",
+      "occurred_at": "1952-08-08",
+      "location_text": "Washington, D. C.",
+      "member_case_ids": [
+        "1952-USAF-F227DB"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 3 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0937",
+      "label": "Pamlico River, N.C., intersection of a line between Washington, U.C., and South Creek, H.C. / 1952 / DOW-UAP-D214.pdf#ep4",
+      "occurred_at": "1952-07-25",
+      "location_text": "Pamlico River, N.C., intersection of a line between Washington, U.C., and South Creek, H.C.",
+      "member_case_ids": [
+        "1952-USA-106AE2"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 4 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0938",
+      "label": "Washington, D.C., 1527 Wisconsin Ave, N.W., over Great Falls of the Potame / 1952 / DOW-UAP-D214.pdf#ep5",
+      "occurred_at": "1952-08-02",
+      "location_text": "Washington, D.C., 1527 Wisconsin Ave, N.W., over Great Falls of the Potame",
+      "member_case_ids": [
+        "1952-DOW-B6E036"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 5 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0939",
+      "label": "Edison Court, Waukegan, Illinois / 1950 / DOW-UAP-D214.pdf#ep6",
+      "occurred_at": "1950-09-06",
+      "location_text": "Edison Court, Waukegan, Illinois",
+      "member_case_ids": [
+        "1950-USN-84BFBB"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 6 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0940",
+      "label": "near Latitude 18\u00b024'N, Longitude 68\u00b058'W, La Romana / 1952 / DOW-UAP-D214.pdf#ep7",
+      "occurred_at": "1952-03-06",
+      "location_text": "near Latitude 18\u00b024'N, Longitude 68\u00b058'W, La Romana",
+      "member_case_ids": [
+        "1952-DOW-C01716"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D214.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 7 of 7 from DOW-UAP-D214.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0941",
+      "label": "vicinity Langley AFB Va / 1952 / DOW-UAP-D233.pdf#ep1",
+      "occurred_at": "1952-07-14",
+      "location_text": "vicinity Langley AFB Va",
+      "member_case_ids": [
+        "1952-USAF-3E12A2"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D233.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D233.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0942",
+      "label": "McLean Gardens, Washington D.C. / 1952 / DOW-UAP-D237.pdf#ep1",
+      "occurred_at": "1952-07-23",
+      "location_text": "McLean Gardens, Washington D.C.",
+      "member_case_ids": [
+        "1952-USAF-563C6C"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D237.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D237.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0943",
+      "label": "Hampton, Virginia / 1952 / DOW-UAP-D251.pdf#ep1",
+      "occurred_at": "1952-08-01",
+      "location_text": "Hampton, Virginia",
+      "member_case_ids": [
+        "1952-USAF-BC6D3D"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D251.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D251.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0944",
+      "label": "Washington, D.C. / 1952 / DOW-UAP-D252.pdf#ep1",
+      "occurred_at": "1952-08-01",
+      "location_text": "Washington, D.C.",
+      "member_case_ids": [
+        "1952-DOW-14063F"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D252.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D252.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0945",
+      "label": "WASHINGTON D.C. / 1952 / DOW-UAP-D255.pdf#ep1",
+      "occurred_at": "1952-08-05",
+      "location_text": "WASHINGTON D.C.",
+      "member_case_ids": [
+        "1952-USN-0AE2E6"
+      ],
+      "source_roles": [
+        {
+          "filename": "DOW-UAP-D255.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from DOW-UAP-D255.pdf"
+      ]
+    },
+    {
+      "event_id": "evt-0946",
+      "label": "105 South Penn., Roswell / undated / NARA-UAP-D002.pdf#ep1",
+      "occurred_at": null,
+      "location_text": "105 South Penn., Roswell",
+      "member_case_ids": [
+        "UNDATED-NARA-8C2FD1"
+      ],
+      "source_roles": [
+        {
+          "filename": "NARA-UAP-D002.pdf",
+          "role": "primary_narrative"
+        }
+      ],
+      "notes": [
+        "intra-source episode 1 of 1 from NARA-UAP-D002.pdf"
       ]
     }
   ],
@@ -20397,7 +20721,7 @@
     },
     {
       "event_id": "evt-0599",
-      "case_id": "UNDATED-USAF-67FF08",
+      "case_id": "1957-USAF-67FF08",
       "source_filename": "DOW-UAP-D155.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D155.pdf#ep1"
@@ -20698,7 +21022,7 @@
     },
     {
       "event_id": "evt-0642",
-      "case_id": "UNDATED-USAF-6DA13D",
+      "case_id": "1953-USAF-6DA13D",
       "source_filename": "DOW-UAP-D178.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D178.pdf#ep1"
@@ -20719,1998 +21043,2124 @@
     },
     {
       "event_id": "evt-0645",
+      "case_id": "1953-USAF-839CE2",
+      "source_filename": "DOW-UAP-D160.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D160.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0646",
       "case_id": "1952-USAF-2B631F",
       "source_filename": "CIA-UAP-D029.pdf",
       "role": "observation",
       "episode_id": "CIA-UAP-D029.pdf#ep1"
     },
     {
-      "event_id": "evt-0646",
+      "event_id": "evt-0647",
       "case_id": "1957-USAF-2F290D",
       "source_filename": "DOW-UAP-D189.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D189.pdf#ep1"
     },
     {
-      "event_id": "evt-0647",
+      "event_id": "evt-0648",
       "case_id": "1957-USAF-F9A854",
       "source_filename": "DOW-UAP-D190.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D190.pdf#ep1"
     },
     {
-      "event_id": "evt-0648",
+      "event_id": "evt-0649",
       "case_id": "1957-USAF-FB7792",
       "source_filename": "DOW-UAP-D191.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D191.pdf#ep1"
     },
     {
-      "event_id": "evt-0649",
+      "event_id": "evt-0650",
       "case_id": "1957-USAF-2344CC",
       "source_filename": "DOW-UAP-D191.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D191.pdf#ep2"
     },
     {
-      "event_id": "evt-0650",
+      "event_id": "evt-0651",
       "case_id": "1957-USAF-9B47E6",
       "source_filename": "DOW-UAP-D191.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D191.pdf#ep3"
     },
     {
-      "event_id": "evt-0651",
+      "event_id": "evt-0652",
       "case_id": "1957-USAF-6CBAC8",
       "source_filename": "DOW-UAP-D191.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D191.pdf#ep4"
     },
     {
-      "event_id": "evt-0652",
+      "event_id": "evt-0653",
       "case_id": "1957-USAF-424530",
       "source_filename": "DOW-UAP-D191.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D191.pdf#ep5"
     },
     {
-      "event_id": "evt-0653",
+      "event_id": "evt-0654",
       "case_id": "1957-USAF-4E2F06",
       "source_filename": "DOW-UAP-D192.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D192.pdf#ep1"
     },
     {
-      "event_id": "evt-0654",
+      "event_id": "evt-0655",
       "case_id": "1957-USAF-A06F59",
       "source_filename": "DOW-UAP-D193.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D193.pdf#ep1"
     },
     {
-      "event_id": "evt-0655",
+      "event_id": "evt-0656",
       "case_id": "1957-USAF-8AB5F8",
       "source_filename": "DOW-UAP-D196.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D196.pdf#ep1"
     },
     {
-      "event_id": "evt-0656",
+      "event_id": "evt-0657",
       "case_id": "1957-USAF-B34286",
       "source_filename": "DOW-UAP-D197.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D197.pdf#ep1"
     },
     {
-      "event_id": "evt-0657",
+      "event_id": "evt-0658",
       "case_id": "1957-USAF-E28C38",
       "source_filename": "DOW-UAP-D199.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D199.pdf#ep1"
     },
     {
-      "event_id": "evt-0658",
+      "event_id": "evt-0659",
       "case_id": "1957-USAF-DA483E",
       "source_filename": "DOW-UAP-D200.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D200.pdf#ep1"
     },
     {
-      "event_id": "evt-0659",
+      "event_id": "evt-0660",
       "case_id": "UNDATED-USAF-D70CDC",
       "source_filename": "DOW-UAP-D200.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D200.pdf#ep2"
     },
     {
-      "event_id": "evt-0660",
+      "event_id": "evt-0661",
       "case_id": "UNDATED-USAF-FD7C9D",
       "source_filename": "DOW-UAP-D201.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D201.pdf#ep1"
     },
     {
-      "event_id": "evt-0661",
+      "event_id": "evt-0662",
       "case_id": "1957-USAF-CD24F6",
       "source_filename": "DOW-UAP-D201.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D201.pdf#ep2"
     },
     {
-      "event_id": "evt-0662",
+      "event_id": "evt-0663",
       "case_id": "1957-DOW-5B930B",
       "source_filename": "DOW-UAP-D201.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D201.pdf#ep3"
     },
     {
-      "event_id": "evt-0663",
+      "event_id": "evt-0664",
       "case_id": "UNDATED-USAF-E50D2B",
       "source_filename": "DOW-UAP-D202.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D202.pdf#ep1"
     },
     {
-      "event_id": "evt-0664",
+      "event_id": "evt-0665",
       "case_id": "1957-USAF-E9ED0F",
       "source_filename": "DOW-UAP-D204.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D204.pdf#ep1"
     },
     {
-      "event_id": "evt-0665",
+      "event_id": "evt-0666",
       "case_id": "1956-USAF-3949A8",
       "source_filename": "DOW-UAP-D205.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D205.pdf#ep1"
     },
     {
-      "event_id": "evt-0666",
+      "event_id": "evt-0667",
       "case_id": "1953-USN-348631",
       "source_filename": "DOW-UAP-D206.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D206.pdf#ep1"
     },
     {
-      "event_id": "evt-0667",
+      "event_id": "evt-0668",
       "case_id": "UNDATED-DOW-FE8562",
       "source_filename": "DOW-UAP-D206.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D206.pdf#ep2"
     },
     {
-      "event_id": "evt-0668",
+      "event_id": "evt-0669",
       "case_id": "1965-USAF-C63BAD",
       "source_filename": "DOW-UAP-D208.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D208.pdf#ep1"
     },
     {
-      "event_id": "evt-0669",
+      "event_id": "evt-0670",
       "case_id": "1955-DOW-C3F213",
       "source_filename": "DOW-UAP-D209.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D209.pdf#ep1"
     },
     {
-      "event_id": "evt-0670",
+      "event_id": "evt-0671",
       "case_id": "UNDATED-USN-9F4969",
       "source_filename": "DOW-UAP-D210.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D210.pdf#ep1"
     },
     {
-      "event_id": "evt-0671",
+      "event_id": "evt-0672",
       "case_id": "UNDATED-USAF-AF9A8B",
       "source_filename": "DOW-UAP-D210.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D210.pdf#ep2"
     },
     {
-      "event_id": "evt-0672",
+      "event_id": "evt-0673",
       "case_id": "UNDATED-USAF-69E332",
       "source_filename": "DOW-UAP-D210.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D210.pdf#ep3"
     },
     {
-      "event_id": "evt-0673",
-      "case_id": "UNDATED-DOW-50F177",
+      "event_id": "evt-0674",
+      "case_id": "1957-DOW-50F177",
       "source_filename": "DOW-UAP-D210.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D210.pdf#ep4"
     },
     {
-      "event_id": "evt-0674",
+      "event_id": "evt-0675",
       "case_id": "1956-USAF-B3A08D",
       "source_filename": "DOW-UAP-D211.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D211.pdf#ep1"
     },
     {
-      "event_id": "evt-0675",
+      "event_id": "evt-0676",
       "case_id": "UNDATED-USAF-163DCE",
       "source_filename": "DOW-UAP-D212.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D212.pdf#ep1"
     },
     {
-      "event_id": "evt-0676",
+      "event_id": "evt-0677",
       "case_id": "1965-DOW-B25405",
       "source_filename": "DOW-UAP-D212.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D212.pdf#ep2"
     },
     {
-      "event_id": "evt-0677",
+      "event_id": "evt-0678",
       "case_id": "UNDATED-DOW-FE1649",
       "source_filename": "DOW-UAP-D212.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D212.pdf#ep3"
     },
     {
-      "event_id": "evt-0678",
+      "event_id": "evt-0679",
       "case_id": "1956-DOW-A9D4F3",
       "source_filename": "DOW-UAP-D207.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D207.pdf#ep1"
     },
     {
-      "event_id": "evt-0679",
+      "event_id": "evt-0680",
+      "case_id": "UNDATED-DOW-07AB46",
+      "source_filename": "DOW-UAP-D165.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D165.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0681",
+      "case_id": "UNDATED-USAF-13739A",
+      "source_filename": "DOW-UAP-D203.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D203.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0682",
+      "case_id": "1949-USAF-257319",
+      "source_filename": "DOW-UAP-D213.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D213.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0683",
+      "case_id": "1949-USAF-CDD5A7",
+      "source_filename": "DOW-UAP-D213.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D213.pdf#ep2"
+    },
+    {
+      "event_id": "evt-0684",
       "case_id": "1952-USAF-979491",
       "source_filename": "DOW-UAP-D215.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D215.pdf#ep1"
     },
     {
-      "event_id": "evt-0680",
+      "event_id": "evt-0685",
       "case_id": "1952-USAF-9BCF65",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep1"
     },
     {
-      "event_id": "evt-0681",
+      "event_id": "evt-0686",
       "case_id": "1952-USAF-2AC929",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep2"
     },
     {
-      "event_id": "evt-0682",
+      "event_id": "evt-0687",
       "case_id": "1952-USAF-E8B9F9",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep3"
     },
     {
-      "event_id": "evt-0683",
+      "event_id": "evt-0688",
       "case_id": "1952-USAF-2BD608",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep4"
     },
     {
-      "event_id": "evt-0684",
+      "event_id": "evt-0689",
       "case_id": "1952-USAF-F451F3",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep5"
     },
     {
-      "event_id": "evt-0685",
+      "event_id": "evt-0690",
       "case_id": "1952-USAF-D0B350",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep6"
     },
     {
-      "event_id": "evt-0686",
+      "event_id": "evt-0691",
       "case_id": "1952-USAF-C0F37D",
       "source_filename": "DOW-UAP-D216.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D216.pdf#ep7"
     },
     {
-      "event_id": "evt-0687",
+      "event_id": "evt-0692",
       "case_id": "1952-USAF-563981",
       "source_filename": "DOW-UAP-D217.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D217.pdf#ep1"
     },
     {
-      "event_id": "evt-0688",
+      "event_id": "evt-0693",
       "case_id": "1952-USAF-0E89BC",
       "source_filename": "DOW-UAP-D219.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D219.pdf#ep1"
     },
     {
-      "event_id": "evt-0689",
+      "event_id": "evt-0694",
       "case_id": "1952-USAF-6AF2B1",
       "source_filename": "DOW-UAP-D221.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D221.pdf#ep1"
     },
     {
-      "event_id": "evt-0690",
+      "event_id": "evt-0695",
       "case_id": "1952-USAF-79AE6E",
       "source_filename": "DOW-UAP-D222.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D222.pdf#ep1"
     },
     {
-      "event_id": "evt-0691",
+      "event_id": "evt-0696",
       "case_id": "1952-USAF-D39043",
       "source_filename": "DOW-UAP-D222.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D222.pdf#ep2"
     },
     {
-      "event_id": "evt-0692",
+      "event_id": "evt-0697",
       "case_id": "1952-USAF-79FD7A",
       "source_filename": "DOW-UAP-D223.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D223.pdf#ep1"
     },
     {
-      "event_id": "evt-0693",
+      "event_id": "evt-0698",
       "case_id": "1952-USAF-41E9CB",
       "source_filename": "DOW-UAP-D224.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D224.pdf#ep1"
     },
     {
-      "event_id": "evt-0694",
+      "event_id": "evt-0699",
       "case_id": "1952-USAF-E53BA2",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep1"
     },
     {
-      "event_id": "evt-0695",
+      "event_id": "evt-0700",
       "case_id": "1952-DOW-C8D625",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep2"
     },
     {
-      "event_id": "evt-0695",
+      "event_id": "evt-0700",
       "case_id": "1952-USAF-B3BEA6",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep2"
     },
     {
-      "event_id": "evt-0696",
+      "event_id": "evt-0701",
       "case_id": "1952-USAF-DF24E4",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep3"
     },
     {
-      "event_id": "evt-0697",
+      "event_id": "evt-0702",
       "case_id": "1952-DOW-00840B",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep4"
     },
     {
-      "event_id": "evt-0698",
+      "event_id": "evt-0703",
       "case_id": "1952-DOW-35B091",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep5"
     },
     {
-      "event_id": "evt-0699",
+      "event_id": "evt-0704",
       "case_id": "1952-DOW-6110AC",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep6"
     },
     {
-      "event_id": "evt-0700",
+      "event_id": "evt-0705",
       "case_id": "1952-DOW-2812BD",
       "source_filename": "DOW-UAP-D225.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D225.pdf#ep7"
     },
     {
-      "event_id": "evt-0701",
+      "event_id": "evt-0706",
       "case_id": "1952-USAF-783086",
       "source_filename": "DOW-UAP-D226.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D226.pdf#ep1"
     },
     {
-      "event_id": "evt-0702",
+      "event_id": "evt-0707",
       "case_id": "1952-USAF-87F44C",
       "source_filename": "DOW-UAP-D227.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D227.pdf#ep1"
     },
     {
-      "event_id": "evt-0703",
+      "event_id": "evt-0708",
       "case_id": "1952-USAF-E2724C",
       "source_filename": "DOW-UAP-D228.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D228.pdf#ep1"
     },
     {
-      "event_id": "evt-0704",
+      "event_id": "evt-0709",
       "case_id": "1952-USAF-9955E1",
       "source_filename": "DOW-UAP-D229.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D229.pdf#ep1"
     },
     {
-      "event_id": "evt-0705",
+      "event_id": "evt-0710",
       "case_id": "1952-USN-DB8410",
       "source_filename": "DOW-UAP-D230.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D230.pdf#ep1"
     },
     {
-      "event_id": "evt-0706",
+      "event_id": "evt-0711",
       "case_id": "UNDATED-USAF-52A5CE",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep1"
     },
     {
-      "event_id": "evt-0707",
+      "event_id": "evt-0712",
       "case_id": "UNDATED-USAF-A0BEE0",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep2"
     },
     {
-      "event_id": "evt-0708",
+      "event_id": "evt-0713",
       "case_id": "UNDATED-USAF-4725DA",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep3"
     },
     {
-      "event_id": "evt-0709",
+      "event_id": "evt-0714",
       "case_id": "UNDATED-USAF-0BD219",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep4"
     },
     {
-      "event_id": "evt-0710",
+      "event_id": "evt-0715",
       "case_id": "UNDATED-USAF-F1B218",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep5"
     },
     {
-      "event_id": "evt-0711",
+      "event_id": "evt-0716",
       "case_id": "UNDATED-USAF-F9345C",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep6"
     },
     {
-      "event_id": "evt-0712",
+      "event_id": "evt-0717",
       "case_id": "UNDATED-USAF-341B28",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep7"
     },
     {
-      "event_id": "evt-0713",
+      "event_id": "evt-0718",
       "case_id": "UNDATED-USAF-C00A69",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep8"
     },
     {
-      "event_id": "evt-0714",
+      "event_id": "evt-0719",
       "case_id": "UNDATED-USAF-A35A11",
       "source_filename": "DOW-UAP-D232.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D232.pdf#ep9"
     },
     {
-      "event_id": "evt-0715",
+      "event_id": "evt-0720",
       "case_id": "1952-USAF-4180D6",
       "source_filename": "DOW-UAP-D234.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D234.pdf#ep1"
     },
     {
-      "event_id": "evt-0716",
+      "event_id": "evt-0721",
       "case_id": "1952-USAF-D3B5A7",
       "source_filename": "DOW-UAP-D240.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D240.pdf#ep1"
     },
     {
-      "event_id": "evt-0717",
+      "event_id": "evt-0722",
       "case_id": "1952-USAF-F89126",
       "source_filename": "DOW-UAP-D244.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D244.pdf#ep1"
     },
     {
-      "event_id": "evt-0718",
+      "event_id": "evt-0723",
       "case_id": "1952-USAF-AFCB13",
       "source_filename": "DOW-UAP-D248.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D248.pdf#ep1"
     },
     {
-      "event_id": "evt-0719",
+      "event_id": "evt-0724",
       "case_id": "1952-USAF-D04472",
       "source_filename": "DOW-UAP-D250.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D250.pdf#ep1"
     },
     {
-      "event_id": "evt-0720",
+      "event_id": "evt-0725",
       "case_id": "1952-USAF-FB8998",
       "source_filename": "DOW-UAP-D250.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D250.pdf#ep2"
     },
     {
-      "event_id": "evt-0721",
+      "event_id": "evt-0726",
       "case_id": "1952-USAF-FBB392",
       "source_filename": "DOW-UAP-D250.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D250.pdf#ep3"
     },
     {
-      "event_id": "evt-0722",
+      "event_id": "evt-0727",
       "case_id": "1952-USAF-4C4218",
       "source_filename": "DOW-UAP-D250.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D250.pdf#ep4"
     },
     {
-      "event_id": "evt-0723",
+      "event_id": "evt-0728",
       "case_id": "1952-USAF-105C24",
       "source_filename": "DOW-UAP-D250.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D250.pdf#ep5"
     },
     {
-      "event_id": "evt-0724",
+      "event_id": "evt-0729",
       "case_id": "UNDATED-DOW-4D2994",
       "source_filename": "DOW-UAP-D254.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D254.pdf#ep1"
     },
     {
-      "event_id": "evt-0725",
+      "event_id": "evt-0730",
       "case_id": "1952-USAF-CEF586",
       "source_filename": "DOW-UAP-D258.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D258.pdf#ep1"
     },
     {
-      "event_id": "evt-0726",
+      "event_id": "evt-0731",
       "case_id": "1952-USAF-F86232",
       "source_filename": "DOW-UAP-D259.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D259.pdf#ep1"
     },
     {
-      "event_id": "evt-0727",
+      "event_id": "evt-0732",
       "case_id": "1952-USAF-74274B",
       "source_filename": "DOW-UAP-D263.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D263.pdf#ep1"
     },
     {
-      "event_id": "evt-0728",
+      "event_id": "evt-0733",
       "case_id": "1952-USAF-89CE63",
       "source_filename": "DOW-UAP-D264.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D264.pdf#ep1"
     },
     {
-      "event_id": "evt-0729",
+      "event_id": "evt-0734",
       "case_id": "1952-USAF-0AD4C4",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep1"
     },
     {
-      "event_id": "evt-0730",
+      "event_id": "evt-0735",
       "case_id": "1952-USAF-2967F4",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep2"
     },
     {
-      "event_id": "evt-0731",
+      "event_id": "evt-0736",
       "case_id": "1952-USAF-FDD9F8",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep3"
     },
     {
-      "event_id": "evt-0732",
+      "event_id": "evt-0737",
       "case_id": "1952-USAF-43B44E",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep4"
     },
     {
-      "event_id": "evt-0733",
+      "event_id": "evt-0738",
       "case_id": "1952-USAF-F190C0",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep5"
     },
     {
-      "event_id": "evt-0734",
+      "event_id": "evt-0739",
       "case_id": "1952-USAF-53DE10",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep6"
     },
     {
-      "event_id": "evt-0735",
+      "event_id": "evt-0740",
       "case_id": "1952-USAF-8892D5",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep7"
     },
     {
-      "event_id": "evt-0736",
+      "event_id": "evt-0741",
       "case_id": "1952-USAF-78E477",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep8"
     },
     {
-      "event_id": "evt-0737",
+      "event_id": "evt-0742",
       "case_id": "1952-USAF-214003",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep9"
     },
     {
-      "event_id": "evt-0738",
+      "event_id": "evt-0743",
       "case_id": "1952-USAF-0EB9F9",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep10"
     },
     {
-      "event_id": "evt-0739",
+      "event_id": "evt-0744",
       "case_id": "1952-DOW-34F30C",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep11"
     },
     {
-      "event_id": "evt-0740",
+      "event_id": "evt-0745",
       "case_id": "1952-USAF-7143E8",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep12"
     },
     {
-      "event_id": "evt-0741",
+      "event_id": "evt-0746",
       "case_id": "1952-USAF-F92A42",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep13"
     },
     {
-      "event_id": "evt-0742",
+      "event_id": "evt-0747",
       "case_id": "1952-DOW-F8B395",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep14"
     },
     {
-      "event_id": "evt-0743",
+      "event_id": "evt-0748",
       "case_id": "1952-USAF-340DF6",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep15"
     },
     {
-      "event_id": "evt-0744",
+      "event_id": "evt-0749",
       "case_id": "UNDATED-DOW-037D79",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep16"
     },
     {
-      "event_id": "evt-0745",
+      "event_id": "evt-0750",
       "case_id": "1952-USAF-E5B26B",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep17"
     },
     {
-      "event_id": "evt-0746",
+      "event_id": "evt-0751",
       "case_id": "1952-USAF-3E5E2F",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep18"
     },
     {
-      "event_id": "evt-0747",
+      "event_id": "evt-0752",
       "case_id": "1952-USAF-05C763",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep19"
     },
     {
-      "event_id": "evt-0748",
+      "event_id": "evt-0753",
       "case_id": "1952-USAF-242ADD",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep20"
     },
     {
-      "event_id": "evt-0749",
+      "event_id": "evt-0754",
       "case_id": "1952-USAF-1A6494",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep21"
     },
     {
-      "event_id": "evt-0750",
+      "event_id": "evt-0755",
       "case_id": "1952-DOW-854B10",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep22"
     },
     {
-      "event_id": "evt-0751",
+      "event_id": "evt-0756",
       "case_id": "1952-USAF-C01AB6",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep23"
     },
     {
-      "event_id": "evt-0752",
+      "event_id": "evt-0757",
       "case_id": "1952-DOW-3DC6E2",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep24"
     },
     {
-      "event_id": "evt-0753",
+      "event_id": "evt-0758",
       "case_id": "1952-DOW-D7135A",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep25"
     },
     {
-      "event_id": "evt-0754",
+      "event_id": "evt-0759",
       "case_id": "1952-USAF-29AEE1",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep26"
     },
     {
-      "event_id": "evt-0755",
+      "event_id": "evt-0760",
       "case_id": "1952-DOW-26E5ED",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep27"
     },
     {
-      "event_id": "evt-0756",
+      "event_id": "evt-0761",
       "case_id": "1952-DOW-DD90DC",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep28"
     },
     {
-      "event_id": "evt-0757",
+      "event_id": "evt-0762",
       "case_id": "1952-DOW-BDEAC6",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep29"
     },
     {
-      "event_id": "evt-0758",
+      "event_id": "evt-0763",
       "case_id": "1952-DOW-2EF59E",
       "source_filename": "DOW-UAP-D266.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D266.pdf#ep30"
     },
     {
-      "event_id": "evt-0759",
+      "event_id": "evt-0764",
       "case_id": "UNDATED-USAF-35174B",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep1"
     },
     {
-      "event_id": "evt-0760",
+      "event_id": "evt-0765",
       "case_id": "1952-USAF-55B410",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep2"
     },
     {
-      "event_id": "evt-0761",
+      "event_id": "evt-0766",
       "case_id": "UNDATED-USAF-E3E0C6",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep3"
     },
     {
-      "event_id": "evt-0762",
+      "event_id": "evt-0767",
       "case_id": "UNDATED-USAF-3F9FF0",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep4"
     },
     {
-      "event_id": "evt-0763",
+      "event_id": "evt-0768",
       "case_id": "UNDATED-USAF-F532CD",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep5"
     },
     {
-      "event_id": "evt-0764",
+      "event_id": "evt-0769",
       "case_id": "UNDATED-USAF-D06B3D",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep6"
     },
     {
-      "event_id": "evt-0765",
+      "event_id": "evt-0770",
       "case_id": "UNDATED-DOW-1D747D",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep7"
     },
     {
-      "event_id": "evt-0766",
+      "event_id": "evt-0771",
       "case_id": "UNDATED-DOW-FD1A4E",
       "source_filename": "DOW-UAP-D267.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D267.pdf#ep8"
     },
     {
-      "event_id": "evt-0767",
+      "event_id": "evt-0772",
       "case_id": "2013-USN-CE468B",
       "source_filename": "DOW-UAP-D268.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D268.pdf#ep1"
     },
     {
-      "event_id": "evt-0768",
+      "event_id": "evt-0773",
       "case_id": "2013-USN-F49C77",
       "source_filename": "DOW-UAP-D269.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D269.pdf#ep1"
     },
     {
-      "event_id": "evt-0769",
+      "event_id": "evt-0774",
       "case_id": "2014-USN-267180",
       "source_filename": "DOW-UAP-D270.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D270.pdf#ep1"
     },
     {
-      "event_id": "evt-0770",
+      "event_id": "evt-0775",
       "case_id": "2013-USN-4DBFCB",
       "source_filename": "DOW-UAP-D271.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D271.pdf#ep1"
     },
     {
-      "event_id": "evt-0771",
+      "event_id": "evt-0776",
       "case_id": "2014-USN-5E1591",
       "source_filename": "DOW-UAP-D272.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D272.pdf#ep1"
     },
     {
-      "event_id": "evt-0772",
+      "event_id": "evt-0777",
       "case_id": "2014-USN-D5EFE4",
       "source_filename": "DOW-UAP-D273.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D273.pdf#ep1"
     },
     {
-      "event_id": "evt-0773",
+      "event_id": "evt-0778",
       "case_id": "2019-USN-727596",
       "source_filename": "DOW-UAP-D274.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D274.pdf#ep1"
     },
     {
-      "event_id": "evt-0774",
+      "event_id": "evt-0779",
       "case_id": "UNDATED-AARO-A53DD0",
       "source_filename": "DOW-UAP-D276.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D276.pdf#ep1"
     },
     {
-      "event_id": "evt-0775",
+      "event_id": "evt-0780",
       "case_id": "2015-USAF-100AF1",
       "source_filename": "FAA-UAP-D001.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D001.pdf#ep1"
     },
     {
-      "event_id": "evt-0776",
+      "event_id": "evt-0781",
       "case_id": "2015-USAF-38D9C4",
       "source_filename": "FAA-UAP-D001.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D001.pdf#ep2"
     },
     {
-      "event_id": "evt-0777",
+      "event_id": "evt-0782",
       "case_id": "2016-USN-3058FC",
       "source_filename": "FAA-UAP-D002.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D002.pdf#ep1"
     },
     {
-      "event_id": "evt-0778",
+      "event_id": "evt-0783",
       "case_id": "2016-USN-54A6A4",
       "source_filename": "FAA-UAP-D002.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D002.pdf#ep2"
     },
     {
-      "event_id": "evt-0779",
+      "event_id": "evt-0784",
       "case_id": "2016-FAA-603A8B",
       "source_filename": "FAA-UAP-D003.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D003.pdf#ep1"
     },
     {
-      "event_id": "evt-0780",
+      "event_id": "evt-0785",
       "case_id": "2016-FAA-08394A",
       "source_filename": "FAA-UAP-D003.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D003.pdf#ep2"
     },
     {
-      "event_id": "evt-0781",
+      "event_id": "evt-0786",
       "case_id": "2016-FAA-B64B03",
       "source_filename": "FAA-UAP-D004.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D004.pdf#ep1"
     },
     {
-      "event_id": "evt-0782",
+      "event_id": "evt-0787",
       "case_id": "2020-FAA-AC9636",
       "source_filename": "FAA-UAP-D005.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D005.pdf#ep1"
     },
     {
-      "event_id": "evt-0783",
+      "event_id": "evt-0788",
       "case_id": "2022-OTHER-1D7310",
       "source_filename": "FAA-UAP-D006.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D006.pdf#ep1"
     },
     {
-      "event_id": "evt-0784",
+      "event_id": "evt-0789",
       "case_id": "2023-OTHER-26CBCE",
       "source_filename": "FAA-UAP-D007.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D007.pdf#ep1"
     },
     {
-      "event_id": "evt-0785",
+      "event_id": "evt-0790",
       "case_id": "2023-FAA-B43F28",
       "source_filename": "FAA-UAP-D008.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D008.pdf#ep1"
     },
     {
-      "event_id": "evt-0786",
+      "event_id": "evt-0791",
       "case_id": "2023-USN-8F104F",
       "source_filename": "FAA-UAP-D009.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D009.pdf#ep1"
     },
     {
-      "event_id": "evt-0787",
+      "event_id": "evt-0792",
       "case_id": "2023-MILITARY-7B59F1",
       "source_filename": "FAA-UAP-D010.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D010.pdf#ep1"
     },
     {
-      "event_id": "evt-0788",
+      "event_id": "evt-0793",
       "case_id": "2024-FAA-5EA61D",
       "source_filename": "FAA-UAP-D011.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D011.pdf#ep1"
     },
     {
-      "event_id": "evt-0789",
+      "event_id": "evt-0794",
       "case_id": "2024-FAA-111066",
       "source_filename": "FAA-UAP-D012.pdf",
       "role": "observation",
       "episode_id": "FAA-UAP-D012.pdf#ep1"
     },
     {
-      "event_id": "evt-0790",
+      "event_id": "evt-0795",
       "case_id": "1952-USAF-2EF128",
       "source_filename": "DOW-UAP-D261.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D261.pdf#ep1"
     },
     {
-      "event_id": "evt-0791",
+      "event_id": "evt-0796",
       "case_id": "1952-USAF-F94117",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep1"
     },
     {
-      "event_id": "evt-0792",
+      "event_id": "evt-0797",
       "case_id": "1952-USN-B94E1B",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep2"
     },
     {
-      "event_id": "evt-0793",
+      "event_id": "evt-0798",
       "case_id": "1952-USAF-66FF8A",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep3"
     },
     {
-      "event_id": "evt-0794",
+      "event_id": "evt-0799",
       "case_id": "UNDATED-DOW-F3A318",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep4"
     },
     {
-      "event_id": "evt-0795",
+      "event_id": "evt-0800",
       "case_id": "1952-DOW-D2C22B",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep5"
     },
     {
-      "event_id": "evt-0796",
+      "event_id": "evt-0801",
       "case_id": "1952-USAF-D8D10A",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep6"
     },
     {
-      "event_id": "evt-0797",
+      "event_id": "evt-0802",
       "case_id": "1952-USAF-EAB2D3",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep7"
     },
     {
-      "event_id": "evt-0798",
+      "event_id": "evt-0803",
       "case_id": "1952-USAF-280F66",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep8"
     },
     {
-      "event_id": "evt-0799",
+      "event_id": "evt-0804",
       "case_id": "1952-USAF-6C1C55",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep9"
     },
     {
-      "event_id": "evt-0800",
+      "event_id": "evt-0805",
       "case_id": "1952-USAF-9CCAB5",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep10"
     },
     {
-      "event_id": "evt-0801",
+      "event_id": "evt-0806",
       "case_id": "1952-OTHER-F129F3",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep11"
     },
     {
-      "event_id": "evt-0802",
+      "event_id": "evt-0807",
       "case_id": "1952-OTHER-2F1495",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep12"
     },
     {
-      "event_id": "evt-0803",
+      "event_id": "evt-0808",
       "case_id": "1952-USAF-906D79",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep13"
     },
     {
-      "event_id": "evt-0804",
+      "event_id": "evt-0809",
       "case_id": "1952-USAF-18495E",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep14"
     },
     {
-      "event_id": "evt-0805",
+      "event_id": "evt-0810",
       "case_id": "1952-USAF-803546",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep15"
     },
     {
-      "event_id": "evt-0806",
+      "event_id": "evt-0811",
       "case_id": "1952-USAF-92D564",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep16"
     },
     {
-      "event_id": "evt-0807",
+      "event_id": "evt-0812",
       "case_id": "1952-USAF-02CFA8",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep17"
     },
     {
-      "event_id": "evt-0808",
+      "event_id": "evt-0813",
       "case_id": "1952-USAF-DE1B95",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep18"
     },
     {
-      "event_id": "evt-0809",
+      "event_id": "evt-0814",
       "case_id": "1952-USAF-0C8B37",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep19"
     },
     {
-      "event_id": "evt-0810",
+      "event_id": "evt-0815",
       "case_id": "1952-USAF-3A16AB",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep20"
     },
     {
-      "event_id": "evt-0811",
+      "event_id": "evt-0816",
       "case_id": "1952-USAF-203FAB",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep21"
     },
     {
-      "event_id": "evt-0812",
+      "event_id": "evt-0817",
       "case_id": "1952-DOW-D9604A",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep22"
     },
     {
-      "event_id": "evt-0813",
+      "event_id": "evt-0818",
       "case_id": "1952-DOW-FCCF23",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep23"
     },
     {
-      "event_id": "evt-0814",
+      "event_id": "evt-0819",
       "case_id": "1952-USAF-E0C5EE",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep24"
     },
     {
-      "event_id": "evt-0815",
+      "event_id": "evt-0820",
       "case_id": "1952-USAF-590230",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep25"
     },
     {
-      "event_id": "evt-0816",
+      "event_id": "evt-0821",
       "case_id": "1952-USAF-82C565",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep26"
     },
     {
-      "event_id": "evt-0817",
+      "event_id": "evt-0822",
       "case_id": "1952-DOW-D3334F",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep27"
     },
     {
-      "event_id": "evt-0818",
+      "event_id": "evt-0823",
       "case_id": "1952-USAF-C2F279",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep28"
     },
     {
-      "event_id": "evt-0819",
+      "event_id": "evt-0824",
       "case_id": "1952-DOW-329036",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep29"
     },
     {
-      "event_id": "evt-0820",
+      "event_id": "evt-0825",
       "case_id": "1952-DOW-159BEA",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep30"
     },
     {
-      "event_id": "evt-0821",
+      "event_id": "evt-0826",
       "case_id": "1952-USAF-ED596A",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep31"
     },
     {
-      "event_id": "evt-0822",
+      "event_id": "evt-0827",
       "case_id": "1952-DOW-03B371",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep32"
     },
     {
-      "event_id": "evt-0823",
+      "event_id": "evt-0828",
       "case_id": "UNDATED-DOW-D5BF13",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep33"
     },
     {
-      "event_id": "evt-0824",
+      "event_id": "evt-0829",
       "case_id": "1952-USAF-3354B7",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep34"
     },
     {
-      "event_id": "evt-0825",
+      "event_id": "evt-0830",
       "case_id": "1952-USAF-C81D64",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep35"
     },
     {
-      "event_id": "evt-0826",
+      "event_id": "evt-0831",
       "case_id": "1952-USAF-C73A80",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep36"
     },
     {
-      "event_id": "evt-0827",
+      "event_id": "evt-0832",
       "case_id": "1952-USAF-8F7FFD",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep37"
     },
     {
-      "event_id": "evt-0828",
+      "event_id": "evt-0833",
       "case_id": "1952-OTHER-700762",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep38"
     },
     {
-      "event_id": "evt-0829",
+      "event_id": "evt-0834",
       "case_id": "1952-USAF-9F5B91",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep39"
     },
     {
-      "event_id": "evt-0830",
+      "event_id": "evt-0835",
       "case_id": "1952-USAF-AF3B70",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep40"
     },
     {
-      "event_id": "evt-0831",
+      "event_id": "evt-0836",
       "case_id": "1952-USAF-25F74A",
       "source_filename": "DOW-UAP-D265.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D265.pdf#ep41"
     },
     {
-      "event_id": "evt-0832",
+      "event_id": "evt-0837",
       "case_id": "1948-USAF-527491",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep1"
     },
     {
-      "event_id": "evt-0833",
+      "event_id": "evt-0838",
       "case_id": "UNDATED-USAF-C27AAC",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep2"
     },
     {
-      "event_id": "evt-0834",
+      "event_id": "evt-0839",
       "case_id": "UNDATED-DOW-66D706",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep3"
     },
     {
-      "event_id": "evt-0835",
+      "event_id": "evt-0840",
       "case_id": "UNDATED-USAF-E3E25A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep4"
     },
     {
-      "event_id": "evt-0836",
+      "event_id": "evt-0841",
       "case_id": "UNDATED-USAF-587B9D",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep5"
     },
     {
-      "event_id": "evt-0837",
+      "event_id": "evt-0842",
       "case_id": "UNDATED-USAF-C226D1",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep6"
     },
     {
-      "event_id": "evt-0838",
+      "event_id": "evt-0843",
       "case_id": "1952-USAF-E50074",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep7"
     },
     {
-      "event_id": "evt-0839",
+      "event_id": "evt-0844",
       "case_id": "1952-USAF-87D753",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep8"
     },
     {
-      "event_id": "evt-0840",
+      "event_id": "evt-0845",
       "case_id": "1952-USAF-275F56",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep9"
     },
     {
-      "event_id": "evt-0841",
+      "event_id": "evt-0846",
       "case_id": "1952-USAF-CD72AC",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep10"
     },
     {
-      "event_id": "evt-0842",
+      "event_id": "evt-0847",
       "case_id": "1952-USAF-0B6783",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep11"
     },
     {
-      "event_id": "evt-0843",
+      "event_id": "evt-0848",
       "case_id": "UNDATED-USN-0D35A3",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep12"
     },
     {
-      "event_id": "evt-0844",
+      "event_id": "evt-0849",
       "case_id": "UNDATED-DOW-F17390",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep13"
     },
     {
-      "event_id": "evt-0845",
+      "event_id": "evt-0850",
       "case_id": "UNDATED-DOW-21AB5B",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep14"
     },
     {
-      "event_id": "evt-0846",
+      "event_id": "evt-0851",
       "case_id": "1952-USAF-8BB7BB",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep15"
     },
     {
-      "event_id": "evt-0847",
+      "event_id": "evt-0852",
       "case_id": "1952-DOW-C151BA",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep16"
     },
     {
-      "event_id": "evt-0848",
+      "event_id": "evt-0853",
       "case_id": "1952-USAF-D4D06F",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep17"
     },
     {
-      "event_id": "evt-0849",
+      "event_id": "evt-0854",
       "case_id": "1952-USAF-A878CB",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep18"
     },
     {
-      "event_id": "evt-0850",
+      "event_id": "evt-0855",
       "case_id": "1952-USAF-A28EA0",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep19"
     },
     {
-      "event_id": "evt-0851",
+      "event_id": "evt-0856",
       "case_id": "1952-USN-66FF6F",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep20"
     },
     {
-      "event_id": "evt-0852",
+      "event_id": "evt-0857",
       "case_id": "1952-USAF-3B6548",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep21"
     },
     {
-      "event_id": "evt-0853",
+      "event_id": "evt-0858",
       "case_id": "UNDATED-USAF-372202",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep22"
     },
     {
-      "event_id": "evt-0854",
+      "event_id": "evt-0859",
       "case_id": "1952-USAF-E9DBE7",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep23"
     },
     {
-      "event_id": "evt-0855",
+      "event_id": "evt-0860",
       "case_id": "1952-USAF-CFED3F",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep24"
     },
     {
-      "event_id": "evt-0856",
+      "event_id": "evt-0861",
       "case_id": "1952-USAF-0DF271",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep25"
     },
     {
-      "event_id": "evt-0857",
+      "event_id": "evt-0862",
       "case_id": "1952-USAF-B8BE5B",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep26"
     },
     {
-      "event_id": "evt-0858",
+      "event_id": "evt-0863",
       "case_id": "1952-USAF-3722B4",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep27"
     },
     {
-      "event_id": "evt-0859",
+      "event_id": "evt-0864",
       "case_id": "1952-USAF-1C0D00",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep28"
     },
     {
-      "event_id": "evt-0860",
+      "event_id": "evt-0865",
       "case_id": "1952-USAF-7A55FB",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep29"
     },
     {
-      "event_id": "evt-0861",
+      "event_id": "evt-0866",
       "case_id": "1952-USAF-85B3CE",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep30"
     },
     {
-      "event_id": "evt-0862",
+      "event_id": "evt-0867",
       "case_id": "1952-USAF-F26FB7",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep31"
     },
     {
-      "event_id": "evt-0863",
+      "event_id": "evt-0868",
       "case_id": "UNDATED-USAF-C56E0E",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep32"
     },
     {
-      "event_id": "evt-0864",
+      "event_id": "evt-0869",
       "case_id": "1952-USAF-98FAF8",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep33"
     },
     {
-      "event_id": "evt-0865",
+      "event_id": "evt-0870",
       "case_id": "UNDATED-USAF-FBFEF4",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep34"
     },
     {
-      "event_id": "evt-0866",
+      "event_id": "evt-0871",
       "case_id": "1952-USAF-DA878C",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep35"
     },
     {
-      "event_id": "evt-0867",
+      "event_id": "evt-0872",
       "case_id": "1952-USAF-A07690",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep36"
     },
     {
-      "event_id": "evt-0868",
+      "event_id": "evt-0873",
       "case_id": "1952-USAF-BD154A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep37"
     },
     {
-      "event_id": "evt-0869",
+      "event_id": "evt-0874",
       "case_id": "1951-USAF-DA13BB",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep38"
     },
     {
-      "event_id": "evt-0870",
+      "event_id": "evt-0875",
       "case_id": "1952-DOW-F1263E",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep39"
     },
     {
-      "event_id": "evt-0871",
+      "event_id": "evt-0876",
       "case_id": "1952-DOW-43D7CD",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep40"
     },
     {
-      "event_id": "evt-0872",
+      "event_id": "evt-0877",
       "case_id": "1952-USAF-69775A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep41"
     },
     {
-      "event_id": "evt-0873",
+      "event_id": "evt-0878",
       "case_id": "1952-USAF-798721",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep42"
     },
     {
-      "event_id": "evt-0874",
+      "event_id": "evt-0879",
       "case_id": "1952-DOW-8FC8B7",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep43"
     },
     {
-      "event_id": "evt-0875",
+      "event_id": "evt-0880",
       "case_id": "1952-USAF-BEC043",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep44"
     },
     {
-      "event_id": "evt-0876",
+      "event_id": "evt-0881",
       "case_id": "1952-USAF-C69099",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep45"
     },
     {
-      "event_id": "evt-0877",
+      "event_id": "evt-0882",
       "case_id": "1952-DOW-110DEF",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep46"
     },
     {
-      "event_id": "evt-0878",
+      "event_id": "evt-0883",
       "case_id": "1952-USAF-55B58E",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep47"
     },
     {
-      "event_id": "evt-0879",
+      "event_id": "evt-0884",
       "case_id": "1952-USAF-58577B",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep48"
     },
     {
-      "event_id": "evt-0880",
+      "event_id": "evt-0885",
       "case_id": "1952-DOW-E5C157",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep49"
     },
     {
-      "event_id": "evt-0881",
+      "event_id": "evt-0886",
       "case_id": "1952-USAF-A79E15",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep50"
     },
     {
-      "event_id": "evt-0882",
+      "event_id": "evt-0887",
       "case_id": "1952-USAF-8415A1",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep51"
     },
     {
-      "event_id": "evt-0883",
+      "event_id": "evt-0888",
       "case_id": "UNDATED-USAF-B37084",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep52"
     },
     {
-      "event_id": "evt-0884",
+      "event_id": "evt-0889",
       "case_id": "1952-USAF-B7C836",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep53"
     },
     {
-      "event_id": "evt-0885",
+      "event_id": "evt-0890",
       "case_id": "1952-DOW-7A8BD9",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep54"
     },
     {
-      "event_id": "evt-0886",
+      "event_id": "evt-0891",
       "case_id": "1952-USAF-73EACD",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep55"
     },
     {
-      "event_id": "evt-0887",
+      "event_id": "evt-0892",
       "case_id": "1952-USAF-8D682B",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep56"
     },
     {
-      "event_id": "evt-0888",
+      "event_id": "evt-0893",
       "case_id": "1952-USAF-538D00",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep57"
     },
     {
-      "event_id": "evt-0889",
+      "event_id": "evt-0894",
       "case_id": "1952-DOW-7C43E5",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep58"
     },
     {
-      "event_id": "evt-0890",
+      "event_id": "evt-0895",
       "case_id": "1952-USAF-DA8BE3",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep59"
     },
     {
-      "event_id": "evt-0891",
+      "event_id": "evt-0896",
       "case_id": "UNDATED-USAF-950965",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep60"
     },
     {
-      "event_id": "evt-0892",
+      "event_id": "evt-0897",
       "case_id": "UNDATED-USAF-A10D81",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep61"
     },
     {
-      "event_id": "evt-0893",
-      "case_id": "1962-USAF-160168",
+      "event_id": "evt-0898",
+      "case_id": "1952-USAF-160168",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep62"
     },
     {
-      "event_id": "evt-0894",
+      "event_id": "evt-0899",
       "case_id": "1952-USAF-62CFE0",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep63"
     },
     {
-      "event_id": "evt-0895",
+      "event_id": "evt-0900",
       "case_id": "1952-USAF-95DAC6",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep64"
     },
     {
-      "event_id": "evt-0896",
+      "event_id": "evt-0901",
       "case_id": "1952-USAF-ABC726",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep65"
     },
     {
-      "event_id": "evt-0897",
+      "event_id": "evt-0902",
       "case_id": "1951-USAF-0ED8BF",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep66"
     },
     {
-      "event_id": "evt-0898",
+      "event_id": "evt-0903",
       "case_id": "1951-DOW-D2705B",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep67"
     },
     {
-      "event_id": "evt-0899",
+      "event_id": "evt-0904",
       "case_id": "1951-DOW-6D9794",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep68"
     },
     {
-      "event_id": "evt-0900",
+      "event_id": "evt-0905",
       "case_id": "1950-DOW-E09A1A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep69"
     },
     {
-      "event_id": "evt-0901",
+      "event_id": "evt-0906",
       "case_id": "1950-DOW-050367",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep70"
     },
     {
-      "event_id": "evt-0902",
+      "event_id": "evt-0907",
       "case_id": "UNDATED-DOW-AE8DB3",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep71"
     },
     {
-      "event_id": "evt-0903",
+      "event_id": "evt-0908",
       "case_id": "UNDATED-USAF-8CC35A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep72"
     },
     {
-      "event_id": "evt-0904",
+      "event_id": "evt-0909",
       "case_id": "1947-DOW-41D243",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep73"
     },
     {
-      "event_id": "evt-0905",
+      "event_id": "evt-0910",
       "case_id": "1947-FBI-C1D58C",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep74"
     },
     {
-      "event_id": "evt-0906",
+      "event_id": "evt-0911",
       "case_id": "1947-FBI-3CC541",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep75"
     },
     {
-      "event_id": "evt-0907",
+      "event_id": "evt-0912",
       "case_id": "UNDATED-USA-126183",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep76"
     },
     {
-      "event_id": "evt-0908",
+      "event_id": "evt-0913",
       "case_id": "1947-FBI-69E1E9",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep77"
     },
     {
-      "event_id": "evt-0909",
+      "event_id": "evt-0914",
       "case_id": "UNDATED-OTHER-05DDA4",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep78"
     },
     {
-      "event_id": "evt-0910",
+      "event_id": "evt-0915",
       "case_id": "UNDATED-OTHER-09E505",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep79"
     },
     {
-      "event_id": "evt-0911",
+      "event_id": "evt-0916",
       "case_id": "1947-DOW-AB99B8",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep80"
     },
     {
-      "event_id": "evt-0912",
+      "event_id": "evt-0917",
       "case_id": "1947-USAF-194AF8",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep81"
     },
     {
-      "event_id": "evt-0913",
+      "event_id": "evt-0918",
       "case_id": "1947-USAF-06AA46",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep82"
     },
     {
-      "event_id": "evt-0914",
+      "event_id": "evt-0919",
       "case_id": "1947-DOW-56118C",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep83"
     },
     {
-      "event_id": "evt-0915",
+      "event_id": "evt-0920",
       "case_id": "1947-OTHER-DA97E5",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep84"
     },
     {
-      "event_id": "evt-0916",
+      "event_id": "evt-0921",
       "case_id": "1947-OTHER-5F1E78",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep85"
     },
     {
-      "event_id": "evt-0917",
+      "event_id": "evt-0922",
       "case_id": "1947-OTHER-952FCB",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep86"
     },
     {
-      "event_id": "evt-0918",
+      "event_id": "evt-0923",
       "case_id": "1947-OTHER-308EEC",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep87"
     },
     {
-      "event_id": "evt-0919",
+      "event_id": "evt-0924",
       "case_id": "UNDATED-OTHER-E4FC49",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep88"
     },
     {
-      "event_id": "evt-0920",
+      "event_id": "evt-0925",
       "case_id": "1947-USAF-A63AD6",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep89"
     },
     {
-      "event_id": "evt-0921",
+      "event_id": "evt-0926",
       "case_id": "UNDATED-OTHER-43A170",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep90"
     },
     {
-      "event_id": "evt-0922",
+      "event_id": "evt-0927",
       "case_id": "1947-FBI-FE574A",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep91"
     },
     {
-      "event_id": "evt-0923",
+      "event_id": "evt-0928",
       "case_id": "1947-FBI-D76FE8",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep92"
     },
     {
-      "event_id": "evt-0924",
+      "event_id": "evt-0929",
       "case_id": "1947-USN-3B78F9",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep93"
     },
     {
-      "event_id": "evt-0925",
+      "event_id": "evt-0930",
       "case_id": "1947-USAF-15ECC0",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep94"
     },
     {
-      "event_id": "evt-0926",
+      "event_id": "evt-0931",
       "case_id": "UNDATED-FBI-742B68",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep95"
     },
     {
-      "event_id": "evt-0927",
+      "event_id": "evt-0932",
       "case_id": "UNDATED-DOW-A43E17",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep96"
     },
     {
-      "event_id": "evt-0928",
+      "event_id": "evt-0933",
       "case_id": "1947-OTHER-718527",
       "source_filename": "DOW-UAP-D277.pdf",
       "role": "observation",
       "episode_id": "DOW-UAP-D277.pdf#ep97"
+    },
+    {
+      "event_id": "evt-0934",
+      "case_id": "1952-USAF-70A576",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0935",
+      "case_id": "1952-USAF-2B91E1",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep2"
+    },
+    {
+      "event_id": "evt-0936",
+      "case_id": "1952-USAF-F227DB",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep3"
+    },
+    {
+      "event_id": "evt-0937",
+      "case_id": "1952-USA-106AE2",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep4"
+    },
+    {
+      "event_id": "evt-0938",
+      "case_id": "1952-DOW-B6E036",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep5"
+    },
+    {
+      "event_id": "evt-0939",
+      "case_id": "1950-USN-84BFBB",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep6"
+    },
+    {
+      "event_id": "evt-0940",
+      "case_id": "1952-DOW-C01716",
+      "source_filename": "DOW-UAP-D214.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D214.pdf#ep7"
+    },
+    {
+      "event_id": "evt-0941",
+      "case_id": "1952-USAF-3E12A2",
+      "source_filename": "DOW-UAP-D233.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D233.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0942",
+      "case_id": "1952-USAF-563C6C",
+      "source_filename": "DOW-UAP-D237.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D237.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0943",
+      "case_id": "1952-USAF-BC6D3D",
+      "source_filename": "DOW-UAP-D251.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D251.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0944",
+      "case_id": "1952-DOW-14063F",
+      "source_filename": "DOW-UAP-D252.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D252.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0945",
+      "case_id": "1952-USN-0AE2E6",
+      "source_filename": "DOW-UAP-D255.pdf",
+      "role": "observation",
+      "episode_id": "DOW-UAP-D255.pdf#ep1"
+    },
+    {
+      "event_id": "evt-0946",
+      "case_id": "UNDATED-NARA-8C2FD1",
+      "source_filename": "NARA-UAP-D002.pdf",
+      "role": "observation",
+      "episode_id": "NARA-UAP-D002.pdf#ep1"
     }
   ],
   "event_sources": [

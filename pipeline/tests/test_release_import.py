@@ -122,6 +122,40 @@ def test_coverage_only_changes_the_requested_release(workspace):
     assert sum(r["accepted_incident_count"] for r in rows if r["release"] == 7) == 2
 
 
+@pytest.mark.parametrize(
+    "text, expected",
+    [("1987", [1987]), ("3 Jun, 62", [1962]), ("2000 hrs", []), ("1600 MST", []), ("Jan. 29", []), (None, [])],
+)
+def test_years_ignore_clock_times(text, expected):
+    assert ri._years(text) == expected
+
+
+def test_check_dates_lists_late_and_very_old_dates(workspace):
+    path = workspace / "r7_local" / "extractions.json"
+    payload = json.loads(path.read_text())
+    first, second = payload["validated_incidents"]
+    first.update(occurred_at="1962-06-03")
+    second.update(occurred_at="1940-06-03")
+    path.write_text(json.dumps(payload))
+    assert [row["reason"] for row in ri.check_dates([7])] == [
+        "later than the document", "long before the document",
+    ]
+
+
+def test_tried_file_counts_as_a_case_file_only_when_a_case_is_found(workspace):
+    out = workspace / "r7_local"
+    rows = json.loads((out / "classifications.json").read_text())
+    for row, eid in zip(rows["results"], ("DOW-UAP-D158", "DOW-UAP-D181")):
+        row["external_id"] = eid
+    (out / "classifications.json").write_text(json.dumps(rows))
+    payload = json.loads((out / "extractions.json").read_text())
+    payload["validated_incidents"][0]["source_external_id"] = "DOW-UAP-D158"
+    (out / "extractions.json").write_text(json.dumps(payload))
+    ri.mark_tried(7)
+    found = [r["classification"]["contains_incidents"] for r in json.loads((out / "classifications.json").read_text())["results"]]
+    assert found[:2] == [True, False]
+
+
 class FakeTable:
     def __init__(self, db, name):
         self.db, self.name, self.match, self.op, self.body = db, name, {}, "select", None

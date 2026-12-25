@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T08:32:35.254252+00:00",
+  "generated_at": "2026-12-25T18:09:02.367207+00:00",
   "stage": "a",
   "production_writes": false,
   "cache_dir": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/.cache/files/pursue/r9",
   "runtime_seconds": 0.2,
   "count": 78,
-  "extract_count": 58,
-  "source_only_count": 20,
+  "extract_count": 78,
+  "source_only_count": 0,
   "results": [
     {
       "filename": "DOW-UAP-D214.pdf",
@@ -22,13 +22,13 @@
       "ocr_failed": 55,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D214/combined.txt",
       "classification": {
-        "document_class": "administrative",
-        "contains_incidents": false,
+        "document_class": "historical_case_file",
+        "contains_incidents": true,
         "confidence": "high",
-        "reason": "Invitation/agenda/membership/admin content",
-        "method": "rules"
+        "reason": "Air Force flying discs file, 1952, with sighting reports among its letters",
+        "method": "reviewed"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D215.pdf",
@@ -402,7 +402,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D232.pdf",
@@ -441,12 +441,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D233/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D234.pdf",
@@ -490,7 +490,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D236.pdf",
@@ -512,7 +512,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D237.pdf",
@@ -529,12 +529,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D237/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D238.pdf",
@@ -556,7 +556,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D239.pdf",
@@ -578,7 +578,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D240.pdf",
@@ -622,7 +622,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D242.pdf",
@@ -644,7 +644,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D243.pdf",
@@ -666,7 +666,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D244.pdf",
@@ -710,7 +710,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D246.pdf",
@@ -732,7 +732,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D247.pdf",
@@ -836,13 +836,13 @@
       "ocr_failed": 0,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D251/combined.txt",
       "classification": {
-        "document_class": "correspondence",
-        "contains_incidents": false,
+        "document_class": "historical_case_file",
+        "contains_incidents": true,
         "confidence": "high",
-        "reason": "Letter/correspondence form; no encounter narrative",
-        "method": "rules"
+        "reason": "Blue Book file with a witness questionnaire, Virginia, 1952",
+        "method": "reviewed"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D252.pdf",
@@ -859,12 +859,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D252/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D253.pdf",
@@ -925,12 +925,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/DOW-UAP-D255/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D256.pdf",
@@ -952,7 +952,7 @@
         "reason": "No strong classification cues",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D257.pdf",
@@ -974,7 +974,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D258.pdf",
@@ -1084,7 +1084,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D263.pdf",
@@ -1717,12 +1717,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r9_local/ocr/NARA-UAP-D002/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "No strong classification cues",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     }
   ]
 }

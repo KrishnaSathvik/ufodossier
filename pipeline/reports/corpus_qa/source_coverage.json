@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:32:42.228838+00:00",
+  "generated_at": "2026-12-25T18:09:47.393512+00:00",
   "records": [
     {
       "provider": "pursue",
@@ -11771,11 +11771,11 @@
       "status": "active",
       "title": "DOW-UAP-D158, Flying Object Report, Canada, 1953",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -11802,12 +11802,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D160, Air Intelligence Information Report, Morocco, 1953",
-      "classification": "administrative",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12107,11 +12107,11 @@
       "status": "active",
       "title": "DOW-UAP-D181, Unresolved UAP Report, Catalina Island, 1949",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12267,11 +12267,11 @@
       "status": "active",
       "title": "DOW-UAP-D165, Unresolved Radar Detection, North America, 2023",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12634,12 +12634,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D203, Air Intelligence Information Report, California, 1957",
-      "classification": "administrative",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12794,12 +12794,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D213, Unresolved UAP Report, California, 1949",
-      "classification": "administrative",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 2,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12907,11 +12907,11 @@
       "status": "active",
       "title": "DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12923,11 +12923,11 @@
       "status": "active",
       "title": "DOW-UAP-D245, Flying Object Report, Maryland, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -12954,12 +12954,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952",
-      "classification": "correspondence",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13066,12 +13066,12 @@
       "type": "pdf",
       "status": "active",
       "title": "DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952",
-      "classification": "administrative",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "classification": "historical_case_file",
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 7,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13291,11 +13291,11 @@
       "status": "active",
       "title": "DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13339,11 +13339,11 @@
       "status": "active",
       "title": "DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13355,11 +13355,11 @@
       "status": "active",
       "title": "DOW-UAP-D236, Flying Object Report, Virginia, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13371,11 +13371,11 @@
       "status": "active",
       "title": "DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13387,11 +13387,11 @@
       "status": "active",
       "title": "DOW-UAP-D238, Flash CIRVIS Evaluation, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13403,11 +13403,11 @@
       "status": "active",
       "title": "DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13435,11 +13435,11 @@
       "status": "active",
       "title": "DOW-UAP-D241, Flying Object Report, Maryland, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13451,11 +13451,11 @@
       "status": "active",
       "title": "DOW-UAP-D242, Flying Object Report, Virginia, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13467,11 +13467,11 @@
       "status": "active",
       "title": "DOW-UAP-D243, Flying Object Report, Maryland, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13499,11 +13499,11 @@
       "status": "active",
       "title": "DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13563,11 +13563,11 @@
       "status": "active",
       "title": "DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13611,11 +13611,11 @@
       "status": "active",
       "title": "DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13627,11 +13627,11 @@
       "status": "active",
       "title": "DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13643,11 +13643,11 @@
       "status": "active",
       "title": "DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -13691,11 +13691,11 @@
       "status": "active",
       "title": "DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952",
       "classification": "other",
-      "extract_or_source_only": "source_only",
+      "extract_or_source_only": "extract",
       "accepted_incident_count": 0,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     },
     {
       "provider": "pursue",
@@ -14139,11 +14139,11 @@
       "status": "active",
       "title": "NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004",
       "classification": "other",
-      "extract_or_source_only": "source_only",
-      "accepted_incident_count": 0,
+      "extract_or_source_only": "extract",
+      "accepted_incident_count": 1,
       "media_only": false,
       "paired_source_count": 0,
-      "qa_bucket": "pdf_source_only"
+      "qa_bucket": "pdf_processed"
     }
   ]
 }

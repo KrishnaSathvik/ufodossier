@@ -18,17 +18,62 @@
     "Homestead 2, Utah Ranch": null,
     "field by house": null,
     "community area": null,
-    "front yard": null
+    "front yard": null,
+    "United States": null
   },
   "cases": {
-    "UNDATED-USAF-67FF08": {"occurred_at_text": "1957"},
-    "UNDATED-USAF-6DA13D": {"occurred_at": "1953-11-17", "occurred_at_precision": "day", "occurred_at_text": "17 November 1953"},
+    "UNDATED-USAF-67FF08": {
+      "case_id": "1957-USAF-67FF08",
+      "slug": "1957-usaf-b-52-radar-contact-over-67ff",
+      "occurred_at": "1957-01-18",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "18 January 1957"
+    },
+    "UNDATED-USAF-6DA13D": {
+      "case_id": "1953-USAF-6DA13D",
+      "slug": "1953-usaf-round-saucer-over-catalina-california-6da1",
+      "occurred_at": "1953-11-16",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "16 November 1953"
+    },
+    "UNDATED-OTHER-5FDA00": {"occurred_at_text": "2026", "occurred_at_precision": "year"},
     "UNDATED-USAF-FBFEF4": {"occurred_at": "1952-05-22", "occurred_at_precision": "day", "occurred_at_text": "22 May 1952 at 1600 hours"},
     "UNDATED-USAF-163DCE": {"occurred_at_text": "November 1966"},
     "UNDATED-USAF-AF9A8B": {"occurred_at_text": "December 1957"},
     "UNDATED-USN-9F4969": {"occurred_at_text": "1957"},
     "UNDATED-USAF-69E332": {"occurred_at_text": "1957"},
-    "UNDATED-DOW-50F177": {"occurred_at_text": "1957"},
+    "UNDATED-DOW-50F177": {
+      "case_id": "1957-DOW-50F177",
+      "slug": "1957-gov-round-object-bursting-in-flame-50f1",
+      "occurred_at": "1957-11-30",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "30 November 1957"
+    },
+    "UNDATED-DOW-14063F": {
+      "case_id": "1952-DOW-14063F",
+      "slug": "1952-gov-orange-red-ball-over-washington-1406",
+      "location_text": "Washington, D.C.",
+      "region": "District of Columbia",
+      "occurred_at": "1952-08-01",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "1 August 1952"
+    },
+    "UNDATED-USAF-BC6D3D": {
+      "case_id": "1952-USAF-BC6D3D",
+      "slug": "1952-usaf-driver-reports-object-hampton-virginia-bc6d",
+      "title": "Driver reports object in Hampton, Virginia",
+      "summary": "A witness from Hollywood, Florida reported an object seen at night while driving in Hampton, Virginia, and filled in an Air Force questionnaire about it.",
+      "location_text": "Hampton, Virginia",
+      "region": "Virginia",
+      "occurred_at": "1952-08-01",
+      "occurred_at_precision": "day",
+      "occurred_at_text": "1 August 1952"
+    },
+    "1950-USN-84BFBB": {
+      "title": "Sausage-shaped object over Waukegan, Illinois",
+      "slug": "1950-usn-sausage-shaped-object-over-waukegan-84bf",
+      "summary": "A witness observed a sausage-shaped, luminescent object approximately 80 feet long rotating end-over-end near Waukegan, Illinois on September 6, 1950, moving silently at high speed."
+    },
     "UNDATED-DOW-F3A318": {
       "occurred_at_text": "July 1952",
       "location_text": "19th Street between M and N Streets NW, Washington, D.C.",

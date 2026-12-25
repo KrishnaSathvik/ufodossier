@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T08:32:34.459180+00:00",
+  "generated_at": "2026-12-25T18:09:01.532975+00:00",
   "stage": "a",
   "production_writes": false,
   "cache_dir": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/.cache/files/pursue/r7",
   "runtime_seconds": 0.1,
   "count": 28,
-  "extract_count": 18,
-  "source_only_count": 10,
+  "extract_count": 21,
+  "source_only_count": 7,
   "results": [
     {
       "filename": "DOW-UAP-D155.pdf",
@@ -94,7 +94,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D159.pdf",
@@ -132,13 +132,13 @@
       "ocr_failed": 0,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r7_local/ocr/DOW-UAP-D160/combined.txt",
       "classification": {
-        "document_class": "administrative",
-        "contains_incidents": false,
+        "document_class": "historical_case_file",
+        "contains_incidents": true,
         "confidence": "high",
-        "reason": "Invitation/agenda/membership/admin content",
-        "method": "rules"
+        "reason": "Air Intelligence Information Report on radar returns seen in French Morocco, 16 December 1953",
+        "method": "reviewed"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D161.pdf",
@@ -556,7 +556,7 @@
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "EOP-UAP-D002.pdf",

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T08:32:34.774042+00:00",
+  "generated_at": "2026-12-25T18:09:01.872596+00:00",
   "stage": "a",
   "production_writes": false,
   "cache_dir": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/.cache/files/pursue/r8",
   "runtime_seconds": 0.1,
   "count": 40,
-  "extract_count": 26,
-  "source_only_count": 14,
+  "extract_count": 29,
+  "source_only_count": 11,
   "results": [
     {
       "filename": "CIA-UAP-D024.pdf",
@@ -155,12 +155,12 @@
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D165/combined.txt",
       "classification": {
         "document_class": "other",
-        "contains_incidents": false,
+        "contains_incidents": true,
         "confidence": "low",
         "reason": "Insufficient cues; defaulting to non-incident until reviewed",
         "method": "rules"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D172.pdf",
@@ -660,13 +660,13 @@
       "ocr_failed": 2,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D203/combined.txt",
       "classification": {
-        "document_class": "administrative",
-        "contains_incidents": false,
+        "document_class": "historical_case_file",
+        "contains_incidents": true,
         "confidence": "high",
-        "reason": "Invitation/agenda/membership/admin content",
-        "method": "rules"
+        "reason": "Air Intelligence Information Report on two sightings near Upland, California, September 1957",
+        "method": "reviewed"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     },
     {
       "filename": "DOW-UAP-D204.pdf",
@@ -880,13 +880,13 @@
       "ocr_failed": 0,
       "text_path": "/Users/krishnasathvikmantripragada/Webapps/ufo-dossier/pipeline/reports/r8_local/ocr/DOW-UAP-D213/combined.txt",
       "classification": {
-        "document_class": "administrative",
-        "contains_incidents": false,
+        "document_class": "historical_case_file",
+        "contains_incidents": true,
         "confidence": "high",
-        "reason": "Invitation/agenda/membership/admin content",
-        "method": "rules"
+        "reason": "Project 10073 record and interviews on sightings at Glendale and La Jolla, 17 June 1949",
+        "method": "reviewed"
       },
-      "extraction_action": "source_only"
+      "extraction_action": "extract"
     }
   ]
 }
