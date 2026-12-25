@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Collections — UFO Dossier",
+  title: "Collections",
   description: "Curated collections of declassified UAP incidents, organized by agency, era, and theme.",
   alternates: { canonical: "/collections" },
   openGraph: {
