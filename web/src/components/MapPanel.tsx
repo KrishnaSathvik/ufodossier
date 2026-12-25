@@ -55,7 +55,7 @@ export function MapPanel({ incident, onClose }: MapPanelProps) {
               </div>
             )}
             {!incident.image_url && !incident.video_url && (
-              <span className="absolute bottom-1 left-1 bg-bg/80 px-1.5 py-0.5 text-[9px] font-mono uppercase text-ink-faint">
+              <span className="absolute bottom-1 left-1 bg-bg px-1.5 py-0.5 text-[9px] font-mono uppercase text-ink-faint">
                 Document
               </span>
             )}

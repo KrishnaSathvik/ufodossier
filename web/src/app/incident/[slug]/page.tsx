@@ -269,7 +269,7 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
                   sizes="(max-width: 768px) 100vw, 680px"
                   className="object-contain opacity-90"
                 />
-                <span className="absolute top-2 left-2 bg-bg/90 border border-rule px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint">
+                <span className="absolute top-2 left-2 bg-bg border border-rule px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint">
                   Document cover
                 </span>
               </a>
@@ -282,7 +282,7 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
                   sizes="(max-width: 768px) 100vw, 680px"
                   className="object-contain opacity-90"
                 />
-                <span className="absolute top-2 left-2 bg-bg/90 border border-rule px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint">
+                <span className="absolute top-2 left-2 bg-bg border border-rule px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint">
                   Document cover
                 </span>
               </div>

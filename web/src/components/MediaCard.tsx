@@ -59,7 +59,7 @@ export function MediaCard({ incident, type }: MediaCardProps) {
               className="object-cover opacity-70"
             />
             <div className="absolute inset-0 bg-bg/30" />
-            <span className="absolute bottom-2 left-2 text-[10px] font-mono uppercase tracking-tracked text-ink-faint bg-bg/80 px-1.5 py-0.5 border border-rule">
+            <span className="absolute bottom-2 left-2 text-[10px] font-mono uppercase tracking-tracked text-ink-faint bg-bg px-1.5 py-0.5 border border-rule">
               Document
             </span>
           </div>

@@ -3,7 +3,7 @@ import { getSupabaseServer } from "./supabase";
 import thumbnails from "./video-thumbnails.json";
 import { visibleOnly } from "./visibility";
 
-/** First frame of the recording, from DVIDS. All-black first frames are left out of the list. */
+/** First frame of the recording, from DVIDS. Blank first frames are left out of the list. */
 function videoThumbnail(dvidsId: string | null): string | null {
   const frame = dvidsId ? (thumbnails as Record<string, string>)[dvidsId] : undefined;
   return frame ? `https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/${frame}/486x274_q95.jpg` : null;

@@ -54,9 +54,9 @@ export function VideoCard({ video }: VideoCardProps) {
               />
             )}
             <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-14 h-14 rounded-full bg-ink/50 flex items-center justify-center group-hover:bg-accent/80 transition-colors">
+              <div className="w-14 h-14 rounded-full bg-black/60 flex items-center justify-center group-hover:bg-accent/80 transition-colors">
                 <svg
-                  className="text-bg ml-0.5"
+                  className="text-white ml-0.5"
                   width="24"
                   height="24"
                   viewBox="0 0 24 24"
@@ -66,7 +66,7 @@ export function VideoCard({ video }: VideoCardProps) {
                 </svg>
               </div>
             </div>
-            <span className="absolute top-2 left-2 bg-bg/80 px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint border border-rule">
+            <span className="absolute top-2 left-2 bg-bg px-2 py-0.5 text-[10px] font-mono uppercase tracking-tracked text-ink-faint border border-rule">
               {video.release ? releaseLabel(video.release) : video.agency}
             </span>
           </button>

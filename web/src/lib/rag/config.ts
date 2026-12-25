@@ -18,15 +18,15 @@ const DEFAULT_ANTHROPIC_MODEL = "claude-opus-5-6";
 const PROVIDER_FAILOVER_MODEL = "claude-sonnet-5-5";
 const SELECTED_OPENAI_MODEL = "gpt-6.2-sol";
 
-/** Older names that may still be set in the hosting settings, and what replaced them. */
-const REPLACED_MODELS: Record<string, string> = {
-  "gpt-6-sol": SELECTED_OPENAI_MODEL,
-  "claude-sonnet-4-5-20250929": DEFAULT_ANTHROPIC_MODEL,
-};
-
+/**
+ * The hosting settings may still name a model from before December 2026.
+ * Those move to the current one, so an upgrade ships with the code.
+ */
 function currentModel(name: string | undefined, fallback: string): string {
   const model = name?.trim() || fallback;
-  return REPLACED_MODELS[model] ?? model;
+  if (/^gpt-(?:5[.-]|6-|6\.[01]-)/.test(model)) return SELECTED_OPENAI_MODEL;
+  if (/^claude-sonnet-4/.test(model)) return DEFAULT_ANTHROPIC_MODEL;
+  return model;
 }
 
 /**

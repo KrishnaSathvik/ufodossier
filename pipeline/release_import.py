@@ -465,9 +465,22 @@ def _source_records(sb: Any, release: int, classified: dict[str, dict]) -> dict[
     return ids
 
 
+def _embed(texts: list[str]) -> list[list[float]]:
+    """Small batches, because a Voyage account without billing takes 10,000 tokens a minute."""
+    from pipeline.embed import embed_batch
+
+    vectors: list[list[float]] = []
+    batch: list[str] = []
+    for text in texts:
+        if batch and sum(map(len, batch)) + len(text) > 24_000:
+            vectors += embed_batch(batch)
+            batch = []
+        batch.append(text)
+    return vectors + (embed_batch(batch) if batch else [])
+
+
 def load(release: int) -> dict[str, int]:
     from pipeline.db import get_supabase
-    from pipeline.embed import embed_batch
     from pipeline.geocode import MIN_DELAY, confidence_from_importance, geocode_location
 
     out = report_dir(release)
@@ -503,7 +516,7 @@ def load(release: int) -> dict[str, int]:
         files[eid] = sb.table("source_files").insert(row).execute().data[0]["id"]
 
     pending = [i for i in incidents if not _one(sb, "incidents", "id", case_id=i["case_id"])]
-    vectors = embed_batch([f"{i['title']}\n{i['summary']}\n{i['raw_excerpt']}" for i in pending])
+    vectors = _embed([f"{i['title']}\n{i['summary']}\n{i['raw_excerpt']}" for i in pending])
     places: dict[str, dict | None] = {}
     for inc, vector in zip(pending, vectors):
         eid = inc["source_external_id"]
