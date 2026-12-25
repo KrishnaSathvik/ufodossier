@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { IncidentRow } from "./IncidentRow";
 
 const PAGE_SIZE = 30;
@@ -15,6 +15,31 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
   const [visible, setVisible] = useState(PAGE_SIZE);
+  const top = useRef<HTMLDivElement>(null);
+
+  // The address keeps the reader's place, so coming back from a case lands on the same list.
+  useEffect(() => {
+    const saved = new URLSearchParams(window.location.search);
+    const number = (key: string) => Math.max(1, Math.floor(Number(saved.get(key))) || 1);
+    setQuery(saved.get("q") ?? "");
+    setPage(number("page"));
+    setVisible(Math.max(PAGE_SIZE, number("show")));
+  }, []);
+
+  function keepPlace(place: { q?: string; page?: number; show?: number }) {
+    const url = new URL(window.location.href);
+    for (const [key, value] of Object.entries(place)) {
+      if (!value || (key === "page" && value === 1)) url.searchParams.delete(key);
+      else url.searchParams.set(key, String(value));
+    }
+    window.history.replaceState(null, "", url);
+  }
+
+  function goToPage(next: number) {
+    setPage(next);
+    keepPlace({ page: next });
+    top.current?.scrollIntoView({ block: "start" });
+  }
 
   const filtered = useMemo(() => {
     if (!query.trim()) return incidents;
@@ -39,21 +64,22 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
     );
   }
 
-  const totalPages = Math.ceil(filtered.length / PAGE_SIZE);
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const current = Math.min(page, totalPages);
   const shown = paginated
-    ? filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
+    ? filtered.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE)
     : filtered.slice(0, visible);
   const hasMore = !paginated && visible < filtered.length;
 
   return (
-    <>
+    <div ref={top} className="scroll-mt-32">
       {showSearch && (
         <div className="mb-6">
           <input
             type="text"
             placeholder="Search incidents by title, location, branch, agency..."
             value={query}
-            onChange={(e) => { setQuery(e.target.value); setPage(1); }}
+            onChange={(e) => { setQuery(e.target.value); setPage(1); keepPlace({ q: e.target.value, page: 1 }); }}
             className="w-full px-4 py-2.5 bg-bg-elev border border-rule text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:border-accent transition-colors"
           />
         </div>
@@ -72,19 +98,19 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
           {paginated ? (
             <div className="flex items-center justify-between pt-6">
               <span className="text-sm text-ink-faint">
-                Page {page} of {totalPages} &middot; {filtered.length} incidents
+                Page {current} of {totalPages} &middot; {filtered.length} incidents
               </span>
               <div className="flex items-center gap-3">
                 <button
-                  onClick={() => setPage((p) => Math.max(1, p - 1))}
-                  disabled={page <= 1}
+                  onClick={() => goToPage(current - 1)}
+                  disabled={current <= 1}
                   className="px-3 py-1.5 border border-rule text-sm font-medium hover:border-ink-faint transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
                 >
                   &larr; Prev
                 </button>
                 <button
-                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                  disabled={page >= totalPages}
+                  onClick={() => goToPage(current + 1)}
+                  disabled={current >= totalPages}
                   className="px-3 py-1.5 border border-rule text-sm font-medium hover:border-ink-faint transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
                 >
                   Next &rarr;
@@ -98,7 +124,7 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
               </span>
               {hasMore && (
                 <button
-                  onClick={() => setVisible((v) => v + PAGE_SIZE)}
+                  onClick={() => { setVisible(visible + PAGE_SIZE); keepPlace({ show: visible + PAGE_SIZE }); }}
                   className="text-sm font-medium text-accent hover:text-accent-dim transition-colors"
                 >
                   Show more &darr;
@@ -108,6 +134,6 @@ export function IncidentList({ incidents, showSearch = false, paginated = false 
           )}
         </>
       )}
-    </>
+    </div>
   );
 }

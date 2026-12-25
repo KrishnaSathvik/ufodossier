@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { cameFromThisSite } from "@/lib/visitPath";
 
 export function BackLink({ href }: { href: string }) {
   const router = useRouter();
@@ -11,16 +12,9 @@ export function BackLink({ href }: { href: string }) {
       href={href}
       className="text-sm text-ink-faint hover:text-ink transition-colors"
       onClick={(event) => {
-        const ref = document.referrer;
-        if (!ref) return;
-        try {
-          if (new URL(ref).origin === window.location.origin) {
-            event.preventDefault();
-            router.back();
-          }
-        } catch {
-          // A broken referrer uses the fallback link.
-        }
+        if (!cameFromThisSite()) return;
+        event.preventDefault();
+        router.back();
       }}
     >
       &larr; Back
