@@ -211,7 +211,7 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
           </h1>
 
           {/* Metadata line */}
-          <div className="flex flex-wrap items-center gap-y-1 text-sm text-ink-dim">
+          <div className="text-sm leading-relaxed text-ink-dim">
             <span>{incident.occurred_at ?? incident.occurred_at_text ?? "Undated"}</span>
             {incident.location_text && (
               <>
@@ -449,8 +449,9 @@ function fileStem(filename?: string | null): string {
 
 function durationLabel(seconds: number): string {
   if (seconds < 120) return `${seconds} seconds`;
-  const minutes = Math.round(seconds / 60);
-  return minutes < 120 ? `${minutes} minutes` : `${Math.round(minutes / 60)} hours`;
+  if (seconds >= 7200) return `${Number((seconds / 3600).toFixed(1))} hours`;
+  const rest = seconds % 60;
+  return `${Math.floor(seconds / 60)} minutes${rest ? ` ${rest} seconds` : ""}`;
 }
 
 /** Links to the file's own page here, which lists its other cases and the original. */

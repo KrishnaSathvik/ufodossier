@@ -34,8 +34,10 @@ export function MapLegend({ plottedCount, unplottedCount }: Props) {
         ))}
         <span className="text-[11px] text-[#3a3935] px-1">
           {plottedCount.toLocaleString()} plotted
-          {unplottedCount > 0 ? ` · ${unplottedCount.toLocaleString()} unmapped` : ""}
-          {" "}· Zoom out for other countries
+          {unplottedCount > 0 && (
+            <span className="hidden sm:inline"> · {unplottedCount.toLocaleString()} unmapped</span>
+          )}
+          {" "}· Zoom out for <span className="sm:hidden">more</span><span className="hidden sm:inline">other countries</span>
         </span>
       </div>
     </div>
