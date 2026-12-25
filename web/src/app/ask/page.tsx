@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Ask the Archive",
-  description: "Ask questions about the declassified UAP archive. Answers use only the records in this archive.",
-  robots: { index: true, follow: true },
+  description: "Ask a question about the government's UFO files and get an answer that links to the cases and documents it used.",
+  alternates: { canonical: "/ask" },
   openGraph: {
     title: "Ask the Archive — UFO Dossier",
-    description: "Search the records by case, place, year, or file.",
+    description: "Ask a question about the government's UFO files and get an answer that links to the cases and documents it used.",
     images: [{ url: "/og/ask.png", width: 1200, height: 630, alt: "Ask the Archive — UFO Dossier" }],
   },
   twitter: {

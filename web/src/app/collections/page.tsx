@@ -7,11 +7,11 @@ export const revalidate = 600;
 
 export const metadata: Metadata = {
   title: "Collections",
-  description: "Curated collections of declassified UAP incidents, organized by agency, era, and theme.",
+  description: "UFO and UAP cases from the government files, grouped by agency, era and theme.",
   alternates: { canonical: "/collections" },
   openGraph: {
     title: "Collections — UFO Dossier",
-    description: "Curated groups of published case files, organized by theme.",
+    description: "UFO and UAP cases from the government files, grouped by agency, era and theme.",
     images: [{ url: "/og/collections.png", width: 1200, height: 630, alt: "Collections — UFO Dossier" }],
   },
   twitter: {

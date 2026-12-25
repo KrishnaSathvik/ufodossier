@@ -12,10 +12,13 @@ export async function generateMetadata({ params }: { params: Promise<{ release: 
   const number = Number(release);
   const row = getRelease(number);
   if (!row) return { title: "Release" };
+  const title = row.releasedOn ? `${row.label}: UAP files released ${longDate(row.releasedOn)}` : row.label;
+  const description = `${row.records} declassified UAP files from ${row.agencies.join(", ")}. Read the PDFs, videos and audio in PURSUE ${row.label}.`;
   return {
-    title: row.releasedOn ? `${row.label}: UAP files released ${longDate(row.releasedOn)}` : row.label,
-    description: `${row.records} declassified UAP files from ${row.agencies.join(", ")}. Read the PDFs, videos and audio in PURSUE ${row.label}.`,
+    title,
+    description,
     alternates: { canonical: `/releases/${String(number).padStart(2, "0")}` },
+    openGraph: { title, description, images: [{ url: "/og/releases.png", width: 1200, height: 630, alt: "Releases — UFO Dossier" }] },
   };
 }
 

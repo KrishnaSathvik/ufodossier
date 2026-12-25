@@ -6,12 +6,12 @@ import type { Metadata } from "next";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Audio Records",
-  description: "Official audio from the PURSUE releases, played from the same DVIDS recordings.",
+  title: "UFO Audio Recordings",
+  description: "Listen to the official audio recordings in the UFO files the Pentagon has published.",
   alternates: { canonical: "/audio" },
   openGraph: {
     title: "Audio — UFO Dossier",
-    description: "Official recordings and audio excerpts from the released files.",
+    description: "Listen to the official audio recordings in the UFO files the Pentagon has published.",
     images: [{ url: "/og/audio.png", width: 1200, height: 630, alt: "Audio — UFO Dossier" }],
   },
   twitter: {

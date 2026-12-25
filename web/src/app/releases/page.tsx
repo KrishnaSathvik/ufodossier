@@ -6,12 +6,12 @@ import type { Metadata } from "next";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "PURSUE Releases",
-  description: "Every public PURSUE release of U.S. government UAP records, with the PDFs, videos and audio in each one.",
+  title: "PURSUE UFO File Releases",
+  description: "Every release of UFO and UAP files published by the Pentagon under PURSUE, with the PDFs, videos and audio in each one.",
   alternates: { canonical: "/releases" },
   openGraph: {
     title: "Releases — UFO Dossier",
-    description: "Browse records by official public release.",
+    description: "Every release of UFO and UAP files published by the Pentagon under PURSUE, with the PDFs, videos and audio in each one.",
     images: [{ url: "/og/releases.png", width: 1200, height: 630, alt: "Releases — UFO Dossier" }],
   },
   twitter: {

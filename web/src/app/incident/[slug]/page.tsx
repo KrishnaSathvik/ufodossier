@@ -8,6 +8,7 @@ import { notFound, redirect } from "next/navigation";
 import { BackLink } from "@/components/BackLink";
 import Link from "next/link";
 import Image from "next/image";
+import { searchText } from "@/lib/seo";
 import type { Metadata } from "next";
 
 export const revalidate = 600;
@@ -117,23 +118,24 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!incident) return {};
 
   const canonical = `/incident/${incident.slug ?? slug}`;
+  const description = searchText(incident.summary);
 
   return {
     title: incident.title,
-    description: incident.summary,
+    description,
     alternates: { canonical },
     // Duplicate excerpts keep their links but stay out of search results.
     ...(incident.flagged ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: incident.title,
-      description: incident.summary,
+      description,
       type: "article",
       url: canonical,
     },
     twitter: {
       card: "summary_large_image",
       title: incident.title,
-      description: incident.summary,
+      description,
     },
   };
 }

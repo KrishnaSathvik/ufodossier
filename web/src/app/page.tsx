@@ -13,11 +13,13 @@ export const revalidate = 300; // 5 min
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  description: "A searchable archive of publicly released U.S. government UAP records.",
+  description:
+    "Search UFO and UAP cases from the files the Pentagon has published. Each has a quote and a link to the original document.",
   openGraph: {
-    title: "Archive — UFO Dossier",
-    description: "Verified passages from publicly released U.S. government UAP records.",
-    images: [{ url: "/og/archive.png", width: 1200, height: 630, alt: "Archive — UFO Dossier" }],
+    title: "UFO Dossier — Declassified UAP Archive",
+    description:
+      "Search UFO and UAP cases from the files the Pentagon has published. Each has a quote and a link to the original document.",
+    images: [{ url: "/og/archive.png", width: 1200, height: 630, alt: "UFO Dossier — Archive" }],
   },
   twitter: {
     card: "summary_large_image",

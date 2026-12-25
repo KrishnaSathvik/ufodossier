@@ -58,6 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: collection.standfirst,
       type: "website",
       url: `/collections/${slug}`,
+      images: [{ url: "/og/collections.png", width: 1200, height: 630, alt: "Collections — UFO Dossier" }],
     },
   };
 }

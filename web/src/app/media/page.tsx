@@ -7,12 +7,12 @@ import type { Metadata } from "next";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Source Media",
-  description: "Source images, videos, and document covers from the U.S. government's declassified UAP files.",
+  title: "UFO Photos, Videos and Documents",
+  description: "Photos, videos and document covers from the U.S. government's declassified UFO and UAP files.",
   alternates: { canonical: "/media" },
   openGraph: {
     title: "Media — UFO Dossier",
-    description: "Images, video, and supporting visual records from the archive.",
+    description: "Photos, videos and document covers from the U.S. government's declassified UFO and UAP files.",
     images: [{ url: "/og/media.png", width: 1200, height: 630, alt: "Media — UFO Dossier" }],
   },
   twitter: {

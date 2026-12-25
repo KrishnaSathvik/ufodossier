@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     template: "%s — UFO Dossier",
   },
   description:
-    "A searchable, source-grounded archive of publicly released U.S. government UAP records.",
+    "Search UFO and UAP cases from the files the Pentagon has published. Each has a quote and a link to the original document.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "UFO Dossier — Declassified UAP Archive",
     description:
-      "A searchable, source-grounded archive of publicly released U.S. government UAP records.",
+      "Search UFO and UAP cases from the files the Pentagon has published. Each has a quote and a link to the original document.",
     type: "website",
     siteName: "UFO Dossier",
     images: [
@@ -72,9 +72,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "UFO Dossier",
-    description: "Declassified UAP archive. Claims stay tied to the released record.",
-    images: ["/og/archive.png"],
   },
 };
 

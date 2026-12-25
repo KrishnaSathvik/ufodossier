@@ -7,9 +7,14 @@ import type { Metadata } from "next";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "All Incidents",
-  description: "Published UAP case files from declassified U.S. government documents.",
+  title: "UFO Case Files",
+  description: "Browse and search every UFO and UAP case from the declassified government files, with its date, place and a quote from the original.",
   alternates: { canonical: "/incidents" },
+  openGraph: {
+    title: "UFO Case Files — UFO Dossier",
+    description: "Browse and search every UFO and UAP case from the declassified government files, with its date, place and a quote from the original.",
+    images: [{ url: "/og/archive.png", width: 1200, height: 630, alt: "UFO Case Files — UFO Dossier" }],
+  },
 };
 
 async function getAllIncidents() {

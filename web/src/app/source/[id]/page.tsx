@@ -4,6 +4,7 @@ import { documentClassLabel, processingStateLabel, recordTypeLabel, releaseLabel
 import { BackLink } from "@/components/BackLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { sourceSearchText } from "@/lib/seo";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
@@ -12,11 +13,16 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const source = getSource(id);
   if (!source) return { title: "Source" };
+  const description = sourceSearchText(source);
   return {
     title: source.title,
-    description: source.description?.slice(0, 180) || `Official source record ${source.externalId ?? source.title}.`,
+    description,
     alternates: { canonical: `/source/${source.slug}` },
-    openGraph: { title: source.title, description: source.description?.slice(0, 180) ?? source.title },
+    openGraph: {
+      title: source.title,
+      description,
+      images: [{ url: "/og/sources.png", width: 1200, height: 630, alt: "Sources — UFO Dossier" }],
+    },
   };
 }
 
@@ -26,7 +32,8 @@ export default async function SourcePage({ params }: { params: Promise<{ id: str
   if (!source) notFound();
   const fragments = fragmentsForSource(source.slug);
   const events = eventsForSource(source.slug);
-  const jsonLdType = source.type === "video" ? "VideoObject" : source.type === "audio" ? "AudioObject" : source.type === "image" ? "ImageObject" : "Article";
+  // Google rejects a VideoObject without a thumbnail, and the official videos have none.
+  const jsonLdType = source.type === "video" ? "CreativeWork" : source.type === "audio" ? "AudioObject" : source.type === "image" ? "ImageObject" : "Article";
   const back = source.type === "audio"
     ? { href: "/audio", label: "Audio", nav: "audio" }
     : { href: "/sources", label: "Sources", nav: "sources" };

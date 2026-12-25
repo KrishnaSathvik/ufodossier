@@ -6,12 +6,12 @@ import type { Metadata } from "next";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Source Records",
-  description: "Official files from the PURSUE releases, filtered by release, agency, file type, and document type.",
+  title: "Official UFO Files",
+  description: "Every PDF, photo, video and recording in the UFO files the Pentagon has published, with a link to each original.",
   alternates: { canonical: "/sources" },
   openGraph: {
     title: "Sources — UFO Dossier",
-    description: "Official files, documents, recordings, and released source records.",
+    description: "Every PDF, photo, video and recording in the UFO files the Pentagon has published, with a link to each original.",
     images: [{ url: "/og/sources.png", width: 1200, height: 630, alt: "Sources — UFO Dossier" }],
   },
   twitter: {

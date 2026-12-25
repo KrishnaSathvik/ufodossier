@@ -3,8 +3,13 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About This Archive",
-  description: "Methodology, sources, and known limitations of the UFO Dossier declassified UAP archive.",
+  description: "How this UFO archive is made: where the files come from, how each quote is checked, and what is missing.",
   alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About This Archive — UFO Dossier",
+    description: "How this UFO archive is made: where the files come from, how each quote is checked, and what is missing.",
+    images: [{ url: "/og/archive.png", width: 1200, height: 630, alt: "About This Archive — UFO Dossier" }],
+  },
 };
 
 export default function AboutPage() {
@@ -14,7 +19,7 @@ export default function AboutPage() {
         "@context": "https://schema.org",
         "@type": "WebPage",
         name: "About This Archive — UFO Dossier",
-        description: "Methodology, sources, and known limitations of the UFO Dossier declassified UAP archive.",
+        description: "How this UFO archive is made: where the files come from, how each quote is checked, and what is missing.",
         url: "https://www.ufodossier.com/about",
         isPartOf: { "@type": "WebSite", name: "UFO Dossier", url: "https://www.ufodossier.com" },
       }} />
