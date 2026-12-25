@@ -8,7 +8,7 @@ import { isOffTopic, OFF_TOPIC_TEXT } from "@/lib/rag/guard";
 import { RAG_PROMPT_VERSION, RETRIEVAL_VERSION } from "@/lib/rag/prompt";
 import { retrieveEvidence } from "@/lib/rag/retrieve";
 import { estimateCostUsd, recordTelemetry } from "@/lib/rag/telemetry";
-import { getRagConfig } from "@/lib/rag/config";
+import { evidenceSource } from "@/lib/rag/config";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -170,11 +170,10 @@ export async function POST(req: NextRequest) {
         });
 
         console.info(
-          `[ask] ${generated.result.provider} ${generated.result.model} ${generated.result.reasoningEffort ?? "default"} ` +
+          `[ask] ${generated.result.model} ${generated.result.effort} ` +
             `(${generated.result.attemptRole}), ${generated.result.usage.inputTokens ?? "?"} in, ` +
             `${generated.result.usage.outputTokens ?? "?"} out, ${generated.status}`,
         );
-        const config = getRagConfig();
         const slug = randomBytes(5).toString("hex").slice(0, 8);
         const citedIds = retrieved.incidents
           .filter((incident) => generated.cited.includes(incident.case_id.toUpperCase()))
@@ -182,19 +181,17 @@ export async function POST(req: NextRequest) {
 
         try {
           await recordTelemetry({
-            provider: generated.result.provider,
             model: generated.result.model,
-            reasoningEffort: generated.result.reasoningEffort,
+            effort: generated.result.effort,
             attemptRole: generated.result.attemptRole,
             promptVersion: RAG_PROMPT_VERSION,
-            retrievalVersion: config.evidenceSource === "local" ? "local-lexical-v1" : RETRIEVAL_VERSION,
+            retrievalVersion: evidenceSource() === "local" ? "local-lexical-v1" : RETRIEVAL_VERSION,
             question,
             retrievedIncidentIds: retrieved.incidents.map((incident) => incident.id),
             citedIncidentIds: citedIds,
             citationValidationStatus: generated.status,
             inputTokens: generated.result.usage.inputTokens,
             outputTokens: generated.result.usage.outputTokens,
-            reasoningTokens: generated.result.usage.reasoningTokens,
             retrievalLatencyMs: retrieved.latencyMs,
             generationLatencyMs: generated.result.latencyMs,
             totalLatencyMs: Date.now() - started,

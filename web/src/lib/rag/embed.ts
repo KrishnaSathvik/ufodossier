@@ -6,11 +6,11 @@ function embeddingSettings(): { provider: "voyage"; model: "voyage-3" } {
   const model = process.env.EMBEDDING_MODEL ?? "voyage-3";
   if (provider !== "voyage" || model !== "voyage-3") {
     throw new Error(
-      `EMBEDDING_PROVIDER=${provider} EMBEDDING_MODEL=${model} does not match the voyage-3 index. OpenAI embeddings will not be used as a fallback.`,
+      `EMBEDDING_PROVIDER=${provider} EMBEDDING_MODEL=${model} does not match the voyage-3 index.`,
     );
   }
   if (!process.env.VOYAGE_API_KEY) {
-    throw new Error("VOYAGE_API_KEY is missing. Retrieval will not switch to OpenAI embeddings.");
+    throw new Error("VOYAGE_API_KEY is missing.");
   }
   return { provider: "voyage", model: "voyage-3" };
 }

@@ -24,7 +24,7 @@ We are not affiliated with the U.S. government.
 - **Archive** — Published case files, plus the local catalog of fragments and events
 - **Releases and sources** — every PURSUE release (01 through 09), with per-file processing state
 - **Map, collections, media, audio** — Geolocated published cases, curated sets, images and video, and official audio metadata
-- **Ask the Archive** — Evidence-grounded answers. Provider and model come from environment variables (`RAG_PROVIDER`, `RAG_MODEL`, `ANTHROPIC_RAG_MODEL`). Extraction stays on Claude Haiku 4.5.
+- **Ask the Archive** — Evidence-grounded answers from Claude Opus, with Claude Sonnet as the backup. The models are set in `web/src/lib/rag/config.ts`. Extraction stays on Claude Haiku 4.5.
 
 ## How It Works
 
@@ -32,7 +32,7 @@ Official discovery, file preservation, SHA-256 when the bytes are cached, text o
 
 ## Tech
 
-Next.js, Supabase, Claude Haiku for extraction, a provider-agnostic Ask path (Anthropic Messages and OpenAI Responses), Voyage embeddings, MapLibre. Production deployment is a separate step from this local gate.
+Next.js, Supabase, Claude Haiku for extraction, Claude Opus for Ask, Voyage embeddings, MapLibre. Production deployment is a separate step from this local gate.
 
 ## Media Mirroring
 

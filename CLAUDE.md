@@ -10,7 +10,7 @@ UFO Dossier is a searchable, source-grounded archive of publicly released U.S. g
 - **DB**: Supabase (Postgres + pgvector + Storage). Schema in `db/schema.sql`
 - **Pipeline**: Python 3. `pipeline/ingest_manifest.py` -> `pipeline/import_converted.py` -> `pipeline/extract.py` -> `pipeline/embed.py`
 - **Extraction model**: Claude Haiku (`claude-haiku-4-5`) for structured extraction
-- **RAG**: environment-selected. With `RAG_PROVIDER=openai` the chain is `gpt-6.2-sol` at medium, the same model at low, then `claude-sonnet-5-5` if OpenAI fails. Unset, it uses `claude-opus-5-6`. Model names replaced since the eval in `docs/V2_RAG_MODEL_EVAL.md` are mapped in `web/src/lib/rag/config.ts`.
+- **RAG**: Claude only. `claude-opus-5-6` answers, and `claude-sonnet-5-6` steps in if it fails. Both are set in `web/src/lib/rag/config.ts`; no environment variable changes them.
 - **New releases**: save the official list as `pipeline/snapshots/pursue/<date>-official/records.json`, add the release date in `pipeline/sources/base.py`, then run `python -m pipeline.release_import prepare` and push the files it writes. It never opens the database; the Vercel preview of the branch shows the new cases (`web/src/lib/unpublished.ts`). Put reviewed corrections to map points, dates and names in `pipeline/reviewed_fixes.json`; `prepare` applies them, and `fix` applies them alone. After the branch is on main, run `publish` to copy them to the database and make them public.
 - **Embeddings**: Voyage AI (`voyage-3`, 1024-d zero-padded to 1536). `EMBEDDING_PROVIDER=voyage` and `EMBEDDING_MODEL=voyage-3`. A Voyage failure does not switch to OpenAI embeddings.
 
@@ -76,7 +76,7 @@ Release 01 extraction (~120 PDFs, ~4,185 pages) should land between $4 and $10 i
 | `pipeline/extract.py` | Haiku extraction + substring validation (most important file) |
 | `pipeline/tests/test_validation.py` | Safety-mechanism test (must pass 5/5) |
 | `web/src/app/page.tsx` | Homepage (stats, sidebar, featured case, recent list) |
-| `web/src/app/api/ask/route.ts` | RAG endpoint (embed question -> vector search -> stream Sonnet) |
+| `web/src/app/api/ask/route.ts` | RAG endpoint (embed question -> vector search -> answer with Claude) |
 | `web/tailwind.config.js` | Tailwind theme with all design tokens |
 | `web/src/app/globals.css` | CSS variables, scan-line, vignette, component classes |
 | `pipeline/seed_collections.py` | Seed 7 curated collections into Supabase |
@@ -101,7 +101,7 @@ python -m pipeline.extract --link-media                            # match media
 
 ## Pipeline status (V2 local)
 
-Corpus QA is complete for the official PURSUE inventory of six releases. Counts on the site are computed from `pipeline/reports/corpus_qa/` and the linker graph. Do not treat fragments and canonical events as the same number. R1 production rows were not re-extracted. The reviewed R2–R6 fragments, linker graph, and Voyage embeddings are in the production database as of 2026-09-29. The site has not been redeployed, and `RAG_PROVIDER` stays unset. Details: `docs/V2_R1_R6_CORPUS_QA.md`, `docs/V2_LOCAL_RELEASE_GATE.md`, and `docs/PRODUCTION_MIGRATION_REPORT.md`.
+Corpus QA is complete for the official PURSUE inventory of six releases. Counts on the site are computed from `pipeline/reports/corpus_qa/` and the linker graph. Do not treat fragments and canonical events as the same number. R1 production rows were not re-extracted. The reviewed R2–R6 fragments, linker graph, and Voyage embeddings are in the production database as of 2026-09-29. The site has not been redeployed. Details: `docs/V2_R1_R6_CORPUS_QA.md`, `docs/V2_LOCAL_RELEASE_GATE.md`, and `docs/PRODUCTION_MIGRATION_REPORT.md`.
 
 Extraction model remains `claude-haiku-4-5`. Embeddings remain Voyage `voyage-3`, stored as `vector(1536)`.
 
@@ -109,14 +109,14 @@ Extraction model remains `claude-haiku-4-5`. Embeddings remain Voyage `voyage-3`
 
 Local routes include `/`, `/incidents`, `/incident/[slug]`, `/map`, `/collections`, `/releases`, `/releases/[release]`, `/sources`, `/source/[id]`, `/media`, `/audio`, `/ask`, and `/about`.
 
-Ask the Archive lives in `web/src/lib/rag/`. The route does not hardcode the active model. Telemetry defaults to a local JSONL file so this milestone does not write `ask_log` in production. `RAG_TELEMETRY_SINK=supabase` is the later switch.
+Ask the Archive lives in `web/src/lib/rag/`. The models are in `config.ts`. Telemetry defaults to a local JSONL file so this milestone does not write `ask_log` in production. `RAG_TELEMETRY_SINK=supabase` is the later switch.
 
 Navigation: archive, map, collections, releases, sources, media, audio, ask, about.
 
 ## Open questions
 
 1. `import_converted.py` sets `processed_at` to the string `"now()"` — does Supabase PostgREST evaluate that as SQL `now()`, or does it store the literal string? Needs verification.
-2. ~~Production still needs the reviewed V2 data migration.~~ Data load finished 2026-09-29. Deploy and the RAG provider switch have not been started. See `docs/PRODUCTION_MIGRATION_REPORT.md`.
+2. ~~Production still needs the reviewed V2 data migration.~~ Data load finished 2026-09-29. See `docs/PRODUCTION_MIGRATION_REPORT.md`.
 3. ~~Sidebar filter counts on `page.tsx` are hardcoded placeholder values.~~ Fixed — dynamic counts query.
 4. ~~`getSimilar()` uses naive query.~~ Fixed — uses `match_incidents` RPC with embedding fallback.
 5. ~~`ip_hash` not populated.~~ Fixed — `/api/ask` now hashes IP with salt.

@@ -4,9 +4,7 @@ import type { AskTelemetry } from "./types";
 
 const USD_PER_MILLION: Record<string, { input: number; output: number }> = {
   "claude-opus-5-6": { input: 4, output: 20 },
-  "claude-sonnet-5-5": { input: 2, output: 10 },
-  "gpt-6-sol": { input: 2, output: 10 },
-  "gpt-6.2-sol": { input: 2, output: 10 },
+  "claude-sonnet-5-6": { input: 2, output: 10 },
 };
 
 export function estimateCostUsd(model: string, inputTokens?: number, outputTokens?: number): number | null {

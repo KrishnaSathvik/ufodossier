@@ -1,20 +1,16 @@
-export type RagProvider = "openai" | "anthropic";
-
-export type RagAttemptRole = "primary" | "degraded" | "provider_failover";
+export type RagAttemptRole = "primary" | "backup";
 
 export type CitationValidationStatus = "valid" | "repaired" | "abstained";
 
 export type RagUsage = {
   inputTokens?: number;
   outputTokens?: number;
-  reasoningTokens?: number;
 };
 
 export type RagGenerationResult = {
-  provider: RagProvider;
   model: string;
-  reasoningEffort?: string;
-  attemptRole?: RagAttemptRole;
+  effort: string;
+  attemptRole: RagAttemptRole;
   text: string;
   usage: RagUsage;
   latencyMs: number;
@@ -80,10 +76,9 @@ export type RagStreamEvent =
   | { type: "error"; text: string };
 
 export type AskTelemetry = {
-  provider: RagProvider;
   model: string;
-  reasoningEffort?: string;
-  attemptRole?: RagAttemptRole;
+  effort: string;
+  attemptRole: RagAttemptRole;
   promptVersion: string;
   retrievalVersion: string;
   question: string;
@@ -92,7 +87,6 @@ export type AskTelemetry = {
   citationValidationStatus: CitationValidationStatus;
   inputTokens?: number;
   outputTokens?: number;
-  reasoningTokens?: number;
   retrievalLatencyMs: number;
   generationLatencyMs: number;
   totalLatencyMs: number;

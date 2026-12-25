@@ -158,6 +158,10 @@ export function AskForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ question: asked, history }),
       });
+      if (response.status === 429) {
+        write({ type: "replace", text: "That is a lot of questions in one minute. Please wait a moment, then ask again." });
+        return;
+      }
       if (!response.ok || !response.body) throw new Error("query failed");
 
       const reader = response.body.getReader();

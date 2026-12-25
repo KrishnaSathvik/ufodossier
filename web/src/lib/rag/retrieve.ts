@@ -1,6 +1,6 @@
 import { getFragmentBySlug, getSource, identityForCase, listFragments, listSources, matchedPrograms, rankByQuestion, scoreLocalFragments, searchProgramSources, searchSources, sourceOnlyIds, type FragmentRecord, type SourceRecord } from "@/lib/corpus/catalog";
 import { formatFacts, formatFileLines } from "./context";
-import { getRagConfig } from "./config";
+import { evidenceSource } from "./config";
 import { embedQuestion } from "./embed";
 import { getSupabaseServer } from "@/lib/supabase";
 import { visibleOnly } from "@/lib/visibility";
@@ -72,13 +72,12 @@ export async function retrieveEvidence(question: string, earlier: ConversationTu
   note: string;
 }> {
   const started = Date.now();
-  const config = getRagConfig();
   const previous = earlier.at(-1);
   const search = previous ? `${previous.question} ${question}` : question;
   const [pinned, structured, meaning] = await Promise.all([
     previous ? casesById(previous.caseIds) : [],
     retrieveStructured(question, search, Boolean(previous)),
-    config.evidenceSource === "local" ? [] : retrieveVector(search).catch((error: Error) => error),
+    evidenceSource() === "local" ? [] : retrieveVector(search).catch((error: Error) => error),
   ]);
   const vector = Array.isArray(meaning) ? meaning : [];
   const files = mergeFiles(previous ? filesById(previous.caseIds) : [], retrieveFiles(search));

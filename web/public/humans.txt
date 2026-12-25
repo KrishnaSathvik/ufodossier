@@ -11,4 +11,4 @@ DVIDS: Defense Visual Information Distribution Service
 Standards: HTML5, CSS3
 Software: Next.js, Tailwind CSS, Supabase, Vercel
 Extraction: Claude Haiku (substring-validated)
-RAG: Claude Sonnet + Voyage AI embeddings
+Ask: Claude Opus + Voyage AI embeddings
