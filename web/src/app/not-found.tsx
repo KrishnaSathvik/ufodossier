@@ -16,7 +16,7 @@ export default function NotFound() {
           been moved, or this address is not a page in the archive.
         </p>
         <Link
-          href="/"
+          href="/incidents"
           className="inline-block px-6 py-2.5 border border-rule text-sm font-medium hover:border-ink-faint transition-colors"
         >
           Return to archive &rarr;

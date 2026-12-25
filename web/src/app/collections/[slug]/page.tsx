@@ -93,7 +93,7 @@ export default async function CollectionPage({ params }: { params: Promise<{ slu
       <main className="site-shell">
         {/* Breadcrumb */}
         <nav className="pt-8 lg:pt-14 text-xs text-ink-faint font-sans">
-          <Link href="/" className="hover:text-ink transition-colors">Archive</Link>
+          <Link href="/incidents" className="hover:text-ink transition-colors">Archive</Link>
           <span className="mx-1.5">/</span>
           <Link href="/collections" className="hover:text-ink transition-colors">Collections</Link>
           <span className="mx-1.5">/</span>

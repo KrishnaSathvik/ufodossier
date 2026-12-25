@@ -41,7 +41,7 @@ export default async function IncidentsPage() {
 
       <main className="site-shell py-10 md:py-14">
         <h1 className="lg:text-4xl font-serif text-2xl md:text-3xl font-medium mb-2">
-          All incidents
+          Archive
         </h1>
         <p className="text-sm text-ink-faint mb-8">
           {incidents.length.toLocaleString()} published case files.

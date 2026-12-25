@@ -8,6 +8,9 @@ import { MapPanel } from "@/components/MapPanel";
 // OpenFreeMap liberty — richer roads/labels than positron/dark, no API key.
 const MAP_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 
+// Most cases are in the lower 48 states, so the map opens there.
+const START_BOUNDS: [[number, number], [number, number]] = [[-124.8, 24.4], [-66.9, 49.4]];
+
 export interface MapIncident {
   id: string;
   title: string;
@@ -161,9 +164,11 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
     const map = new maplibregl.Map({
       container: mapContainer.current,
       style: MAP_STYLE,
-      center: [-98, 39],
-      zoom: 4,
+      bounds: START_BOUNDS,
+      fitBoundsOptions: { padding: { top: 72, bottom: 16, left: 12, right: 12 } },
       maxZoom: 14,
+      // One world: zoomed out, each case shows once.
+      renderWorldCopies: false,
     });
 
     // Only show zoom controls on desktop
@@ -181,13 +186,6 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
       map.resize();
       addSourceAndLayers(map, incidentsRef.current);
       sourceReady.current = true;
-
-      // Auto-fit to incident bounds
-      if (incidentsRef.current.length > 1) {
-        const bounds = new maplibregl.LngLatBounds();
-        incidentsRef.current.forEach((inc) => bounds.extend([inc.lon, inc.lat]));
-        map.fitBounds(bounds, { padding: 60, maxZoom: 6 });
-      }
     });
 
     // Unified click: check dots first (with touch-friendly bbox), then clusters
@@ -259,22 +257,12 @@ export function MapView({ incidents }: { incidents: MapIncident[] }) {
     }
   }, [incidents]);
 
-  function handleClose() {
-    setSelected(null);
-    // Zoom out to fit all incidents
-    if (mapRef.current && incidentsRef.current.length > 1) {
-      const bounds = new maplibregl.LngLatBounds();
-      incidentsRef.current.forEach((inc) => bounds.extend([inc.lon, inc.lat]));
-      mapRef.current.fitBounds(bounds, { padding: 60, maxZoom: 6, duration: 800 });
-    }
-  }
-
   return (
     <div className="relative w-full h-full">
       <div ref={mapContainer} className="w-full h-full" />
 
       {selected && (
-        <MapPanel incident={selected} onClose={handleClose} />
+        <MapPanel incident={selected} onClose={() => setSelected(null)} />
       )}
     </div>
   );

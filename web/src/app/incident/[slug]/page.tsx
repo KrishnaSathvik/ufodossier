@@ -155,6 +155,23 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
     .map((caseId) => getFragmentBySlug(caseId))
     .filter((row) => row != null);
 
+  const place = String(incident.location_text ?? "").toLowerCase();
+  const notInPlace = (value?: string | null) => (value && !place.includes(value.toLowerCase()) ? value : null);
+  const details = ([
+    ["Date exactness", incident.occurred_at_precision === "day" ? null : datePrecisionLabel(incident.occurred_at_precision)],
+    ["Region", notInPlace(incident.region)],
+    ["Country", notInPlace(incident.country)],
+    ["Unit", incident.reporting_unit],
+    ["Seen by", incident.sensor_types?.join(", ")],
+    ["Shape", incident.shape_description],
+    ["Size", incident.size_description],
+    ["Altitude", incident.altitude_feet ? `${Number(incident.altitude_feet).toLocaleString()} ft` : null],
+    ["Duration", incident.duration_seconds ? durationLabel(incident.duration_seconds) : null],
+  ] as [string, string | null | undefined][]).filter(([, value]) => value);
+  const otherFiles = (identity?.sourceRoles ?? []).filter(
+    (role) => fileStem(role.filename) !== fileStem(incident.source_filename),
+  );
+
   return (
     <>
       <JsonLd data={{
@@ -183,8 +200,9 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
       }} />
 
 
-      <article className="reading-shell pt-10 md:pt-16 lg:pt-14 pb-12">
-        <BackLink href="/" />
+      <article className="reading-shell case-layout pt-10 md:pt-16 lg:pt-14 pb-12">
+        <div className="case-story">
+        <BackLink href="/incidents" />
 
         {/* Header */}
         <header className="mt-6 mb-8">
@@ -290,9 +308,6 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
             <p className="text-xs text-ink-faint px-3 py-2 font-mono">
               Page 1 of {incident.source_filename}
               {incident.source_page_count && ` (${incident.source_page_count} pages total)`}
-              {incident.source_url && (
-                <> &middot; <a href={incident.source_url} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">View original on war.gov</a></>
-              )}
             </p>
           </div>
         )}
@@ -320,25 +335,6 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
           </cite>
         </blockquote>
 
-        {/* Detail fields */}
-        <section className="border-t border-rule pt-6 mb-8">
-          <h2 className="text-xs font-mono uppercase tracking-tracked text-ink-faint mb-4">Case details</h2>
-          <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
-            <DetailField label="Date" value={incident.occurred_at ?? incident.occurred_at_text} />
-            <DetailField label="Date exactness" value={datePrecisionLabel(incident.occurred_at_precision)} />
-            <DetailField label="Location" value={incident.location_text} />
-            <DetailField label="Country" value={incident.country} />
-            <DetailField label="Region" value={incident.region} />
-            <DetailField label="Branch" value={incident.branch} />
-            <DetailField label="Unit" value={incident.reporting_unit} />
-            <DetailField label="Sensors" value={incident.sensor_types?.join(", ")} />
-            <DetailField label="Shape" value={incident.shape_description} />
-            <DetailField label="Size" value={incident.size_description} />
-            {incident.altitude_feet && <DetailField label="Altitude" value={`${incident.altitude_feet} ft`} />}
-            {incident.duration_seconds && <DetailField label="Duration" value={`${incident.duration_seconds}s`} />}
-          </dl>
-        </section>
-
         {/* Resolution notes */}
         {incident.resolution_notes && (
           <section className="mb-8">
@@ -347,25 +343,38 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
           </section>
         )}
 
-        {/* Source */}
-        <section className="mb-10">
-          <h2 className="text-xs font-mono uppercase tracking-tracked text-ink-faint mb-3">Source document</h2>
-          <div className="text-sm text-ink-dim space-y-1">
-            <p>Agency: {incident.source_agency ?? "Unknown"}</p>
-            <p>File: <SourceFileName filename={incident.source_filename} /></p>
-            <p>Case ID: <span className="font-mono text-xs">{incident.case_id}</span></p>
-            {incident.source_url && (
-              <a href={incident.source_url} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline inline-block mt-1">
-                View original on war.gov &rarr;
-              </a>
-            )}
-          </div>
-          <p className="text-xs text-ink-faint mt-4">
-            Quote checked against the original file.
-          </p>
-        </section>
+        </div>
 
-        {identity && (
+        {/* Details the line under the title does not already give */}
+        <aside className="case-aside border-t border-rule pt-6 mb-10">
+          {details.length > 0 && (
+            <section className="mb-8">
+              <h2 className="text-xs font-mono uppercase tracking-tracked text-ink-faint mb-4">Case details</h2>
+              <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
+                {details.map(([label, value]) => (
+                  <div key={label}>
+                    <dt className="text-ink-faint text-xs">{label}</dt>
+                    <dd className="text-ink [overflow-wrap:anywhere]">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+          <section>
+            <h2 className="text-xs font-mono uppercase tracking-tracked text-ink-faint mb-3">Source document</h2>
+            <div className="text-sm text-ink-dim space-y-1 [overflow-wrap:anywhere]">
+              <p><SourceFileName filename={incident.source_filename} /></p>
+              <p>Agency: {incident.source_agency ?? "Unknown"}</p>
+              <p>Case ID: <span className="font-mono text-xs">{incident.case_id}</span></p>
+            </div>
+            <p className="text-xs text-ink-faint mt-3">
+              Quote checked against the original file.
+            </p>
+          </section>
+        </aside>
+
+        <div className="case-more">
+        {identity && (relatedCases.length > 0 || otherFiles.length > 0 || identity.seriesLabel) && (
           <section className="mb-10 border-t border-rule pt-6">
             <h2 className="text-xs font-mono uppercase tracking-tracked text-ink-faint mb-3">This sighting</h2>
             <p className="font-serif text-lg">{sightingLabel(identity.eventLabel)}</p>
@@ -383,9 +392,9 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
                 </ul>
               </div>
             )}
-            {identity.sourceRoles.length > 0 && (
+            {otherFiles.length > 0 && (
               <ul className="mt-3 text-sm text-ink-dim space-y-1">
-                {identity.sourceRoles.map((role) => (
+                {otherFiles.map((role) => (
                   <li key={`${role.filename}-${role.role}`}>
                     <SourceFileName filename={role.filename} />
                     <span> — {sourceRolePhrase(role.role)}</span>
@@ -427,39 +436,32 @@ export default async function IncidentPage({ params }: { params: Promise<{ slug:
             </div>
           </section>
         )}
+        </div>
       </article>
 
     </>
   );
 }
 
+function fileStem(filename?: string | null): string {
+  return String(filename ?? "").replace(/\.[a-z0-9]{2,4}$/i, "").toLowerCase();
+}
+
+function durationLabel(seconds: number): string {
+  if (seconds < 120) return `${seconds} seconds`;
+  const minutes = Math.round(seconds / 60);
+  return minutes < 120 ? `${minutes} minutes` : `${Math.round(minutes / 60)} hours`;
+}
+
+/** Links to the file's own page here, which lists its other cases and the original. */
 function SourceFileName({ filename }: { filename?: string | null }) {
   if (!filename) return <>Unknown</>;
   const id = filename.match(/^([A-Z0-9]+-UAP-[A-Z0-9]+)/i)?.[1]?.toUpperCase();
-  const source = id ? getSource(id) : null;
-  if (source?.originalUrl) {
-    return (
-      <a href={source.originalUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
-        {filename}
-      </a>
-    );
-  }
-  if (source) {
-    return (
-      <Link href={`/source/${source.slug}`} className="text-accent hover:underline">
-        {filename}
-      </Link>
-    );
-  }
-  return <>{filename}</>;
-}
-
-function DetailField({ label, value }: { label: string; value?: string | null }) {
-  if (!value) return null;
+  const source = getSource(id ?? filename.replace(/\.[a-z0-9]{2,4}$/i, ""));
+  if (!source) return <>{filename}</>;
   return (
-    <div>
-      <dt className="text-ink-faint text-xs">{label}</dt>
-      <dd className="text-ink">{value}</dd>
-    </div>
+    <Link href={`/source/${source.slug}`} className="text-accent hover:underline">
+      {source.title}
+    </Link>
   );
 }

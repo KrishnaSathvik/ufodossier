@@ -13,7 +13,7 @@ export const revalidate = 300; // 5 min
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  description: "A searchable, source-grounded archive of publicly released U.S. government UAP records.",
+  description: "A searchable archive of publicly released U.S. government UAP records.",
   openGraph: {
     title: "Archive — UFO Dossier",
     description: "Verified passages from publicly released U.S. government UAP records.",
@@ -99,6 +99,12 @@ export default async function HomePage() {
   const earliestYear = stats.earliest ? parseInt(stats.earliest.split("-")[0]) : 1947;
   const latestYear = stats.latest ? parseInt(stats.latest.split("-")[0]) : 2025;
 
+  const counts: [string, number][] = [
+    ["Cases", stats.incident_count],
+    ["Files", corpus.officialRecords],
+    ["Releases", corpus.releases],
+  ];
+
   return (
     <>
       <JsonLd data={{
@@ -123,25 +129,19 @@ export default async function HomePage() {
         <section className="archive-intro pt-14 md:pt-20 pb-10 md:pb-12 border-b border-rule">
           <div className="archive-intro-copy">
             <h1 className="font-serif text-[clamp(28px,3.6vw,48px)] font-medium leading-[1.15] tracking-tight mb-5 max-w-[38rem]">
-              A searchable, source-grounded archive of publicly released U.S. government UAP&nbsp;records.
+              A searchable archive of publicly released U.S. government UAP&nbsp;records.
             </h1>
             <p className="text-base md:text-lg text-ink-dim max-w-prose leading-relaxed">
-              {corpus.fragments.toLocaleString()} checked passages and {corpus.canonicalEvents.toLocaleString()} sightings,
-              drawn from {corpus.officialRecords.toLocaleString()} official files across {corpus.releases} releases from PURSUE,
-              the Pentagon program that published these unidentified anomalous phenomena (UAP) records.
-              One sighting can be described in more than one passage.
-              The case files below are the ones published on this site.
+              Every case comes from a UFO file the Pentagon has published, with a quote from the original document.
+            </p>
+            <p className="lg:hidden mt-5 text-sm text-ink">
+              {counts.map(([label, count]) => `${count.toLocaleString()} ${label.toLowerCase()}`).join(" · ")}
             </p>
           </div>
           <aside aria-label="Archive index" className="archive-index hidden lg:block">
             <p className="font-mono text-xs uppercase tracking-tracked text-ink-dim mb-4">Archive index</p>
             <dl>
-              {[
-                ["Official files", corpus.officialRecords],
-                ["Checked passages", corpus.fragments],
-                ["Sightings", corpus.canonicalEvents],
-                ["Releases", corpus.releases],
-              ].map(([label, count]) => (
+              {counts.map(([label, count]) => (
                 <div key={label} className="flex items-baseline justify-between gap-6 border-t border-rule py-3">
                   <dt className="font-mono text-xs text-ink-dim">{label}</dt>
                   <dd className="font-serif text-3xl tabular-nums">{count.toLocaleString()}</dd>

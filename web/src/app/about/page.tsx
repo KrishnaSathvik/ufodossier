@@ -42,9 +42,8 @@ export default function AboutPage() {
               We are not affiliated with the U.S. government. The original files are theirs.
             </p>
             <p>
-              The counts on the homepage are three different things: official files, passages checked
-              against those files, and the sightings those passages describe. One sighting can show up
-              in more than one passage.
+              The homepage counts cases, official files, and releases. Each case rests on one passage
+              checked against its file, and one sighting can show up in more than one case.
             </p>
           </section>
 

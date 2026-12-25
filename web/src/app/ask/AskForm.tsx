@@ -269,7 +269,7 @@ export function AskForm() {
           event.preventDefault();
           handleAsk();
         }}
-        className="mt-8"
+        className="sticky bottom-0 z-10 mt-5 bg-bg pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
       >
         <div>
           <label htmlFor="archive-question" className="sr-only">Your message</label>
@@ -302,7 +302,7 @@ export function AskForm() {
               Send
             </button>
           </div>
-          <p className="mt-2 text-[11px] lg:text-xs text-ink-faint">
+          <p className={`mt-2 text-[11px] lg:text-xs text-ink-faint ${turns.length > 0 ? "hidden" : ""}`}>
             Answers stay tied to the released records. Enter sends. Shift+Enter adds a line.
           </p>
         </div>

@@ -11,7 +11,7 @@ export function SiteFrame({ children, banner }: { children: React.ReactNode; ban
   const pathname = usePathname();
   useEffect(() => recordVisit(pathname), [pathname]);
   const section = pathname.split("/")[1];
-  const active = !section || section === "incidents" || section === "incident"
+  const active = section === "incidents" || section === "incident"
     ? "archive"
     : section === "source" ? "sources" : section;
   const application = pathname === "/map";

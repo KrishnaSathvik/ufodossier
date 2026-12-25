@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ThemeToggle } from "./ThemeToggle";
 
 const links = [
-  { href: "/", label: "Archive", key: "archive" },
+  { href: "/incidents", label: "Archive", key: "archive" },
   { href: "/map", label: "Map", key: "map" },
   { href: "/collections", label: "Collections", key: "collections" },
   { href: "/media", label: "Media", key: "media" },
