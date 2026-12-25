@@ -4,7 +4,7 @@ import { evidenceSource } from "./config";
 import { embedQuestion } from "./embed";
 import { getSupabaseServer } from "@/lib/supabase";
 import { visibleOnly } from "@/lib/visibility";
-import type { ConversationTurn } from "./conversation";
+import { subjectOf, type ConversationTurn } from "./conversation";
 import type { RetrievedFile, RetrievedIncident } from "./types";
 
 const MATCH_THRESHOLD = 0.45;
@@ -13,7 +13,7 @@ const STRUCTURED_LIMIT = 8;
 const STRUCTURED_POOL = 300;
 const CASE_LIMIT = 10;
 const CASE_COLUMNS =
-  "id, slug, case_id, title, summary, raw_excerpt, occurred_at, location_text, branch, resolution_status";
+  "id, slug, case_id, title, summary, raw_excerpt, occurred_at, location_text, branch, resolution_status, resolution_notes";
 
 const AGENCIES: { pattern: RegExp; code: string; name: string }[] = [
   { pattern: /\bfbi\b/i, code: "FBI", name: "FBI" },
@@ -57,8 +57,8 @@ let mappedCache: Set<string> | null = null;
  * Find the cases and files for a question.
  *
  * `earlier` holds the conversation when the question refers back to it. The
- * cases and files behind the last answer then stay in view, and the search
- * uses the last question's words as well.
+ * cases and files behind those answers then stay in view, and the search uses
+ * the words of the earlier questions as well.
  */
 export async function retrieveEvidence(question: string, earlier: ConversationTurn[] = []): Promise<{
   incidents: RetrievedIncident[];
@@ -72,15 +72,15 @@ export async function retrieveEvidence(question: string, earlier: ConversationTu
   note: string;
 }> {
   const started = Date.now();
-  const previous = earlier.at(-1);
-  const search = previous ? `${previous.question} ${question}` : question;
+  const subject = subjectOf(earlier);
+  const search = [...subject.questions, question].join(" ");
   const [pinned, structured, meaning] = await Promise.all([
-    previous ? casesById(previous.caseIds) : [],
-    retrieveStructured(question, search, Boolean(previous)),
+    casesById(subject.caseIds),
+    retrieveStructured(question, search, earlier.length > 0),
     evidenceSource() === "local" ? [] : retrieveVector(search).catch((error: Error) => error),
   ]);
   const vector = Array.isArray(meaning) ? meaning : [];
-  const files = mergeFiles(previous ? filesById(previous.caseIds) : [], retrieveFiles(search));
+  const files = mergeFiles(filesById(subject.caseIds), retrieveFiles(search));
   const programs = matchedPrograms(question);
   const mapped = await mappedCaseIds();
   const incidents = mergeIncidents({
@@ -305,6 +305,7 @@ function toStructuredIncident(row: Record<string, string | null>): RetrievedInci
     location_text: row.location_text,
     branch: row.branch,
     resolution_status: row.resolution_status,
+    resolution_notes: row.resolution_notes,
     identity: caseId ? identityForCase(caseId) : null,
   };
 }
@@ -332,11 +333,12 @@ function fromFragment(fragment: FragmentRecord): RetrievedIncident {
     location_text: fragment.locationText,
     branch: fragment.branch,
     resolution_status: fragment.resolutionStatus,
+    resolution_notes: fragment.resolutionNotes,
     identity: identityForCase(fragment.caseId),
   };
 }
 
-/** The cases behind an earlier answer, in the order they were cited. */
+/** The cases behind the earlier answers, in the order given. */
 async function casesById(caseIds: string[]): Promise<RetrievedIncident[]> {
   if (caseIds.length === 0) return [];
   const found = new Map<string, RetrievedIncident>();
@@ -433,12 +435,14 @@ async function retrieveVector(question: string): Promise<RetrievedIncident[]> {
   if (rows.length === 0) return [];
 
   const ids = rows.map((row: { id: string }) => row.id);
-  const { data: slugRows } = await sb.from("incidents").select("id, slug").in("id", ids);
-  const slugMap = new Map((slugRows ?? []).map((row: { id: string; slug: string | null }) => [row.id, row.slug]));
+  const { data: extraRows } = await sb.from("incidents").select("id, slug, resolution_notes").in("id", ids);
+  const extras = new Map(
+    (extraRows ?? []).map((row: { id: string; slug: string | null; resolution_notes: string | null }) => [row.id, row]),
+  );
 
   return rows.map((row: Record<string, string | number | null>) => ({
     id: String(row.id),
-    slug: slugMap.get(String(row.id)) ?? null,
+    slug: extras.get(String(row.id))?.slug ?? null,
     case_id: String(row.case_id ?? ""),
     title: String(row.title ?? ""),
     summary: String(row.summary ?? ""),
@@ -447,6 +451,7 @@ async function retrieveVector(question: string): Promise<RetrievedIncident[]> {
     location_text: row.location_text != null ? String(row.location_text) : null,
     branch: row.branch != null ? String(row.branch) : null,
     resolution_status: row.resolution_status != null ? String(row.resolution_status) : null,
+    resolution_notes: extras.get(String(row.id))?.resolution_notes ?? null,
     similarity: typeof row.similarity === "number" ? row.similarity : Number(row.similarity ?? 0),
     identity: safeIdentity(row.case_id ? String(row.case_id) : null),
   }));

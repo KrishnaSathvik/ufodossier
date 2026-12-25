@@ -70,6 +70,7 @@ function formatIncident(incident: RetrievedIncident): string {
     `Location: ${incident.location_text ?? "not stated"}`,
     `Agency or branch: ${incident.branch ?? "not stated"}`,
     `Status in the file: ${incident.resolution_status ?? "not stated"}`,
+    ...(incident.resolution_notes ? [`Explanation in the file: ${incident.resolution_notes}`] : []),
     `Summary: ${incident.summary}`,
     `Verbatim excerpt: "${incident.raw_excerpt}"`,
   ];

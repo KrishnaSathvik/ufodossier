@@ -39,3 +39,15 @@ export function isFollowUp(question: string, history: ConversationTurn[]): boole
   const text = question.trim();
   return REFERS_BACK.test(text) || CONTINUES.test(text) || text.split(/\s+/).length <= 3;
 }
+
+/**
+ * What a follow-up is about: the questions back to the one that opened the
+ * subject, and the cases and files their answers used, newest first.
+ */
+export function subjectOf(history: ConversationTurn[]): { questions: string[]; caseIds: string[] } {
+  let start = history.length - 1;
+  while (start > 0 && isFollowUp(history[start].question, history.slice(0, start))) start -= 1;
+  const turns = history.slice(Math.max(start, 0));
+  const caseIds = [...turns].reverse().flatMap((turn) => turn.caseIds);
+  return { questions: turns.map((turn) => turn.question), caseIds: [...new Set(caseIds)].slice(0, 8) };
+}

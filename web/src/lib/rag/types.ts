@@ -36,6 +36,7 @@ export type RetrievedIncident = {
   location_text: string | null;
   branch: string | null;
   resolution_status: string | null;
+  resolution_notes?: string | null;
   identity?: CanonicalContext | null;
   similarity?: number;
 };
